@@ -1,16 +1,17 @@
-"""Temporary discovery helper (AZ harvest summary text dump). Removed once parsers are done."""
+"""Temporary discovery helper (NM deer/pronghorn report char dump). Removed once parsers are done."""
 import io, os, json, gzip, requests, pdfplumber
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, "data", "harvest", "_tmp"); os.makedirs(OUT, exist_ok=True)
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
-B = "https://azgfd-portal-wordpress-pantheon.s3.us-west-2.amazonaws.com/wp-content/uploads/"
-res = {}
-for k in ["2026/01/23102434/2025-AZ-Elk-Harvest-Summary.pdf", "2026/03/09102113/2025-AZ-Deer-Harvest-Summary.pdf",
-          "2026/01/23144004/2025-AZ-Pronghorn-Harvest-Summary-1.pdf", "2025/05/08163736/2024-AZ-Elk-Harvest-Summary.pdf"]:
+for name, url in [("deer", "https://wildlife.dgf.nm.gov/download/2025-2026-deer-harvest-report/?wpdmdl=55156"),
+                  ("pronghorn", "https://wildlife.dgf.nm.gov/download/2025-2026-pronghorn-harvest-report/?wpdmdl=55149")]:
     try:
-        r = requests.get(B + k, headers=UA, timeout=180); r.raise_for_status()
+        r = requests.get(url, headers=UA, timeout=180); r.raise_for_status()
+        pages = []
         with pdfplumber.open(io.BytesIO(r.content)) as pdf:
-            res[k] = [p.extract_text() or "" for p in pdf.pages]
+            for p in pdf.pages:
+                pages.append({"w": float(p.width), "h": float(p.height),
+                              "chars": [[c["text"], round(c["x0"], 1), round(c["x1"], 1), round(c["top"], 1), round(c["bottom"], 1), int(c.get("upright", 1)), round(c["size"], 1)] for c in p.chars]})
+        gzip.open(os.path.join(OUT, f"nm_{name}_chars.json.gz"), "wt").write(json.dumps(pages))
     except Exception as e:
-        res[k] = repr(e)
-gzip.open(os.path.join(OUT, "az_text.json.gz"), "wt").write(json.dumps(res))
+        open(os.path.join(OUT, f"nm_{name}_err.txt"), "w").write(repr(e))

@@ -1,0 +1,262 @@
+URL: https://wildlife.dgf.nm.gov/download/2025-2026-deer-harvest-report/?wpdmdl=55156
+FINAL: https://wildlife.dgf.nm.gov/download/2025-2026-deer-harvest-report/?wpdmdl=55156
+TYPE: application/pdf
+DISPOSITION: inline;filename="2025-2026%20Deer%20Harvest%20Report.pdf"
+BYTES: 470302
+
+PDF PAGES: 20
+
+
+----- PAGE 1 TEXT -----
+2025-2026 Deer Harvest Report
+Hunter Hunt Bag Licenses # Hunters Percent Estimated Success Estimated Harvest Satisfaction Days
+GMU Type Category Weapon Code Hunt Dates Limit Sold Reporting Reporting Hunters Rate Bucks Does Rating Hunted
+YOUTH Rifle DER-1-100 10/25-10/29 FAD 25 24 96% 23 50% 11 0 2.9 3.4
+REG Rifle DER-1-101 11/1-11/5 FAD 150 134 89% 137 36% 49 0 2.9 3.5
+YOUTH Rifle DER-1-103 11/22-11/30 FAD 15 15 100% 15 80% 12 0 4.1 2.5
+Public
+REG Archery DER-2-104 9/1-9/24 FAD 40 38 95% 28 11% 3 0 2.7 8.8
+REG Archery DER-2-106 1/1-1/15, '26 FAD 80 74 93% 69 23% 16 0 3.2 6.6
+2A
+REG Muzzleloader DER-3-108 9/27-10/3 FAD 50 46 92% 41 21% 9 0 2.9 4.1
+REG Rifle DER-1-102 11/1-11/5 FAD 24 19 79% 21 41% 9 0 3.5 3.0
+REG Archery DER-2-105 9/1-9/24 FAD 6 6 100% 3 67% 2 0 3.7 10.3
+Private
+REG Archery DER-2-107 1/1-1/15, '26 FAD 15 14 93% 15 43% 6 0 3.1 7.6
+REG Muzzleloader DER-3-109 9/27-10/3 FAD 4 4 100% 1 100% 1 0 5.0 3.5
+GMU Total 409 374 91% 353 34% 119 0 3.1 4.8
+REG Rifle DER-1-110 10/25-10/29 FAD 275 251 91% 236 45% 106 0 3.5 3.3
+YOUTH Rifle DER-1-111 10/25-10/29 FAD 125 114 91% 110 50% 55 0 3.4 2.9
+REG Rifle DER-1-113 11/1-11/5 FAD 350 313 89% 313 57% 178 0 3.6 3.2
+REG Rifle DER-1-115 11/8-11/12 FAD 400 368 92% 367 73% 268 0 3.9 3.1
+YOUTH Rifle DER-1-117 11/22-11/30 FAD 25 24 96% 25 96% 24 0 4.3 2.8
+Public REG Archery DER-2-118 9/1-9/24 FAD 130 118 91% 97 9% 9 0 2.8 6.9
+YOUTH Archery DER-2-119 9/1-9/24 FAD 20 17 85% 16 0% 0 0 2.6 4.9
+REG Archery DER-2-121 1/1-1/15, '26 FAD 180 170 94% 166 44% 73 0 4.0 6.8
+2B
+YOUTH Archery DER-2-122 1/1-1/15, '26 FAD 50 49 98% 46 53% 24 0 3.9 5.1
+REG Muzzleloader DER-3-124 9/27-10/3 FAD 175 160 91% 145 12% 18 0 2.6 4.4
+YOUTH Muzzleloader DER-3-125 9/27-10/3 FAD 20 20 100% 17 24% 4 0 2.8 3.9
+REG Rifle DER-1-112 10/25-10/29 FAD 3 2 67% 2 0% 0 0 5.0 5.0
+REG Rifle DER-1-114 11/1-11/5 FAD 18 16 89% 18 44% 8 0 4.3 3.6
+Private REG Rifle DER-1-116 11/8-11/12 FAD 33 24 73% 29 81% 23 0 4.1 3.2
+REG Archery DER-2-123 1/1-1/15, '26 FAD 30 25 83% 28 57% 16 0 3.8 6.4
+REG Muzzleloader DER-3-126 9/27-10/3 FAD 2 0 0% 0 - - - - -
+GMU Total 1,836 1,671 91% 1,617 50% 806 0 3.6 4.0
+REG Rifle DER-1-127 11/8-11/12 FAD 30 26 87% 30 62% 18 0 3.5 4.2
+Public REG Archery DER-2-129 1/1-1/15, '26 FAD 50 46 92% 49 31% 15 0 3.2 8.1
+REG Muzzleloader DER-3-131 9/27-10/3 FAD 20 19 95% 17 0% 0 0 2.6 5.3
+2C
+REG Rifle DER-1-128 11/8-11/12 FAD 8 8 100% 8 75% 6 0 4.4 2.6
+Private REG Archery DER-2-130 1/1-1/15, '26 FAD 6 6 100% 5 40% 2 0 3.4 8.2
+REG Muzzleloader DER-3-132 9/27-10/3 FAD 7 6 86% 5 25% 1 0 2.8 4.8
+GMU Total 121 111 92% 113 38% 43 0 3.3 6.1
+
+----- PAGE 2 TEXT -----
+2025-2026 Deer Harvest Report
+Hunter Hunt Bag Licenses # Hunters Percent Estimated Success Estimated Harvest Satisfaction Days
+GMU Type Category Weapon Code Hunt Dates Limit Sold Reporting Reporting Hunters Rate Bucks Does Rating Hunted
+REG Rifle DER-1-133 10/25-10/29 FAD 20 19 95% 18 53% 9 0 3.8 3.0
+REG Rifle DER-1-134 10/25-10/29 FAD 10 10 100% 10 30% 3 0 3.8 3.0
+REG Rifle DER-1-136 11/1-11/5 FAD 20 19 95% 20 42% 8 0 2.5 3.3
+Public
+REG Rifle DER-1-138 11/8-11/12 FAD 10 9 90% 9 50% 4 0 3.6 4.0
+REG Rifle DER-1-140 11/26-11/30 FAD 5 5 100% 5 60% 3 0 3.4 3.6
+4 REG Archery DER-2-141 9/1-9/24 FAD 10 9 90% 10 33% 3 0 3.4 4.3
+REG Rifle DER-1-135 10/25-10/29 FAD 150 124 83% 138 58% 79 1 3.6 3.3
+REG Rifle DER-1-137 11/1-11/5 FAD 175 158 90% 141 45% 63 0 3.6 3.2
+Private REG Rifle DER-1-139 11/8-11/12 FAD 10 10 100% 9 56% 5 0 4.0 3.2
+REG Archery DER-2-142 9/1-9/24 FAD 74 60 81% 53 14% 7 0 3.6 4.5
+REG Muzzleloader DER-3-143 9/27-10/3 FAD 46 40 87% 35 27% 9 0 3.4 2.9
+GMU Total 530 463 87% 448 44% 196 1 3.5 3.4
+REG Rifle DER-1-144 11/11-11/17 FAD 40 36 90% 37 55% 20 0 3.7 3.7
+Public REG Archery DER-2-146 9/1-9/24 FAD 30 28 93% 26 21% 5 0 3.3 7.4
+REG Muzzleloader DER-3-148 9/27-10/3 FAD 10 8 80% 6 80% 5 0 3.8 2.2
+5A
+REG Rifle DER-1-145 11/11-11/17 FAD 152 126 83% 140 48% 68 0 3.7 4.1
+Private REG Archery DER-2-147 9/1-9/24 FAD 80 61 76% 72 18% 13 0 3.5 6.6
+REG Muzzleloader DER-3-149 9/27-10/3 FAD 50 47 94% 46 40% 18 0 3.6 3.5
+GMU Total 362 306 85% 327 40% 130 0 3.6 4.7
+REG Rifle DER-1-150 11/1-11/5 FAD 30 30 100% 29 72% 21 0 4.1 3.1
+YOUTH Rifle DER-1-151 11/22-11/30 FAD 10 10 100% 10 80% 8 0 3.4 4.0
+Public
+REG Archery DER-2-152 9/1-9/24 FAD 10 9 90% 9 38% 3 0 3.3 8.8
+REG Muzzleloader DER-3-153 9/27-10/3 FAD 10 9 90% 10 67% 7 0 2.6 4.3
+5B
+REG Rifle DER-1-150 11/1-11/5 FAD 34 28 82% 30 48% 15 0 3.6 3.3
+YOUTH Rifle DER-1-151 11/22-11/30 FAD 7 6 86% 7 67% 5 0 4.0 3.2
+Private
+REG Archery DER-2-152 9/1-9/24 FAD 3 3 100% 2 0% 0 0 3.5 5.5
+REG Muzzleloader DER-3-153 9/27-10/3 FAD 2 1 50% 2 0% 0 0 4.0 7.0
+GMU Total 106 96 91% 99 60% 60 0 3.6 4.0
+REG Rifle DER-1-155 11/1-11/5 FAD 110 99 90% 99 42% 41 0 3.3 3.1
+Public REG Archery DER-2-156 9/1-9/24 FAD 100 95 95% 92 40% 37 0 3.4 6.2
+REG Muzzleloader DER-3-157 10/4-10/8 FAD 114 108 95% 101 47% 48 0 3.5 3.2
+6A/6C
+REG Rifle DER-1-155 11/1-11/5 FAD 157 135 86% 144 22% 31 0 3.1 3.3
+Private REG Archery DER-2-156 9/1-9/24 FAD 31 26 84% 25 43% 11 0 3.7 5.8
+REG Muzzleloader DER-3-157 10/4-10/8 FAD 4 4 100% 4 75% 3 0 3.8 3.3
+GMU Total 516 467 91% 465 37% 172 0 3.3 4.0
+
+----- PAGE 3 TEXT -----
+2025-2026 Deer Harvest Report
+Hunter Hunt Bag Licenses # Hunters Percent Estimated Success Estimated Harvest Satisfaction Days
+GMU Type Category Weapon Code Hunt Dates Limit Sold Reporting Reporting Hunters Rate Bucks Does Rating Hunted
+REG Rifle DER-1-158 11/1-11/5 FAD 30 26 87% 21 56% 12 0 3.2 3.7
+REG Archery DER-2-159 9/1-9/24 FAD 10 8 80% 9 14% 1 0 3.4 9.1
+Public
+REG Archery DER-2-160 1/1-1/15, '26 FAD 15 15 100% 9 11% 1 0 2.6 7.3
+REG Muzzleloader DER-3-161 9/27-10/3 FAD 25 24 96% 23 9% 2 0 2.8 4.5
+7
+REG Rifle DER-1-158 11/1-11/5 FAD 52 43 83% 45 32% 15 0 3.6 3.5
+REG Archery DER-2-159 9/1-9/24 FAD 6 5 83% 2 0% 0 0 3.5 8.5
+Private
+REG Archery DER-2-160 1/1-1/15, '26 FAD 16 14 88% 15 15% 2 0 3.4 4.8
+REG Muzzleloader DER-3-161 9/27-10/3 FAD 4 4 100% 4 25% 1 0 4.3 3.5
+GMU Total 158 139 88% 127 26% 33 0 3.3 4.6
+YOUTH Archery DER-2-162 11/22-11/30 FAD 65 63 97% 62 37% 23 0 3.6 4.7
+Public
+REG Archery DER-2-163 1/1-1/15, '26 FAD 65 63 97% 58 36% 21 0 3.8 6.0
+REG Rifle DER-1-500 10/18-10/22 FAD 13 9 69% 13 33% 4 0 3.7 3.2
+YOUTH Archery DER-2-162 11/22-11/30 FAD 1 1 100% 0 0 0
+8
+REG Archery DER-2-163 1/1-1/15, '26 FAD 26 24 92% 22 45% 10 0 3.7 3.6
+Private
+REG Archery DER-2-501 9/1-9/24 FAD 3 3 100% 2 50% 1 0 4.5 7.0
+REG Archery DER-2-502 1/1-1/15, '26 FAD 8 8 100% 7 29% 2 0 3.7 5.4
+REG Muzzleloader DER-3-503 9/27-10/3 FAD 1 1 100% 1 100% 1 0 2.0 2.0
+GMU Total 182 172 95% 164 37% 61 0 3.7 5.0
+REG Rifle DER-1-164 11/8-11/12 FAD 15 12 80% 15 67% 10 0 3.6 3.9
+YOUTH Rifle DER-1-166 11/22-11/30 FAD 10 10 100% 7 43% 3 0 4.0 4.4
+Public REG Archery DER-2-167 9/1-9/24 FAD 10 10 100% 9 22% 2 0 3.1 12.2
+REG Archery DER-2-168 1/1-1/15, '26 FAD 15 15 100% 14 43% 6 0 3.4 6.2
+9 REG Muzzleloader DER-3-169 9/27-10/3 FAD 10 7 70% 10 43% 4 0 3.7 4.1
+REG Rifle DER-1-164 11/8-11/12 FAD 29 23 79% 26 43% 11 0 3.3 2.8
+YOUTH Rifle DER-1-166 11/22-11/30 FAD 9 8 89% 8 43% 3 0 4.1 4.1
+Private
+REG Archery DER-2-167 9/1-9/24 FAD 8 7 88% 7 50% 3 0 3.7 7.5
+REG Archery DER-2-168 1/1-1/15, '26 FAD 3 1 33% 0 0 0
+GMU Total 109 93 85% 97 45% 43 0 3.5 5.3
+
+----- PAGE 20 TEXT -----
+2025-2026 Deer Harvest Report
+Hunter Hunt Bag Licenses # Hunters Percent Estimated Success Estimated Harvest Satisfaction Days
+GMU Type Category Weapon Code Hunt Dates Limit Sold Reporting Reporting Hunters Rate Bucks Does Rating Hunted
+Rifle DER-1-501 FAD 2 2 100% 2 100% 2 0 4.0 9.0
+Enhancement Hunt Rifle DER-1-550 FAD 1 1 100% 1 100% 1 0 3.0 1.0
+Rifle DER-1-604 FAD 1 1 100% 1 100% 1 0 5.0 30.0
+STATE WIDE Rifle DER-1-600 FAD 166 89 54% 164 68% 112 0 4.2 3.4
+2A, 2B, 2C Rifle DER-1-601 FAD 1 1 100% 1 100% 1 0 3.0 5.0
+4, 5A, 5B Rifle DER-1-602 FAD 1 1 100% 1 100% 1 0 3.0 3.0
+23, 24, 26, 27 Rifle DER-1-603 FAD 1 0 0% 0 - - - - -
+Premium Statewide Rifle DER-1-700 FAD 1 1 100% 1 100% 1 0 4.0 31.0
+174 96 55% 172 71% 121 0 4.1 4.0
+Statewide Totals 36,101 31,530 87% 30,974 30% 9,298 137 3.2 4.2
+* REG=Regular, MIP=Mobility Impaired, MIL=Military Only
+** Success rate is calculated from the number of licensed hunters reporting they went afield
+Please contact Orrin Duvuvuei at orrin.duvuvuei@dgf.nm.gov with questions
+ediwetatS
+muimerP
+Special Hunts Total
+
+----- PAGE 1 TABLE -----
+ |  | Hunter |  | Hunt |  | Bag | Licenses | # Hunters | Percent | Estimated | Success | Estimated Harvest | None | Satisfaction | Days
+GMU | Type | Category | Weapon | Code | Hunt Dates | Limit | Sold | Reporting | Reporting | Hunters | Rate | Bucks | Does | Rating | Hunted
+2A | YOUTH Rifle DER-1-100 10/25-10/29 FAD
+REG Rifle DER-1-101 11/1-11/5 FAD
+YOUTH Rifle DER-1-103 11/22-11/30 FAD
+Public
+REG Archery DER-2-104 9/1-9/24 FAD
+REG Archery DER-2-106 1/1-1/15, '26 FAD
+REG Muzzleloader DER-3-108 9/27-10/3 FAD | None | None | None | None | None | 25 24 96% 23 50%
+150 134 89% 137 36%
+15 15 100% 15 80%
+40 38 95% 28 11%
+80 74 93% 69 23%
+50 46 92% 41 21% | None | None | None | None | 11 0 | None | 2.9 3.4
+2.9 3.5
+4.1 2.5
+2.7 8.8
+3.2 6.6
+2.9 4.1 | None
+None | None | None | None | None | None | None | None | None | None | None | None | 49 0 | None | None | None
+None | None | None | None | None | None | None | None | None | None | None | None | 12 0 | None | None | None
+None | None | None | None | None | None | None | None | None | None | None | None | 3 0 | None | None | None
+None | None | None | None | None | None | None | None | None | None | None | None | 16 0 | None | None | None
+None | None | None | None | None | None | None | None | None | None | None | None | 9 0 | None | None | None
+None | REG Rifle DER-1-102 11/1-11/5 FAD
+REG Archery DER-2-105 9/1-9/24 FAD
+Private
+REG Archery DER-2-107 1/1-1/15, '26 FAD
+REG Muzzleloader DER-3-109 9/27-10/3 FAD | None | None | None | None | None | 24 19 79% 21 41%
+6 6 100% 3 67%
+15 14 93% 15 43%
+4 4 100% 1 100% | None | None | None | None | 9 0 | None | 3.5 3.0
+3.7 10.3
+3.1 7.6
+5.0 3.5 | None
+None | None | None | None | None | None | None | None | None | None | None | None | 2 0 | None | None | None
+None | None | None | None | None | None | None | None | None | None | None | None | 6 0 | None | None | None
+None | None | None | None | None | None | None | None | None | None | None | None | 1 0 | None | None | None
+GMU Total | None | None | None | None | None | None | 409 | 374 | 91% | 353 | 34% | 119 | 0 | 3.1 | 4.8
+
+----- PAGE 1 TABLE -----
+2B | REG Rifle DER-1-110 10/25-10/29 FAD
+YOUTH Rifle DER-1-111 10/25-10/29 FAD
+REG Rifle DER-1-113 11/1-11/5 FAD
+REG Rifle DER-1-115 11/8-11/12 FAD
+YOUTH Rifle DER-1-117 11/22-11/30 FAD
+Public REG Archery DER-2-118 9/1-9/24 FAD
+YOUTH Archery DER-2-119 9/1-9/24 FAD
+REG Archery DER-2-121 1/1-1/15, '26 FAD
+YOUTH Archery DER-2-122 1/1-1/15, '26 FAD
+REG Muzzleloader DER-3-124 9/27-10/3 FAD
+YOUTH Muzzleloader DER-3-125 9/27-10/3 FAD | 275 251 91% 236 45%
+125 114 91% 110 50%
+350 313 89% 313 57%
+400 368 92% 367 73%
+25 24 96% 25 96%
+130 118 91% 97 9%
+20 17 85% 16 0%
+180 170 94% 166 44%
+50 49 98% 46 53%
+175 160 91% 145 12%
+20 20 100% 17 24% | None | None | None | None | 106 0 | None | 3.5 3.3
+3.4 2.9
+3.6 3.2
+3.9 3.1
+4.3 2.8
+2.8 6.9
+2.6 4.9
+4.0 6.8
+3.9 5.1
+2.6 4.4
+2.8 3.9 | None
+None | None | None | None | None | None | None | 55 0 | None | None | None
+None | None | None | None | None | None | None | 178 0 | None | None | None
+None | None | None | None | None | None | None | 268 0 | None | None | None
+None | None | None | None | None | None | None | 24 0 | None | None | None
+None | None | None | None | None | None | None | 9 0 | None | None | None
+None | None | None | None | None | None | None | 0 0 | None | None | None
+None | None | None | None | None | None | None | 73 0 | None | None | None
+None | None | None | None | None | None | None | 24 0 | None | None | None
+None | None | None | None | None | None | None | 18 0 | None | None | None
+None | None | None | None | None | None | None | 4 0 | None | None | None
+None | REG Rifle DER-1-112 10/25-10/29 FAD
+REG Rifle DER-1-114 11/1-11/5 FAD
+Private REG Rifle DER-1-116 11/8-11/12 FAD
+REG Archery DER-2-123 1/1-1/15, '26 FAD
+REG Muzzleloader DER-3-126 9/27-10/3 FAD | 3 2 67% 2 0%
+18 16 89% 18 44%
+33 24 73% 29 81%
+30 25 83% 28 57%
+2 0 0% 0 - | None | None | None | None | 0 0 | None | 5.0 5.0
+4.3 3.6
+4.1 3.2
+3.8 6.4
+- - | None
+None | None | None | None | None | None | None | 8 0 | None | None | None
+None | None | None | None | None | None | None | 23 0 | None | None | None
+None | None | None | None | None | None | None | 16 0 | None | None | None
+None | None | None | None | None | None | None | - - | None | None | None
+GMU Total | None | 1,836 | 1,671 | 91% | 1,617 | 50% | 806 | 0 | 3.6 | 4.0

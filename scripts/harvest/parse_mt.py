@@ -14,8 +14,12 @@ Deer: FWP reports one hunter count per district for all deer hunters; the D reco
 + white-tailed) and adds "mule_harvest" (mule deer taken) so the mule deer share is visible.
 The newest year whose rows carry hunter counts is used per species (FWP posts harvest before hunter estimates;
 a year with harvest but zero hunters everywhere is skipped and logged).
+Region rows are written as unit "00<region>" (our id for region-wide licences, e.g. 007 = Region 7, "scope": "region"),
+the statewide row as unit "General" ("scope": "state"). Districts FWP reports in two parts (411E / 411W) are kept
+as reported and also summed under the whole district ("split": true; a hunter who used both parts is counted
+twice, so success there is a floor).
 """
-import csv, datetime, io, json, os, sys
+import csv, datetime, io, json, os, re, sys
 import requests
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -74,6 +78,25 @@ def build(sp, y, rows):
         if sp == "D":
             rec["mule_harvest"] = int(round(mule.get(d, 0)))
         out[f"{sp}|any|{d}"] = rec
+    # Region and statewide rows -> the unit ids our draw data uses for region-wide / general licences;
+    # districts FWP splits (411E + 411W) are also given under the whole district.
+    parts = {}
+    for k in list(out):
+        d = k.split("|")[2]
+        m = re.fullmatch(r"Reg_(\d)", d)
+        if m:
+            out[f"{sp}|any|00{m.group(1)}"] = dict(out.pop(k), scope="region")
+        elif d == "State":
+            out[f"{sp}|any|General"] = dict(out.pop(k), scope="state")
+        elif re.fullmatch(r"\d{3}[NSEW]", d):
+            parts.setdefault(d[:3], []).append(out[k])
+    for d, ps in parts.items():
+        if len(ps) > 1 and f"{sp}|any|{d}" not in out:
+            h, k = sum(p["hunters"] for p in ps), sum(p["harvest"] for p in ps)
+            rec = {"y": y, "hunters": h, "harvest": k, "success": round(k / h, 3), "split": True}
+            if all("days" in p for p in ps):
+                rec["days"] = round(sum(p["days"] * p["hunters"] for p in ps) / h, 1)
+            out[f"{sp}|any|{d}"] = rec
     return out, skipped
 
 

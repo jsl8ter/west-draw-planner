@@ -1,2 +1,274 @@
-URL: https://wildlife.utah.gov/pdf/bg/2025/2026-03-06-2025-preliminary-bg-harvest.pdf
-ERROR: HTTP Error 404: Not Found
+URL: https://wildlife.utah.gov/pdf/bg/2025/2025_gs_buck_deer_hr-preliminary.pdf
+FINAL: https://wildlife.utah.gov/pdf/bg/2025/2025_gs_buck_deer_hr-preliminary.pdf
+TYPE: application/pdf
+DISPOSITION: 
+BYTES: 662361
+
+PDF PAGES: 19
+
+
+----- PAGE 1 TEXT -----
+2025 Utah Big Game Harvest
+Average
+Permit Hunter Harves Percent Averag Satisfactio
+Hunt # Species Hunt Name Hunt Type Weapon Sex Type s s t success e Days n
+BI0001 Bison Antelope Island OIAL Any Legal Weapon Hunter's Choice 7 7 7 100.0 1.0 4.8
+BI1000 Bison Bison - Statewide Permit Sportsman Any Legal Weapon Hunter's Choice 2 2 2 100.0 1.0 5.0
+BI6500 Bison Antelope Island OIAL Any Legal Weapon Hunter's Choice 2 2 2 100.0 1.0 5.0
+BI6503 Bison Henry Mtns OIAL Any Legal Weapon Hunter's Choice 15 15 14 93.3 2.4 4.6
+BI6504 Bison Henry Mtns OIAL Any Legal Weapon Hunter's Choice 13 13 13 100.0 4.5 4.2
+BI6505 Bison Henry Mtns OIAL Any Legal Weapon Female Only 28 28 22 78.6 4.0 4.0
+BI6506 Bison Henry Mtns OIAL Any Legal Weapon Female Only 29 29 27 93.1 5.5 4.3
+BI6509 Bison Henry Mtns OIAL Archery Hunter's Choice 3 3 2 66.7 7.0 4.3
+BI6516 Bison Henry Mtns OIAL Any Legal Weapon Hunter's Choice 13 13 13 100.0 3.5 4.5
+BI6527 Bison Nine Mile OIAL Any Legal Weapon Hunter's Choice 18 15 0 0.0 9.0 3.6
+BI6528 Bison Book Cliffs, Little Creek/South OIAL Archery Hunter's Choice 5 5 5 100.0 2.0 5.0
+BI6529 Bison Book Cliffs, Little Creek/South OIAL Any Legal Weapon Female Only 5 5 4 80.0 1.8 4.8
+BI6531 Bison Book Cliffs, Little Creek/South OIAL Any Legal Weapon Hunter's Choice 8 7 6 85.7 3.7 3.7
+BI6532 Bison Book Cliffs, Bitter Creek OIAL Archery Hunter's Choice 4 3 3 100.0 2.0 5.0
+BI6534 Bison Book Cliffs, Bitter Creek OIAL Any Legal Weapon Hunter's Choice 5 4 4 100.0 2.5 3.8
+BI6535 Bison Book Cliffs, Bitter Creek OIAL Any Legal Weapon Hunter's Choice 5 5 5 100.0 4.2 4.4
+BI6536 Bison Book Cliffs, Bitter Creek OIAL Any Legal Weapon Female Only 3 3 2 66.7 4.3 4.7
+BI6537 Bison Book Cliffs, Little Creek/South OIAL Any Legal Weapon Hunter's Choice 11 11 10 90.9 3.7 4.6
+DA1001 Deer Box Elder, West Bear River Antlerless Any Legal Weapon Female Only 29 22 5 22.7 4.4 3.0
+DA1002 Deer Box Elder, West Bear River Antlerless Any Legal Weapon Female Only 29 17 3 17.6 2.4 2.8
+DA1003 Deer Monroe/Plateau, Sevier Valley Antlerless Archery, Muzzleloader, Shotgun Female Only 14 7 1 14.3 2.7 3.8
+DA1009 Deer Pine Valley, Enterprise Antlerless Any Legal Weapon Female Only 25 23 23 100.0 1.6 4.6
+DA1011 Deer George Creek CWMU Antlerless Any Legal Weapon Female Only 5 5 4 80.0 1.4 4.6
+DA1012 Deer Junction Valley CWMU Antlerless Any Legal Weapon Female Only 15 14 14 100.0 1.8 5.0
+DA1013 Deer Mt Carmel CWMU Antlerless Any Legal Weapon Female Only 5 4 3 75.0 2.0 4.8
+DA1018 Deer Pine Valley, New Harmony Antlerless Archery, Muzzleloader, Shotgun Female Only 18 15 8 53.3 5.1 3.4
+DA1027 Deer East Canyon, Davis-North Salt Lake Antlerless Any Legal Weapon Female Only 30 27 19 70.4 2.7 4.2
+DA1030 Deer Nine Mile, Price River Valley Antlerless Archery Female Only 24 14 2 14.3 3.8 2.8
+DA1031 Deer Oquirrh-Stansbury, Settlement Cyn Antlerless Archery Female Only 20 15 11 73.3 4.7 3.5
+DA1033 Deer San Juan, Monticello Antlerless Archery Female Only 5 5 4 80.0 1.8 4.6
+DA1041 Deer Nine Mile, Green River Valley Antlerless Any Legal Weapon Female Only 15 10 6 60.0 2.3 3.8
+DA1042 Deer San Juan, Monticello Antlerless Archery Female Only 5 4 4 100.0 1.7 4.0
+DA1045 Deer Fillmore, Oak City Antlerless Archery Female Only 18 12 5 41.7 4.2 3.8
+DA1046 Deer Nine Mile, Price River Valley Antlerless Archery, Muzzleloader, Shotgun Female Only 25 20 10 50.0 5.2 3.0
+DA1047 Deer Vernal-Ouray Valley Antlerless Any Legal Weapon Female Only 23 15 4 26.7 3.5 1.6
+DA1048 Deer Fillmore City Antlerless Archery Female Only 14 8 2 25.0 4.7 2.4
+DA1049 Deer Vernal, Ashley Valley Antlerless Archery Female Only 35 27 9 33.3 6.1 3.2
+DA1050 Deer The Rose of Snowville CWMU Antlerless Any Legal Weapon Female Only 10 8 6 75.0 1.0 4.0
+DB0007 Deer Buck Deer - Statewide Permit Sportsman Any Legal Weapon Male Only 2 2 2 100.0 8.5 5.0
+DB0008 Deer Deer Extended Archery Only General Season Extended Archery Hunter's Choice 1904 1352 288 21.3 9.5 3.3
+DB0009 Deer Antelope Island Premium Limited Entry Any Legal Weapon Male Only 1 1 1 100.0 2.0 4.0
+DB1000 Deer Henry Mtns Premium Limited Entry Archery Male Only 9 9 9 100.0 10.3 4.1
+DB1001 Deer Paunsaugunt Premium Limited Entry Archery Male Only 34 34 23 67.6 12.1 3.8
+DB1002 Deer Antelope Island Premium Limited Entry Any Legal Weapon Male Only 1 1 1 100.0 1.0 5.0
+DB1003 Deer Henry Mtns Premium Limited Entry Any Legal Weapon Male Only 27 26 26 100.0 3.5 3.6
+DB1004 Deer Paunsaugunt Premium Limited Entry Any Legal Weapon Male Only 90 88 82 93.2 6.7 4.1
+DB1005 Deer Henry Mtns Premium Limited Entry Muzzleloader Male Only 10 10 9 90.0 5.6 4.3
+DB1006 Deer Paunsaugunt Premium Limited Entry Muzzleloader Male Only 30 30 21 70.0 5.7 3.9
+DB1007 Deer Henry Mtns Premium Limited Entry Multiseason Male Only 2 2 2 100.0 11.0 4.5
+DB1008 Deer Paunsaugunt Premium Limited Entry Multiseason Male Only 6 6 6 100.0 22.0 4.7
+DB1009 Deer Henry Mtns Management Buck Any Legal Weapon Male Only 11 11 11 100.0 2.2 4.6
+DB1010 Deer Paunsaugunt Management Buck Any Legal Weapon Male Only 29 28 26 92.9 4.9 4.6
+DB1011 Deer Book Cliffs Limited Entry Archery Male Only 52 50 44 88.0 6.6 4.6
+DB1012 Deer Fillmore, Oak Creek LE Limited Entry Archery Male Only 13 13 11 84.6 9.2 4.4
+DB1013 Deer Dolores Triangle Limited Entry Archery Male Only 4 4 2 50.0 7.5 3.3
+DB1014 Deer San Juan, Elk Ridge Limited Entry Archery Male Only 17 17 17 100.0 5.3 3.7
+DB1015 Deer Diamond Mtn Limited Entry Archery Male Only 23 22 19 86.4 7.6 4.0
+DB1016 Deer West Desert, Vernon Limited Entry Archery Male Only 51 51 29 56.9 8.8 4.1
+DB1017 Deer Book Cliffs, North Limited Entry Any Legal Weapon Male Only 128 125 117 93.6 3.7 4.1
+DB1018 Deer Book Cliffs, South Limited Entry Any Legal Weapon Male Only 31 31 31 100.0 3.7 4.5
+1 of 19
+
+----- PAGE 2 TEXT -----
+2025 Utah Big Game Harvest
+Average
+Permit Hunter Harves Percent Averag Satisfactio
+Hunt # Species Hunt Name Hunt Type Weapon Sex Type s s t success e Days n
+DB1019 Deer Fillmore, Oak Creek LE Limited Entry Any Legal Weapon Male Only 40 40 38 95.0 4.4 3.9
+DB1020 Deer Dolores Triangle Limited Entry Any Legal Weapon Male Only 12 12 12 100.0 4.0 4.4
+DB1022 Deer San Juan, Elk Ridge Limited Entry Any Legal Weapon Male Only 45 45 40 88.9 4.8 3.9
+DB1023 Deer Diamond Mtn Limited Entry Any Legal Weapon Male Only 64 64 62 96.9 3.4 4.1
+DB1024 Deer West Desert, Vernon Limited Entry Any Legal Weapon Male Only 154 151 129 85.4 4.4 3.5
+DB1025 Deer Book Cliffs Limited Entry Muzzleloader Male Only 51 50 43 86.0 3.8 4.2
+DB1026 Deer Cache, Crawford Mtn Limited Entry Muzzleloader Male Only 8 8 8 100.0 4.8 3.9
+DB1028 Deer Fillmore Limited Entry on General SeasonMuzzleloader Male Only 11 10 7 70.0 7.2 3.3
+DB1029 Deer Fillmore, Oak Creek LE Limited Entry Muzzleloader Male Only 15 15 12 80.0 6.0 4.3
+DB1030 Deer Kamas Limited Entry on General SeasonMuzzleloader Male Only 6 6 6 100.0 5.5 3.8
+DB1031 Deer Dolores Triangle Limited Entry Muzzleloader Male Only 4 4 4 100.0 6.5 4.0
+DB1032 Deer Monroe Limited Entry on General SeasonMuzzleloader Male Only 6 6 4 66.7 6.5 3.7
+DB1033 Deer Nine Mile Limited Entry on General SeasonMuzzleloader Male Only 6 6 6 100.0 4.5 4.0
+DB1034 Deer Pine Valley Limited Entry on General SeasonMuzzleloader Male Only 15 15 8 53.3 6.7 2.6
+DB1037 Deer San Juan, Elk Ridge Limited Entry Muzzleloader Male Only 17 16 14 87.5 4.6 3.8
+DB1038 Deer Diamond Mtn Limited Entry Muzzleloader Male Only 23 23 21 91.3 3.6 3.6
+DB1039 Deer Yellowstone Limited Entry on General SeasonMuzzleloader Male Only 7 7 7 100.0 5.1 3.6
+DB1040 Deer Southwest Desert Limited Entry on General SeasonMuzzleloader Male Only 5 5 3 60.0 7.4 2.8
+DB1041 Deer Wasatch Mtns, East Limited Entry on General SeasonMuzzleloader Male Only 30 30 19 63.3 5.8 3.4
+DB1042 Deer West Desert, Vernon Limited Entry Muzzleloader Male Only 50 50 44 88.0 4.6 3.7
+DB1043 Deer Zion Limited Entry on General SeasonMuzzleloader Male Only 15 15 7 46.7 6.4 2.8
+DB1044 Deer Book Cliffs Limited Entry Multiseason Male Only 9 9 9 100.0 15.3 4.0
+DB1045 Deer Fillmore, Oak Creek LE Limited Entry Multiseason Male Only 3 3 3 100.0 30.3 3.7
+DB1046 Deer San Juan, Elk Ridge Limited Entry Multiseason Male Only 3 3 2 66.7 20.0 2.7
+DB1047 Deer Diamond Mtn Limited Entry Multiseason Male Only 5 5 5 100.0 7.6 3.8
+DB1048 Deer West Desert, Vernon Limited Entry Multiseason Male Only 9 9 7 77.8 11.0 3.6
+DB1053 Deer Mt Dutton Limited Entry on General SeasonMuzzleloader Male Only 5 5 4 80.0 6.5 4.0
+DB1054 Deer Ogden Limited Entry on General SeasonMuzzleloader Male Only 12 11 6 54.5 6.8 4.3
+DB1055 Deer Fishlake Limited Entry on General SeasonMuzzleloader Male Only 6 6 4 66.7 5.0 2.6
+DB1056 Deer Book Cliffs Conservation Any Legal Weapon Male Only 2 2 1 50.0 3.0 5.0
+DB1058 Deer Paunsaugunt Cactus Buck Any Legal Weapon Male Only 28 27 10 37.0 8.3 2.8
+DB1065 Deer North Slope Limited Entry on General SeasonMuzzleloader Male Only 15 15 12 80.0 5.8 3.4
+DB1073 Deer Paunsaugunt Management Buck Archery Male Only 9 9 8 88.9 7.2 5.0
+DB1074 Deer Paunsaugunt Management Buck Muzzleloader Male Only 9 9 5 55.6 6.3 3.9
+DB1077 Deer Box Elder Limited Entry on General SeasonMuzzleloader Male Only 24 23 13 56.5 4.7 3.8
+DB1078 Deer Cache Limited Entry on General SeasonMuzzleloader Male Only 10 10 8 80.0 5.7 4.3
+DB1079 Deer Manti/San Rafael Limited Entry on General SeasonMuzzleloader Male Only 40 40 33 82.5 5.5 3.5
+DB1080 Deer Nebo Limited Entry on General SeasonMuzzleloader Male Only 27 27 21 77.8 4.8 3.4
+DB1081 Deer La Sal Mtns Limited Entry on General SeasonMuzzleloader Male Only 9 9 5 55.6 5.9 2.8
+DB1083 Deer Panguitch Lake Limited Entry on General SeasonMuzzleloader Male Only 12 11 5 45.5 6.7 3.5
+DB1084 Deer Boulder/Kaiparowits Limited Entry on General SeasonMuzzleloader Male Only 12 12 8 66.7 5.0 2.4
+DB1085 Deer San Juan, Abajo Mtns Limited Entry on General SeasonMuzzleloader Male Only 13 12 8 66.7 6.4 3.1
+DB1086 Deer Vernal/Bonanza Limited Entry on General SeasonMuzzleloader Male Only 6 5 4 80.0 3.3 4.5
+DB1087 Deer Wasatch Mtns, West Limited Entry on General SeasonMuzzleloader Male Only 32 30 20 66.7 5.0 3.4
+DB1090 Deer Book Cliffs, Floy Canyon Limited Entry HAMSS Male Only 7 7 7 100.0 6.0 4.4
+DB1091 Deer Kaiparowits HAMSS Limited Entry HAMSS Male Only 5 5 3 60.0 10.0 3.2
+DB1100 Deer Chalk Creek Limited Entry on General SeasonMuzzleloader Male Only 11 11 9 81.8 3.8 4.5
+DB1101 Deer East Canyon Limited Entry on General SeasonMuzzleloader Male Only 10 10 6 60.0 5.3 4.0
+DB1103 Deer Morgan-South Rich Limited Entry on General SeasonMuzzleloader Male Only 8 8 3 37.5 4.1 3.6
+DB1105 Deer East Canyon Limited Entry HAMSS Male Only 6 6 5 83.3 6.5 4.3
+DB1106 Deer Thousand Lakes Limited Entry Archery Restricted Male Only 20 18 3 16.7 5.3 2.6
+DB1107 Deer Thousand Lakes Limited Entry Muzzleloader Restricted Male Only 20 18 5 27.8 4.0 2.6
+DB1108 Deer Thousand Lakes Limited Entry Rifle Restricted Male Only 22 22 12 54.5 3.8 4.1
+DB1109 Deer Thousand Lakes Limited Entry Multiseason Restricted Male Only 2 2 2 100.0 3.5 4.0
+DB1110 Deer Beaver, East Limited Entry on General SeasonMuzzleloader Male Only 10 10 4 40.0 8.3 3.3
+DB1111 Deer Beaver, West Limited Entry on General SeasonMuzzleloader Male Only 5 5 5 100.0 6.8 3.6
+DB1112 Deer West Desert, Swasey Limited Entry on General SeasonMuzzleloader Male Only 4 4 1 25.0 7.0 2.7
+DB1113 Deer Oquirrh/Tintic Limited Entry on General SeasonMuzzleloader Male Only 12 11 11 100.0 4.8 3.8
+DB1114 Deer Cedar/Stansbury Limited Entry on General SeasonMuzzleloader Male Only 6 6 2 33.3 6.2 3.2
+DB1115 Deer Henry Mtns, Little Rockies Limited Entry Any Legal Weapon Male Only 5 5 2 40.0 11.8 1.2
+DB1116 Deer San Juan, Mancos Mesa Limited Entry HAMSS Male Only 4 4 2 50.0 13.8 2.8
+2 of 19
+
+----- PAGE 3 TEXT -----
+2025 Utah Big Game Harvest
+Average
+Permit Hunter Harves Percent Averag Satisfactio
+Hunt # Species Hunt Name Hunt Type Weapon Sex Type s s t success e Days n
+DB1119 Deer Moab Valley Limited Entry Any Legal Weapon Male Only 9 9 4 44.4 6.0 3.7
+DB1120 Deer Castle Valley Limited Entry Any Legal Weapon Male Only 15 15 12 80.0 5.9 4.4
+DB1200 Deer Alton CWMU Any Legal Weapon Male Only 20 20 18 90.0 5.0 4.7
+DB1201 Deer Alton CWMU Management Any Legal Weapon Male Only 5 5 5 100.0 2.6 4.8
+DB1202 Deer Antelope Creek CWMU Any Legal Weapon Male Only 3 2 1 50.0 7.0 3.0
+DB1203 Deer Avintaquin Canyon CWMU Any Legal Weapon Male Only 2 2 2 100.0 2.0 5.0
+DB1204 Deer Bally Watts CWMU Any Legal Weapon Male Only 9 9 7 77.8 1.8 5.0
+DB1205 Deer Bar J Ranch CWMU Any Legal Weapon Male Only 4 4 2 50.0 3.5 3.5
+DB1206 Deer Bear Mountain CWMU Any Legal Weapon Male Only 11 11 11 100.0 3.3 4.7
+DB1207 Deer Bear Springs CWMU Any Legal Weapon Male Only 3 3 2 66.7 3.3 5.0
+DB1208 Deer Black Hawk CWMU Any Legal Weapon Male Only 7 7 7 100.0 4.0 4.8
+DB1209 Deer Blind Spring CWMU Any Legal Weapon Male Only 5 5 4 80.0 3.0 4.8
+DB1211 Deer Blue Spring Hills CWMU Any Legal Weapon Male Only 10 10 10 100.0 4.8 4.0
+DB1212 Deer Bluebell CWMU Any Legal Weapon Male Only 10 10 10 100.0 3.3 5.0
+DB1213 Deer Boobe Hole CWMU Any Legal Weapon Male Only 18 18 8 44.4 4.1 4.1
+DB1215 Deer Buckhorn Ranch CWMU Any Legal Weapon Male Only 5 5 3 60.0 2.0 3.7
+DB1216 Deer Castle Valley Outdoors CWMU Any Legal Weapon Male Only 7 7 7 100.0 2.6 4.6
+DB1217 Deer Causey Spring CWMU Any Legal Weapon Male Only 13 13 12 92.3 3.0 4.9
+DB1219 Deer Chimney Rock CWMU Any Legal Weapon Male Only 16 15 13 86.7 3.7 4.6
+DB1222 Deer Coldwater Ranch CWMU Any Legal Weapon Male Only 12 12 12 100.0 2.2 5.0
+DB1224 Deer Cotton Thomas CWMU Any Legal Weapon Male Only 10 10 9 90.0 4.6 4.1
+DB1227 Deer Deer Haven CWMU Any Legal Weapon Male Only 16 13 13 100.0 5.8 4.6
+DB1228 Deer Deseret CWMU Any Legal Weapon Male Only 83 83 70 84.3 3.2 4.7
+DB1229 Deer Dilly Ranch CWMU Any Legal Weapon Male Only 10 10 9 90.0 3.7 4.8
+DB1230 Deer Double R Ranch CWMU Any Legal Weapon Male Only 16 16 14 87.5 3.0 4.9
+DB1231 Deer Dove Creek CWMU Any Legal Weapon Male Only 10 10 9 90.0 4.6 4.7
+DB1232 Deer Durst Mountain CWMU Any Legal Weapon Male Only 7 7 5 71.4 3.2 4.8
+DB1233 Deer East Fork Chalk Creek CWMU Any Legal Weapon Male Only 40 40 31 77.5 6.4 4.3
+DB1234 Deer East Zion CWMU Any Legal Weapon Male Only 10 10 8 80.0 7.0 4.6
+DB1236 Deer Engineer Springs CWMU Any Legal Weapon Male Only 1 1 1 100.0 5.0 4.0
+DB1237 Deer Ensign Ranches CWMU Any Legal Weapon Male Only 31 31 28 90.3 3.3 5.0
+DB1238 Deer Folley Ridge CWMU Any Legal Weapon Male Only 13 13 10 76.9 3.4 4.2
+DB1239 Deer Fort Ranch CWMU Any Legal Weapon Male Only 2 2 2 100.0 3.0 5.0
+DB1240 Deer George Creek CWMU Any Legal Weapon Male Only 7 6 3 50.0 6.5 4.3
+DB1241 Deer Golden Spike CWMU Any Legal Weapon Male Only 5 5 5 100.0 3.5 5.0
+DB1242 Deer Grass Valley/Clark Canyon CWMU Any Legal Weapon Male Only 104 102 93 91.2 3.7 4.5
+DB1243 Deer Grazing Pasture CWMU Any Legal Weapon Male Only 10 10 7 70.0 5.0 4.7
+DB1244 Deer Green Canyon CWMU Any Legal Weapon Male Only 9 7 5 71.4 7.3 4.9
+DB1245 Deer Guildersleeve CWMU Any Legal Weapon Male Only 10 10 8 80.0 4.0 4.5
+DB1246 Deer Hardscrabble CWMU Any Legal Weapon Male Only 13 13 8 61.5 4.2 3.6
+DB1248 Deer Heaston East CWMU Any Legal Weapon Male Only 20 20 18 90.0 3.0 4.8
+DB1249 Deer Hiawatha CWMU Any Legal Weapon Male Only 8 7 6 85.7 3.3 3.3
+DB1250 Deer Indian Creek CWMU Any Legal Weapon Male Only 3 3 2 66.7 1.7 3.3
+DB1251 Deer Indian Head CWMU Any Legal Weapon Male Only 14 14 12 85.7 3.5 4.8
+DB1252 Deer Ingham Peak CWMU Any Legal Weapon Male Only 34 32 32 100.0 4.0 4.5
+DB1253 Deer Circle E Ranch CWMU Any Legal Weapon Male Only 7 7 7 100.0 1.4 5.0
+DB1255 Deer Johnson Mountain Ranch CWMU Any Legal Weapon Male Only 2 2 0 0.0 9.5 2.5
+DB1256 Deer Junction Valley CWMU Any Legal Weapon Male Only 47 47 34 72.3 3.5 4.6
+DB1258 Deer Little Red Creek CWMU Any Legal Weapon Male Only 9 9 7 77.8 3.3 4.7
+DB1259 Deer Lone Tree Tunnel Hollow CWMU Any Legal Weapon Male Only 8 8 7 87.5 3.3 4.0
+DB1260 Deer Middle Ridge CWMU Any Legal Weapon Male Only 9 9 6 66.7 4.7 4.7
+DB1261 Deer Minnie Maud Ridge CWMU Any Legal Weapon Male Only 45 45 27 60.0 5.6 3.7
+DB1263 Deer Moon Ranch CWMU Any Legal Weapon Male Only 10 10 10 100.0 5.1 2.4
+DB1264 Deer Mountain Meadow CWMU Any Legal Weapon Male Only 6 6 6 100.0 3.5 4.8
+DB1265 Deer Mountain Top CWMU Any Legal Weapon Male Only 11 10 5 50.0 3.9 4.1
+DB1266 Deer Mt Carmel CWMU Any Legal Weapon Male Only 21 21 14 66.7 4.6 3.6
+DB1269 Deer North Promontory CWMU Any Legal Weapon Male Only 6 6 6 100.0 2.5 4.7
+DB1270 Deer Nucor West CWMU Any Legal Weapon Male Only 11 11 11 100.0 2.8 4.8
+DB1271 Deer Oak Ranch CWMU Any Legal Weapon Male Only 4 4 3 75.0 4.8 5.0
+DB1272 Deer Old Woman Plateau CWMU Any Legal Weapon Male Only 12 12 8 66.7 4.9 3.5
+DB1273 Deer Park Valley Hereford CWMU Any Legal Weapon Male Only 24 23 17 73.9 3.2 3.8
+3 of 19
+
+----- PAGE 19 TEXT -----
+2025 Utah Big Game Harvest
+Average
+Permit Hunter Harves Percent Averag Satisfactio
+Hunt # Species Hunt Name Hunt Type Weapon Sex Type s s t success e Days n
+PD1059 Pronghorn Parker Mtn, Plains Antlerless Any Legal Weapon Female Only 28 23 19 82.6 1.7 4.3
+PD1060 Pronghorn Parker Mtn, Plains Antlerless Any Legal Weapon Female Only 39 35 30 85.7 2.0 3.7
+RE1000 Rocky Mountain Bighorn Sheep Box Elder, Newfoundland Mtn Antlerless Any Legal Weapon Female Only 5 5 4 80.0 2.0 4.0
+RS0001 Rocky Mountain Bighorn Sheep Rocky Mountain Bighorn Sheep - Statewide PermitSportsman Any Legal Weapon Male Only 2 2 2 100.0 1.0 5.0
+RS1000 Rocky Mountain Bighorn Sheep Antelope Island Conservation Any Legal Weapon Male Only 1 1 1 100.0 2.0 5.0
+RS1001 Rocky Mountain Bighorn Sheep Book Cliffs, South Conservation Any Legal Weapon Male Only 1 1 1 100.0 20.0 2.0
+RS1003 Rocky Mountain Bighorn Sheep Box Elder, Newfoundland Mtn Conservation Any Legal Weapon Male Only 1 1 1 100.0 2.0 5.0
+RS1006 Rocky Mountain Bighorn Sheep Nine Mile, Gray Canyon Conservation Any Legal Weapon Male Only 1 1 1 100.0 15.0 5.0
+RS6700 Rocky Mountain Bighorn Sheep Antelope Island OIAL Any Legal Weapon Male Only 1 1 1 100.0 1.0 5.0
+RS6701 Rocky Mountain Bighorn Sheep Book Cliffs, South OIAL Any Legal Weapon Male Only 6 6 6 100.0 8.3 4.2
+RS6703 Rocky Mountain Bighorn Sheep Box Elder, Newfoundland Mtn OIAL Any Legal Weapon Male Only 5 5 5 100.0 7.8 4.6
+RS6704 Rocky Mountain Bighorn Sheep Box Elder, Newfoundland Mtn OIAL Any Legal Weapon Male Only 4 4 4 100.0 2.5 5.0
+RS6708 Rocky Mountain Bighorn Sheep North Slope, Three Corners OIAL Any Legal Weapon Male Only 3 3 3 100.0 21.0 5.0
+RS6709 Rocky Mountain Bighorn Sheep North Slope, Summit/West Daggett OIAL Any Legal Weapon Male Only 4 4 4 100.0 15.8 4.8
+RS6712 Rocky Mountain Bighorn Sheep Nine Mile, Gray Canyon OIAL Any Legal Weapon Male Only 6 5 5 100.0 7.8 4.2
+RS6713 Rocky Mountain Bighorn Sheep Nine Mile, Jack Creek OIAL Any Legal Weapon Male Only 4 4 4 100.0 4.7 5.0
+RS6720 Rocky Mountain Bighorn Sheep Fillmore, Oak Creek OIAL Any Legal Weapon Male Only 4 4 4 100.0 1.3 4.5
+RS6721 Rocky Mountain Bighorn Sheep Oquirrh-Stansbury, West OIAL Any Legal Weapon Male Only 3 3 3 100.0 6.0 4.0
+RS6722 Rocky Mountain Bighorn Sheep Box Elder, Newfoundland Mtn OIAL Archery Male Only 3 3 2 66.7 14.0 4.0
+RS6724 Rocky Mountain Bighorn Sheep Wasatch Mtns, West OIAL Any Legal Weapon Male Only 2 1 1 100.0 7.5 5.0
+RS6725 Rocky Mountain Bighorn Sheep Nebo OIAL Any Legal Weapon Male Only 2 2 2 100.0 9.5 3.5
+RS6726 Rocky Mountain Bighorn Sheep Fillmore, Oak Creek OIAL Any Legal Weapon Male Only 6 6 6 100.0 2.3 5.0
+RS6727 Rocky Mountain Bighorn Sheep Fillmore, Oak Creek OIAL Archery Male Only 2 2 2 100.0 2.5 4.0
+19 of 19
+
+----- PAGE 1 TABLE -----
+Permit Hunter Harves Percent Averag Satisfactio
+Hunt # Species Hunt Name Hunt Type Weapon Sex Type s s t success e Days n | None | None | None | None | None | None | None | None | None | None | None
+BI0001 Bison Antelope Island OIAL Any Legal Weapon Hunter's Choice 7 7 7 100.0 1.0 4.8 | None | None | None | None | None | None | None | None | None | None | None
+BI1000 | Bison | Bison - Statewide Permit | Sportsman | Any Legal Weapon | Hunter's Choice | 2 | 2 | 2 | 100.0 | 1.0 | 5.0
+BI6500 Bison Antelope Island OIAL Any Legal Weapon Hunter's Choice 2 2 2 100.0 1.0 5.0 | None | None | None | None | None | None | None | None | None | None | None
+BI6503 | Bison | Henry Mtns | OIAL | Any Legal Weapon | Hunter's Choice | 15 | 15 | 14 | 93.3 | 2.4 | 4.6
+BI6504 Bison Henry Mtns OIAL Any Legal Weapon Hunter's Choice 13 13 13 100.0 4.5 4.2 | None | None | None | None | None | None | None | None | None | None | None
+BI6505 | Bison | Henry Mtns | OIAL | Any Legal Weapon | Female Only | 28 | 28 | 22 | 78.6 | 4.0 | 4.0
+BI6506 Bison Henry Mtns OIAL Any Legal Weapon Female Only 29 29 27 93.1 5.5 4.3 | None | None | None | None | None | None | None | None | None | None | None
+BI6509 | Bison | Henry Mtns | OIAL | Archery | Hunter's Choice | 3 | 3 | 2 | 66.7 | 7.0 | 4.3
+BI6516 Bison Henry Mtns OIAL Any Legal Weapon Hunter's Choice 13 13 13 100.0 3.5 4.5 | None | None | None | None | None | None | None | None | None | None | None
+BI6527 | Bison | Nine Mile | OIAL | Any Legal Weapon | Hunter's Choice | 18 | 15 | 0 | 0.0 | 9.0 | 3.6
+BI6528 Bison Book Cliffs, Little Creek/South OIAL Archery Hunter's Choice 5 5 5 100.0 2.0 5.0 | None | None | None | None | None | None | None | None | None | None | None
+BI6529 | Bison | Book Cliffs, Little Creek/South | OIAL | Any Legal Weapon | Female Only | 5 | 5 | 4 | 80.0 | 1.8 | 4.8
+BI6531 Bison Book Cliffs, Little Creek/South OIAL Any Legal Weapon Hunter's Choice 8 7 6 85.7 3.7 3.7 | None | None | None | None | None | None | None | None | None | None | None
+BI6532 | Bison | Book Cliffs, Bitter Creek | OIAL | Archery | Hunter's Choice | 4 | 3 | 3 | 100.0 | 2.0 | 5.0
+BI6534 Bison Book Cliffs, Bitter Creek OIAL Any Legal Weapon Hunter's Choice 5 4 4 100.0 2.5 3.8 | None | None | None | None | None | None | None | None | None | None | None
+BI6535 | Bison | Book Cliffs, Bitter Creek | OIAL | Any Legal Weapon | Hunter's Choice | 5 | 5 | 5 | 100.0 | 4.2 | 4.4
+BI6536 Bison Book Cliffs, Bitter Creek OIAL Any Legal Weapon Female Only 3 3 2 66.7 4.3 4.7 | None | None | None | None | None | None | None | None | None | None | None
+BI6537 | Bison | Book Cliffs, Little Creek/South | OIAL | Any Legal Weapon | Hunter's Choice | 11 | 11 | 10 | 90.9 | 3.7 | 4.6
+DA1001 Deer Box Elder, West Bear River Antlerless Any Legal Weapon Female Only 29 22 5 22.7 4.4 3.0 | None | None | None | None | None | None | None | None | None | None | None
+DA1002 | Deer | Box Elder, West Bear River | Antlerless | Any Legal Weapon | Female Only | 29 | 17 | 3 | 17.6 | 2.4 | 2.8
+DA1003 Deer Monroe/Plateau, Sevier Valley Antlerless Archery, Muzzleloader, Shotgun Female Only 14 7 1 14.3 2.7 3.8 | None | None | None | None | None | None | None | None | None | None | None
+DA1009 | Deer | Pine Valley, Enterprise | Antlerless | Any Legal Weapon | Female Only | 25 | 23 | 23 | 100.0 | 1.6 | 4.6
+DA1011 Deer George Creek CWMU Antlerless Any Legal Weapon Female Only 5 5 4 80.0 1.4 4.6 | None | None | None | None | None | None | None | None | None | None | None
+DA1012 | Deer | Junction Valley | CWMU Antlerless | Any Legal Weapon | Female Only | 15 | 14 | 14 | 100.0 | 1.8 | 5.0
+DA1013 Deer Mt Carmel CWMU Antlerless Any Legal Weapon Female Only 5 4 3 75.0 2.0 4.8 | None | None | None | None | None | None | None | None | None | None | None
+DA1018 | Deer | Pine Valley, New Harmony | Antlerless | Archery, Muzzleloader, Shotgun | Female Only | 18 | 15 | 8 | 53.3 | 5.1 | 3.4
+DA1027 Deer East Canyon, Davis-North Salt Lake Antlerless Any Legal Weapon Female Only 30 27 19 70.4 2.7 4.2 | None | None | None | None | None | None | None | None | None | None | None
+DA1030 | Deer | Nine Mile, Price River Valley | Antlerless | Archery | Female Only | 24 | 14 | 2 | 14.3 | 3.8 | 2.8
+DA1031 Deer Oquirrh-Stansbury, Settlement Cyn Antlerless Archery Female Only 20 15 11 73.3 4.7 3.5 | None | None | None | None | None | None | None | None | None | None | None

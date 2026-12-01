@@ -1,2 +1,155 @@
-URL: https://wildlife.utah.gov/pdf/annual_reports/big_game/25_bg_report.pdf
-ERROR: HTTP Error 404: Not Found
+URL: https://wildlife.utah.gov/pdf/bg/2024/2024_le_oial_all.pdf
+FINAL: https://wildlife.utah.gov/pdf/bg/2024/2024_le_oial_all.pdf
+TYPE: application/pdf
+DISPOSITION: 
+BYTES: 384486
+
+PDF PAGES: 19
+
+
+----- PAGE 1 TEXT -----
+2024 Once-in-a-Lifetime Bison
+Hunters Average Percent Hunter
+Hunt # Hunt name Hunt type Weapon Permits afield Harvest days success satisfaction
+BI0001 Antelope Island OIAL Any Legal Weapon 7 7 7 1.0 100.0 5.0
+BI6500 Antelope Island OIAL Any Legal Weapon 2 2 2 1.0 100.0 5.0
+BI6503 Henry Mtns OIAL Any Legal Weapon 12 12 11 2.5 90.9 4.3
+BI6504 Henry Mtns OIAL Any Legal Weapon 11 11 10 4.6 90.9 4.3
+BI6505 Henry Mtns OIAL Any Legal Weapon 6 6 5 2.8 80.0 4.0
+BI6506 Henry Mtns OIAL Any Legal Weapon 8 8 6 8.1 75.0 3.6
+BI6509 Henry Mtns OIAL Archery 4 4 4 9.3 100.0 4.3
+BI6516 Henry Mtns OIAL Any Legal Weapon 8 8 8 3.1 100.0 4.7
+BI6527 Nine Mile OIAL Any Legal Weapon 20 16 2 9.6 14.3 3.6
+BI6528 Book Cliffs, Little Creek/South OIAL Archery 3 3 1 8.7 33.3 2.0
+BI6529 Book Cliffs, Little Creek/South OIAL Any Legal Weapon 5 5 3 4.6 60.0 3.0
+BI6530 Book Cliffs, Little Creek/South OIAL Any Legal Weapon 5 5 5 4.3 100.0 4.5
+BI6532 Book Cliffs, Bitter Creek OIAL Archery 5 5 4 13.5 75.0 3.3
+BI6534 Book Cliffs, Bitter Creek OIAL Any Legal Weapon 5 5 2 6.2 40.0 2.6
+BI6535 Book Cliffs, Bitter Creek OIAL Any Legal Weapon 5 5 4 3.8 80.0 3.6
+BI6536 Book Cliffs, Bitter Creek OIAL Any Legal Weapon 3 3 3 1.0 100.0 3.5
+BI6537 Book Cliffs, Little Creek/South OIAL Any Legal Weapon 8 7 6 2.0 83.3 4.3
+Page 1 of 19
+
+----- PAGE 2 TEXT -----
+2024 Limited Entry Buck Deer
+Hunters Average Percent Hunter
+Hunt # Hunt name Hunt type Weapon Permits afield Harvest days success satisfaction
+DB0009 Antelope Island Premium Limited Entry Any Legal Weapon 1 1 1 1.0 100.0 5.0
+DB1000 Henry Mtns Premium Limited Entry Archery 11 11 11 9.7 100.0 4.7
+DB1001 Paunsaugunt Premium Limited Entry Archery 36 36 20 9.6 55.9 4.0
+DB1002 Antelope Island Premium Limited Entry Any Legal Weapon 1 1 1 2.0 100.0 4.0
+DB1003 Henry Mtns Premium Limited Entry Any Legal Weapon 28 27 26 3.8 96.2 4.0
+DB1004 Paunsaugunt Premium Limited Entry Any Legal Weapon 87 86 72 7.1 83.8 3.9
+DB1005 Henry Mtns Premium Limited Entry Muzzleloader 11 11 11 3.4 100.0 4.2
+DB1006 Paunsaugunt Premium Limited Entry Muzzleloader 30 30 23 5.2 77.8 4.0
+DB1007 Henry Mtns Premium Limited Entry Multiseason 1 1 1 14.0 100.0 2.0
+DB1008 Paunsaugunt Premium Limited Entry Multiseason 4 4 4 18.5 100.0 4.5
+DB1010 Paunsaugunt Management Buck Any Legal Weapon 21 21 19 3.0 90.5 4.0
+DB1011 Book Cliffs Limited Entry Archery 42 41 34 4.8 83.8 4.4
+DB1012 Fillmore, Oak Creek LE Limited Entry Archery 15 15 10 8.5 69.2 4.2
+DB1013 La Sal, Dolores Triangle Limited Entry Archery 4 4 4 5.8 100.0 4.5
+DB1014 San Juan, Elk Ridge Limited Entry Archery 15 15 11 9.3 73.3 3.3
+DB1015 Diamond Mtn Limited Entry Archery 29 27 25 7.7 92.0 4.2
+DB1016 West Desert, Vernon Limited Entry Archery 45 45 25 11.9 54.8 3.7
+DB1017 Book Cliffs, North Limited Entry Any Legal Weapon 101 100 91 4.5 90.6 3.6
+DB1018 Book Cliffs, South Limited Entry Any Legal Weapon 26 26 22 4.8 84.6 3.5
+DB1019 Fillmore, Oak Creek LE Limited Entry Any Legal Weapon 35 35 33 4.7 93.8 4.1
+DB1020 La Sal, Dolores Triangle Limited Entry Any Legal Weapon 11 11 10 3.7 90.0 4.3
+DB1022 San Juan, Elk Ridge Limited Entry Any Legal Weapon 42 42 30 5.3 70.7 3.1
+DB1023 Diamond Mtn Limited Entry Any Legal Weapon 102 101 97 3.1 95.8 3.8
+DB1024 West Desert, Vernon Limited Entry Any Legal Weapon 147 147 127 4.2 86.6 3.7
+DB1025 Book Cliffs Limited Entry Muzzleloader 44 44 32 4.2 73.8 3.8
+DB1026 Cache, Crawford Mtn Limited Entry Muzzleloader 9 9 8 4.9 87.5 4.0
+DB1028 Fillmore Limited Entry on General Season Muzzleloader 11 11 9 5.0 81.8 3.9
+DB1029 Fillmore, Oak Creek LE Limited Entry Muzzleloader 12 12 12 3.6 100.0 4.4
+DB1030 Kamas Limited Entry on General Season Muzzleloader 6 5 2 6.5 50.0 2.5
+DB1031 La Sal, Dolores Triangle Limited Entry Muzzleloader 2 2 1 5.0 50.0 3.5
+DB1032 Monroe Limited Entry on General Season Muzzleloader 5 5 3 6.6 60.0 2.6
+DB1033 Nine Mile Limited Entry on General Season Muzzleloader 6 6 5 4.0 80.0 4.2
+DB1034 Pine Valley Limited Entry on General Season Muzzleloader 17 17 12 6.2 70.6 2.9
+DB1036 Thousand Lakes Limited Entry on General Season Muzzleloader 4 4 2 5.3 50.0 3.0
+DB1037 San Juan, Elk Ridge Limited Entry Muzzleloader 17 17 14 5.1 82.4 4.0
+DB1038 Diamond Mtn Limited Entry Muzzleloader 30 30 25 4.1 82.1 3.3
+DB1039 Yellowstone Limited Entry on General Season Muzzleloader 6 6 4 5.8 60.0 3.0
+DB1040 Southwest Desert Limited Entry on General Season Muzzleloader 5 5 2 8.2 40.0 3.4
+DB1041 Wasatch Mtns, East Limited Entry on General Season Muzzleloader 25 25 20 5.5 78.3 3.9
+DB1042 West Desert, Vernon Limited Entry Muzzleloader 47 46 27 5.2 58.1 3.2
+DB1043 Zion Limited Entry on General Season Muzzleloader 16 15 11 6.9 73.3 2.9
+DB1044 Book Cliffs Limited Entry Multiseason 7 7 7 15.8 100.0 3.8
+DB1045 Fillmore, Oak Creek LE Limited Entry Multiseason 1 1 1 10.0 100.0 4.0
+DB1046 San Juan, Elk Ridge Limited Entry Multiseason 2 2 2 21.5 100.0 4.0
+DB1047 Diamond Mtn Limited Entry Multiseason 4 3 3 8.3 100.0 4.0
+DB1048 West Desert, Vernon Limited Entry Multiseason 6 6 6 14.5 100.0 3.7
+Page 2 of 19
+
+----- PAGE 3 TEXT -----
+2024 Limited Entry Buck Deer
+Hunters Average Percent Hunter
+Hunt # Hunt name Hunt type Weapon Permits afield Harvest days success satisfaction
+DB1053 Mt Dutton Limited Entry on General Season Muzzleloader 4 4 3 4.0 75.0 3.5
+DB1054 Ogden Limited Entry on General Season Muzzleloader 9 7 5 4.3 71.4 3.4
+DB1055 Fishlake Limited Entry on General Season Muzzleloader 6 5 4 6.0 80.0 2.6
+DB1058 Paunsaugunt Cactus Buck Any Legal Weapon 29 28 13 5.4 48.0 3.2
+DB1059 Beaver Limited Entry on General Season Muzzleloader 8 8 6 6.4 75.0 3.4
+DB1065 North Slope Limited Entry on General Season Muzzleloader 12 12 9 5.3 75.0 4.0
+DB1073 Paunsaugunt Management Buck Archery 4 4 4 7.8 100.0 4.5
+DB1074 Paunsaugunt Management Buck Muzzleloader 3 3 2 5.3 66.7 1.7
+DB1077 Box Elder Limited Entry on General Season Muzzleloader 23 21 14 3.8 65.0 3.8
+DB1078 Cache Limited Entry on General Season Muzzleloader 6 6 4 5.6 60.0 3.8
+DB1079 Manti/San Rafael Limited Entry on General Season Muzzleloader 39 38 29 6.1 77.1 3.1
+DB1080 Nebo Limited Entry on General Season Muzzleloader 23 23 18 6.2 76.2 3.5
+DB1081 La Sal, La Sal Mtns Limited Entry on General Season Muzzleloader 7 7 2 6.7 28.6 2.4
+DB1082 Oquirrh-Stansbury Limited Entry on General Season Muzzleloader 13 13 12 4.7 92.3 3.5
+DB1083 Panguitch Lake Limited Entry on General Season Muzzleloader 8 7 4 6.3 57.1 3.9
+DB1084 Boulder/Kaiparowits Limited Entry on General Season Muzzleloader 9 9 4 5.3 44.4 2.8
+DB1085 San Juan, Abajo Mtns Limited Entry on General Season Muzzleloader 9 8 7 6.0 87.5 3.3
+DB1086 Vernal/Bonanza Limited Entry on General Season Muzzleloader 5 5 5 4.0 100.0 4.2
+DB1087 Wasatch Mtns, West Limited Entry on General Season Muzzleloader 30 29 13 5.5 46.4 2.9
+DB1088 West Desert, Tintic Limited Entry on General Season Muzzleloader 5 5 4 7.0 80.0 3.2
+DB1089 West Desert, West Limited Entry on General Season Muzzleloader 3 3 0 8.0 0.0 1.0
+DB1090 Book Cliffs, Floy Canyon Limited Entry HAMSS 5 5 5 6.4 100.0 4.2
+DB1091 Kaiparowits HAMSS Limited Entry HAMSS 4 4 4 14.7 100.0 3.0
+DB1094 Myton Limited Entry Other Muzzleloader 18 16 9 6.9 56.3 3.2
+DB1100 Chalk Creek Limited Entry on General Season Muzzleloader 10 10 9 4.7 88.9 3.6
+DB1101 East Canyon Limited Entry on General Season Muzzleloader 6 5 2 4.8 50.0 3.8
+DB1103 Morgan-South Rich Limited Entry on General Season Muzzleloader 6 6 3 4.8 50.0 3.7
+DB1105 East Canyon Limited Entry HAMSS 5 5 3 6.3 50.0 4.0
+DB1200 Alton CWMU Any Legal Weapon 21 21 18 4.9 85.7 4.6
+DB1201 Alton CWMU Management Any Legal Weapon 5 5 5 2.6 100.0 5.0
+DB1202 Antelope Creek CWMU Any Legal Weapon 3 3 2 11.0 50.0 2.5
+DB1203 Avintaquin Canyon CWMU Any Legal Weapon 11 11 5 4.1 44.4 4.0
+DB1204 Bally Watts CWMU Any Legal Weapon 9 8 7 4.3 87.5 4.5
+DB1206 Bear Mountain CWMU Any Legal Weapon 10 10 9 3.3 85.7 4.4
+DB1207 Bear Springs CWMU Any Legal Weapon 4 4 2 2.8 50.0 4.5
+DB1208 Black Hawk CWMU Any Legal Weapon 9 9 5 3.5 50.0 2.8
+DB1209 Blind Spring CWMU Any Legal Weapon 9 9 9 3.2 100.0 4.5
+DB1211 Blue Spring Hills CWMU Any Legal Weapon 9 9 9 5.1 100.0 4.7
+DB1212 Bluebell CWMU Any Legal Weapon 10 10 8 5.0 75.0 4.3
+DB1213 Boobe Hole CWMU Any Legal Weapon 18 18 7 4.8 37.5 3.1
+DB1215 Buckhorn Ranch CWMU Any Legal Weapon 6 6 4 3.8 60.0 4.6
+DB1217 Causey Spring CWMU Any Legal Weapon 12 12 11 2.7 88.9 4.8
+DB1219 Chimney Rock CWMU Any Legal Weapon 16 16 14 3.3 86.7 4.2
+DB1222 Coldwater Ranch CWMU Any Legal Weapon 12 12 11 3.5 90.9 5.0
+DB1224 Cotton Thomas CWMU Any Legal Weapon 10 10 9 3.6 88.9 4.4
+DB1227 Deer Haven CWMU Any Legal Weapon 19 19 17 4.1 88.9 4.6
+Page 3 of 19
+
+----- PAGE 19 TEXT -----
+2024 Once-in-a-Lifetime Rocky Mountain Bighorn Sheep
+Hunters Average Percent Hunter
+Hunt # Hunt name Hunt type Weapon Permits afield Harvest days success satisfaction
+RS6701 Book Cliffs, South OIAL Any Legal Weapon 6 6 6 9.3 100.0 4.3
+RS6703 Box Elder, Newfoundland Mtn OIAL Any Legal Weapon 6 6 6 4.3 100.0 4.8
+RS6704 Box Elder, Newfoundland Mtn OIAL Any Legal Weapon 6 6 6 2.3 100.0 4.8
+RS6708 North Slope, Three Corners OIAL Any Legal Weapon 2 2 2 18.5 100.0 4.5
+RS6709 North Slope, Summit/West Daggett OIAL Any Legal Weapon 3 3 3 16.3 100.0 4.7
+RS6712 Nine Mile, Gray Canyon OIAL Any Legal Weapon 6 6 5 6.3 83.3 3.8
+RS6713 Nine Mile, Jack Creek OIAL Any Legal Weapon 4 4 4 6.3 100.0 4.8
+RS6720 Fillmore, Oak Creek OIAL Any Legal Weapon 4 4 4 1.3 100.0 5.0
+RS6721 Oquirrh-Stansbury, West OIAL Any Legal Weapon 4 4 4 10.0 100.0 4.8
+RS6722 Box Elder, Newfoundland Mtn OIAL Archery 3 3 3 8.0 100.0 4.5
+RS6724 Wasatch Mtns, West OIAL Any Legal Weapon 4 4 4 15.3 100.0 4.3
+RS6725 Nebo OIAL Any Legal Weapon 2 2 2 9.5 100.0 5.0
+RS6726 Fillmore, Oak Creek OIAL Any Legal Weapon 5 5 5 1.6 100.0 4.6
+RS6727 Fillmore, Oak Creek OIAL Archery 2 2 2 4.5 100.0 4.5
+Page 19 of 19

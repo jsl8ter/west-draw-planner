@@ -1,2 +1,2 @@
-URL: https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf
+URL: https://wildlife.utah.gov/pdf/bg/2025/2025_le_oial_all.pdf
 ERROR: HTTP Error 404: Not Found

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-05T12:11:57Z",
+ "generated": "2026-12-01T11:28:46Z",
  "layers": [
   {
    "id": "CO",
@@ -33,7 +33,7 @@
     "Shape__Length",
     "GlobalID"
    ],
-   "bytes": 476715,
+   "bytes": 476795,
    "values": [
     "1",
     "10",
@@ -456,7 +456,7 @@
    "url": "https://dwrmapserv.utah.gov/dwrarcgis/rest/services/hunt/Boundaries_and_Tables_for_HuntP/FeatureServer/0",
    "format": "geojson",
    "field": "Boundary_Name",
-   "count": 675,
+   "count": 673,
    "layer_name": "UDWR.DWRADMIN.DWR_Hunt_Boundaries_combined",
    "fields": [
     "OBJECTID",
@@ -468,10 +468,9 @@
     "BTYPE",
     "NOTES"
    ],
-   "bytes": 2668229,
+   "bytes": 2490263,
    "values": [
     "$100 Coyote Bounty",
-    "$50 Coyote Bounty",
     "5S",
     "Allen Ranch",
     "Alton",
@@ -869,7 +868,8 @@
     "Oquirrh",
     "Oquirrh Extended Archery Area",
     "Oquirrh-Stansbury",
-    "Oquirrh-Stansbury, East"
+    "Oquirrh-Stansbury, East",
+    "Oquirrh-Stansbury, Oquirrh Mtns"
    ]
   },
   {

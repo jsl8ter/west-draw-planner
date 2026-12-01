@@ -1,0 +1,584 @@
+{
+ "state": "AZ",
+ "ratings": {
+  "E": {
+   "2A": {
+    "s": 2,
+    "why": "Limited-opportunity any-elk unit; few bulls, private ag access needed; AZGFD avg 5-7 pts on tiny samples",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "2C": {
+    "s": 3,
+    "why": "Shares Unit 1/2B/2C hunt: 300-320in common, 340+ doable; called the lower-producing alternative-mgmt area",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting",
+    "basis": "region",
+    "conf": "med"
+   },
+   "5BN": {
+    "s": 3,
+    "why": "330in+ on archery hunt, some big bulls remain; AZGFD 2021 avg 6.1-6.6 pts vs 6.7-7.0 in top units",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "5BS": {
+    "s": 3,
+    "why": "320-340in on early hunts; strong herd, crowded late rifle; AZGFD 2021 archery avg 6.1 pts",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "7E": {
+    "s": 3,
+    "why": "Not expected over 340in; mostly raghorns and 6-pts, quality recovering; AZGFD avg 5.3-6.1 pts. Low end of 3",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "7W": {
+    "s": 3,
+    "why": "320in+ archery; herd declining and tag numbers hold quality down; AZGFD 2021 avg 6.0 pts early, 4.3 late",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "16A": {
+    "s": 2,
+    "why": "Hualapai Mtns; elk in low numbers, handful of any-elk tags; AZGFD 2021 only 4 bulls (5.5-6.5 pts). Thin data",
+    "src": "https://next.gohunt.com/tools/profiles/arizona/units/big-game-unit-16a",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "19A": {
+    "s": 2,
+    "why": "Bulls mostly under 300in, a few 300+; low population and too many tags; AZGFD 2021 avg 5.3-5.4 pts",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "21": {
+    "s": 3,
+    "why": "320in+ potential but low elk numbers in steep chaparral; AZGFD 2021 avg 5.9-6.4 pts on small harvest",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "22N": {
+    "s": 3,
+    "why": "Unit 22 rated 320in+; early hunts solid (AZGFD avg 7.0 pts), crowded late hunts avg only 4.0-4.8 pts",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "22S": {
+    "s": 3,
+    "why": "Unit 22 rated 320in+; fewer elk than 22N but better average bull; AZGFD 2021 general hunt avg 5.7 pts",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "23N": {
+    "s": 4,
+    "why": "340-350in+; alternative-mgmt Unit 23; AZGFD 2021 avg 6.6-6.8 pts, on par with Units 9/10/3A-3C",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "23S": {
+    "s": 4,
+    "why": "350in+ potential in low-density canyon country of alt-mgmt Unit 23; drought shrinks antlers; small harvest",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "28": {
+    "s": 2,
+    "why": "Peripheral limited any-elk hunt; AZGFD 2021 shows 6 bulls averaging 5.7 points. No score data found",
+    "src": "https://s3-us-west-2.amazonaws.com/azgfd-portal-wordpress-pantheon/wp-content/uploads/archive/2021-AZ-Elk-Harvest-Summary.pdf",
+    "basis": "unit",
+    "conf": "low"
+   }
+  },
+  "D": {
+   "12AE": {
+    "s": 4,
+    "why": "East Kaibab: 175-185in per Huntin' Fool, 180in+ per GOHUNT; trophy-managed Kaibab herd",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "12AW": {
+    "s": 4,
+    "why": "West Kaibab: 175-190in+ per Huntin' Fool, 180in+ per GOHUNT; late hunt is the better one",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "12BW": {
+    "s": 4,
+    "why": "175-190in+ on late hunt with migrating deer, only 160-170in on early hunt; GOHUNT lists 190in+",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "37B": {
+    "s": 3,
+    "why": "Late 15-tag hunt estimated 170-180in; deer few and far between; general hunts likely lower",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "37A": {
+    "s": 2,
+    "why": "Named among better southern mule deer units but deer sparse; opportunity-managed, no score cited",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "36C": {
+    "s": 2,
+    "why": "Named among better southern mule deer units but deer few; opportunity-managed, no score cited",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "1": {
+    "s": 2,
+    "why": "GOHUNT lists as a decent opportunity option outside Kaibab/Strip; smaller antlers, drought-affected",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "23": {
+    "s": 2,
+    "why": "GOHUNT: decent opportunity unit, not trophy-managed; local taxidermist reports the odd 190in buck",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "22": {
+    "s": 2,
+    "why": "Opportunity unit, ~20% success; taxidermist notes good-sized bucks at times; no trophy management",
+    "src": "https://www.gameandfishmag.com/editorial/southwest-public-land-deer-forecast/192332",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "41": {
+    "s": 2,
+    "why": "Low-density SW desert; Eagletails hold some very large bucks, but typical desert buck is modest",
+    "src": "https://www.gameandfishmag.com/editorial/hunting_mule-deer-blacktail-deer-hunting_rm_1109_01/194488",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "42": {
+    "s": 2,
+    "why": "Low-density SW desert; biggest bucks on thick desert floor are rarely killed; typical buck modest",
+    "src": "https://www.gameandfishmag.com/editorial/hunting_mule-deer-blacktail-deer-hunting_rm_1109_01/194488",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "44B": {
+    "s": 2,
+    "why": "Plomosa Mtns desert herd, drought-reduced; quality bucks exist but low density; no scores cited",
+    "src": "https://www.gameandfishmag.com/editorial/hunting_mule-deer-blacktail-deer-hunting_rm_1109_01/194488",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "3B": {
+    "s": 2,
+    "why": "Standard-mgmt unit beside 3A/3C (160-170in); AZ units outside Kaibab/Strip/3A-3C run for opportunity",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "2A": {
+    "s": 2,
+    "why": "N. AZ standard-mgmt unit: all units outside Kaibab/Strip/3A-3C are opportunity hunts with quality kept low",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "2B": {
+    "s": 2,
+    "why": "N. AZ standard-mgmt unit: all units outside Kaibab/Strip/3A-3C are opportunity hunts with quality kept low",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "2C": {
+    "s": 2,
+    "why": "N. AZ standard-mgmt unit: all units outside Kaibab/Strip/3A-3C are opportunity hunts with quality kept low",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "4A": {
+    "s": 2,
+    "why": "N. AZ standard-mgmt unit: all units outside Kaibab/Strip/3A-3C are opportunity hunts with quality kept low",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "4B": {
+    "s": 2,
+    "why": "N. AZ standard-mgmt unit: all units outside Kaibab/Strip/3A-3C are opportunity hunts with quality kept low",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "5A": {
+    "s": 2,
+    "why": "N. AZ standard-mgmt unit: all units outside Kaibab/Strip/3A-3C are opportunity hunts with quality kept low",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "5B": {
+    "s": 2,
+    "why": "N. AZ standard-mgmt unit: all units outside Kaibab/Strip/3A-3C are opportunity hunts with quality kept low",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "6B": {
+    "s": 2,
+    "why": "N. AZ standard-mgmt unit: all units outside Kaibab/Strip/3A-3C are opportunity hunts with quality kept low",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "7": {
+    "s": 2,
+    "why": "N. AZ standard-mgmt unit: all units outside Kaibab/Strip/3A-3C are opportunity hunts with quality kept low",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "11M": {
+    "s": 2,
+    "why": "N. AZ standard-mgmt unit: all units outside Kaibab/Strip/3A-3C are opportunity hunts with quality kept low",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "15A": {
+    "s": 2,
+    "why": "W/central AZ standard-mgmt unit: opportunity hunt, quality kept low by tag numbers; no unit score data",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "15B": {
+    "s": 2,
+    "why": "W/central AZ standard-mgmt unit: opportunity hunt, quality kept low by tag numbers; no unit score data",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "15C": {
+    "s": 2,
+    "why": "W/central AZ standard-mgmt unit: opportunity hunt, quality kept low by tag numbers; no unit score data",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "15D": {
+    "s": 2,
+    "why": "W/central AZ standard-mgmt unit: opportunity hunt, quality kept low by tag numbers; no unit score data",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "16A": {
+    "s": 2,
+    "why": "W/central AZ standard-mgmt unit: opportunity hunt, quality kept low by tag numbers; no unit score data",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "17B": {
+    "s": 2,
+    "why": "W/central AZ standard-mgmt unit: opportunity hunt, quality kept low by tag numbers; no unit score data",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "18A": {
+    "s": 2,
+    "why": "W/central AZ standard-mgmt unit: opportunity hunt, quality kept low by tag numbers; no unit score data",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "18B": {
+    "s": 2,
+    "why": "W/central AZ standard-mgmt unit: opportunity hunt, quality kept low by tag numbers; no unit score data",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "19A": {
+    "s": 2,
+    "why": "W/central AZ standard-mgmt unit: opportunity hunt, quality kept low by tag numbers; no unit score data",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "19B": {
+    "s": 2,
+    "why": "W/central AZ standard-mgmt unit: opportunity hunt, quality kept low by tag numbers; no unit score data",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "20A": {
+    "s": 2,
+    "why": "W/central AZ standard-mgmt unit: opportunity hunt, quality kept low by tag numbers; no unit score data",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "20B": {
+    "s": 2,
+    "why": "W/central AZ standard-mgmt unit: opportunity hunt, quality kept low by tag numbers; no unit score data",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "20C": {
+    "s": 2,
+    "why": "W/central AZ standard-mgmt unit: opportunity hunt, quality kept low by tag numbers; no unit score data",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "21": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "24A": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "24B": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "28": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "29": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "30A": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "30B": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "31": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "32": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "33": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "34B": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "35A": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "35B": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "36A": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "36B": {
+    "s": 2,
+    "why": "Central/south AZ: GOHUNT says drought-reduced antlers, opportunity hunts; big bucks rare, go to locals",
+    "src": "https://next.gohunt.com/browse/application-strategies/application-strategy-arizona-deer-sheep-and-bison",
+    "basis": "region",
+    "conf": "low"
+   },
+   "40A": {
+    "s": 2,
+    "why": "SW desert unit: low-density desert mule deer, smaller antlers on average with rare giants; no unit data",
+    "src": "https://www.gameandfishmag.com/editorial/hunting_mule-deer-blacktail-deer-hunting_rm_1109_01/194488",
+    "basis": "region",
+    "conf": "low"
+   },
+   "43A": {
+    "s": 2,
+    "why": "SW desert unit: low-density desert mule deer, smaller antlers on average with rare giants; no unit data",
+    "src": "https://www.gameandfishmag.com/editorial/hunting_mule-deer-blacktail-deer-hunting_rm_1109_01/194488",
+    "basis": "region",
+    "conf": "low"
+   },
+   "43B": {
+    "s": 2,
+    "why": "SW desert unit: low-density desert mule deer, smaller antlers on average with rare giants; no unit data",
+    "src": "https://www.gameandfishmag.com/editorial/hunting_mule-deer-blacktail-deer-hunting_rm_1109_01/194488",
+    "basis": "region",
+    "conf": "low"
+   }
+  },
+  "C": {
+   "28": {
+    "s": 4,
+    "why": "Huntin' Fool rates 27/28 at 100-110in, same tier as 22, 23, 29 and 31",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "30B": {
+    "s": 3,
+    "why": "90-100in; moderate densities mainly in the Dragoons, private land blocks some trailheads",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "34B": {
+    "s": 3,
+    "why": "Sources split: Huntin' Fool 80-90in+, GOHUNT 100in+; good numbers, best bucks need long hikes",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "6B": {
+    "s": 3,
+    "why": "Northern edge of range: 100in+ possible but very low density in thick cover; mainly locals/guided",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "8": {
+    "s": 3,
+    "why": "Sycamore Canyon area: 100in+ possible but very low density in thick cover; mainly locals/guided",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting",
+    "basis": "unit",
+    "conf": "low"
+   }
+  },
+  "P": {
+   "6A": {
+    "s": 4,
+    "why": "80in+ potential; once top-tier, 85in+ days mostly over; archery tags halved to protect better bucks",
+    "src": "https://onx.huntinfool.com/arizona-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "7": {
+    "s": 3,
+    "why": "Quality below historic but rebounding; 82in-class buck possible only with heavy scouting",
+    "src": "https://onx.huntinfool.com/arizona-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "11M": {
+    "s": 2,
+    "why": "Archery-only metro unit; mid-70s potential with a chance at one or two bigger bucks",
+    "src": "https://onx.huntinfool.com/arizona-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "19B": {
+    "s": 3,
+    "why": "Holds most of the 17B/19B herd; 80in+ still possible; checkerboard private land limits access",
+    "src": "https://onx.huntinfool.com/arizona-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "17A": {
+    "s": 3,
+    "why": "Single hunter report: about 30 antelope, 5-6 adult bucks, none B&C-class; big-buck odds fair. Thin",
+    "src": "https://www.hunttalk.com/threads/arizona-pronghorn-unit-17a.288236/",
+    "basis": "unit",
+    "conf": "low"
+   }
+  }
+ },
+ "no_evidence": {
+  "E": [
+   "31",
+   "32"
+  ],
+  "P": [
+   "2A",
+   "2C",
+   "12A",
+   "12B",
+   "15A",
+   "15B",
+   "30A",
+   "31",
+   "32",
+   "34A",
+   "34B",
+   "35A",
+   "35B",
+   "6BN",
+   "6BS",
+   "69"
+  ]
+ },
+ "notes": "WebFetch could only open URLs returned by search, so AZGFD unit-report PDFs and most GOHUNT pages were unreadable. Elk: AZGFD 2021 harvest summary gives average antler points per hunt (unit-specific agency data) and was combined with Huntin' Fool's public unit table (onx.huntinfool.com); 'why' numbers are those sources' stated potential, which I read as the upper end of a good mature bull. Mule deer: only the Kaibab units, 37B and a few others have unit evidence; the other ~45 are scored 2 on a statewide basis (HF and GOHUNT both say everything outside Kaibab/Strip/3A-3C is opportunity-managed with smaller antlers). Treat those as '1-2, unverified per unit', and some true scores may be 1. AZGFD deer harvest summary has success only, no antler data. Elk 31/32 had no reported bull harvest. Pronghorn: no source covered the Strip, NW, 2A/2C, 6B or SE units; '69' is not a GMU I could identify. CALIBRATION DISAGREEMENTS (Huntin' Fool unit tables): Elk 1 rated 5 but HF says 300-320in common, 340+ doable (suggest 3-4); Elk 3A/3C 350+ early (4 ok). Pronghorn 3A rated 5 but HF says top end mostly 75in class (suggest 3); 9 rated 4 but 'very few 80in bucks remain' (3); 10 rated 5 but B&C bucks hard to find (4). Coues 35B, 36A, 36B rated 4 but HF lists 80-90in+ with few mature bucks (suggest 3; GOHUNT lists 100in+); 33 rated 4 but HF says 90in+, few mature bucks post-fire (3). If you keep those examples as the standard, raise my Coues 30B/34B and elk 5B/7/21/22 scores by one."
+}

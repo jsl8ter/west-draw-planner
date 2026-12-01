@@ -6,8 +6,9 @@
 "E": {
 "Beaver, East": {
 "s": 5,
-"why": "DWR 3-yr avg harvested bull age 9.4 (objective 6.5-7.0)",
-"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+"why": "Huntin Fool: strong chance at 360\"+ class bulls; DWR avg harvested bull age 9.4, oldest in Utah",
+"src": "https://onx.huntinfool.com/utah-elk-hunting",
+"audit": "2026-12"
 },
 "Book Cliffs, Bitter Creek East": {
 "s": 3,
@@ -17,12 +18,14 @@
 "Book Cliffs, Little Creek Roadless": {
 "s": 4,
 "why": "DWR 3-yr avg harvested bull age 8.0 (objective 6.5-7.0)",
-"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf",
+"rep": true
 },
 "Boulder": {
 "s": 4,
-"why": "DWR 3-yr avg harvested bull age 8.3 (objective 6.5-7.0)",
-"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+"why": "Huntin Fool: 340-360\"+ potential, high density of mature bulls; DWR avg bull age 8.3",
+"src": "https://onx.huntinfool.com/utah-elk-hunting",
+"audit": "2026-12"
 },
 "Box Elder, Grouse Creek": {
 "s": 3,
@@ -56,8 +59,9 @@
 },
 "Fillmore, Pahvant": {
 "s": 4,
-"why": "DWR 3-yr avg harvested bull age 7.6 (objective 6.5-7.0)",
-"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+"why": "Huntin Fool: quality rebounded in 2024 with 370\"+ bulls at the top end; DWR avg bull age 7.6",
+"src": "https://onx.huntinfool.com/utah-elk-hunting",
+"audit": "2026-12"
 },
 "Fishlake/Thousand Lakes": {
 "s": 3,
@@ -75,14 +79,16 @@
 "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
 },
 "Monroe": {
-"s": 5,
-"why": "DWR 3-yr avg harvested bull age 8.7 (objective 6.0-6.5)",
-"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+"s": 4,
+"why": "Huntin Fool: 340-350\"+ bull hunts, many 300-320\" bulls to pass; typical mature bull is under 360\" (age 8.7)",
+"src": "https://onx.huntinfool.com/utah-elk-hunting",
+"audit": "2026-12"
 },
 "Mt Dutton": {
 "s": 4,
-"why": "DWR 3-yr avg harvested bull age 7.8 (objective 6.0-6.5)",
-"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+"why": "Huntin Fool: 340-350\"+ potential; DWR avg bull age 7.8. Low-end 4",
+"src": "https://onx.huntinfool.com/utah-elk-hunting",
+"audit": "2026-12"
 },
 "Nebo": {
 "s": 3,
@@ -95,24 +101,28 @@
 "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
 },
 "Panguitch Lake": {
-"s": 4,
-"why": "DWR 3-yr avg harvested bull age 7.7 (objective 6.0-6.5)",
-"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+"s": 3,
+"why": "Huntin Fool: quality trending down, 340\"+ only \"possible\" (top end), so typical mature bull ~310-330\"; age 7.7",
+"src": "https://onx.huntinfool.com/utah-elk-hunting",
+"audit": "2026-12"
 },
 "San Juan Bull Elk": {
-"s": 5,
-"why": "DWR 3-yr avg harvested bull age 7.9 (objective 6.5-7.0)",
-"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+"s": 4,
+"why": "Huntin Fool: quality lower, 350\"+ \"possible\" (top end, not typical); DWR avg bull age 7.9, same as units rated 4",
+"src": "https://onx.huntinfool.com/utah-elk-hunting",
+"audit": "2026-12"
 },
 "Southwest Desert, North": {
 "s": 4,
 "why": "DWR 3-yr avg harvested bull age 8.5 (objective 3.5-4.5)",
-"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf",
+"rep": true
 },
 "Southwest Desert, South": {
-"s": 4,
-"why": "DWR 3-yr avg harvested bull age 8.2 (objective 6.0-6.5)",
-"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+"s": 3,
+"why": "Huntin Fool: quality improving, 340\"+ \"seen\" (top end), low elk numbers; typical ~310-330\" despite avg age 8.2",
+"src": "https://onx.huntinfool.com/utah-elk-hunting",
+"audit": "2026-12"
 },
 "Wasatch Mtns": {
 "s": 2,
@@ -122,17 +132,20 @@
 "West Desert, Deep Creek": {
 "s": 4,
 "why": "DWR 3-yr avg harvested bull age 7.6 (objective 3.5-4.5)",
-"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf",
+"rep": true
 },
 "Barney Top/Kaiparowits": {
-"s": 4,
-"why": "DWR 3-yr avg harvested bull age 7.6 (objective 3.5-4.5)",
-"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+"s": 3,
+"why": "Huntin Fool: holds 340\"+ \"potential\" (top end); DWR bull age swings 5.7-9.4 on few permits; typical ~310-330\"",
+"src": "https://onx.huntinfool.com/utah-elk-hunting",
+"audit": "2026-12"
 },
 "Dolores Triangle": {
 "s": 4,
 "why": "DWR avg harvested bull age 9.0, but only 1 yr (2025) of data",
-"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+"src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf",
+"rep": true
 },
 "Kamas": {
 "s": 1,
@@ -204,44 +217,52 @@
 },
 "D": {
 "Henry Mtns": {
-"s": 5,
-"why": "Premium LE; Eastmans 2026 trophy grade A; top-tier Western buck unit (reputation)",
-"src": "https://eastmans.com/utah_limited-entry_deer_2026/"
+"s": 4,
+"why": "Huntin Fool: quality improving, 180-190\"+ potential; DWR avg harvested buck age 5.5. No source shows 190\"+ typical",
+"src": "https://onx.huntinfool.com/utah-mule-deer-hunting",
+"audit": "2026-12"
 },
 "Paunsaugunt": {
-"s": 5,
-"why": "Premium LE; Eastmans 2026 trophy grade A; top-tier Western buck unit (reputation)",
-"src": "https://eastmans.com/utah_limited-entry_deer_2026/"
+"s": 4,
+"why": "Huntin Fool: good quality, 190-200\" only in wet years, so a typical mature buck is ~180-190\"",
+"src": "https://onx.huntinfool.com/utah-mule-deer-hunting",
+"audit": "2026-12"
 },
 "Antelope Island": {
 "s": 5,
-"why": "Premium LE, tiny permit count; Eastmans 2026 trophy grade A",
-"src": "https://eastmans.com/utah_limited-entry_deer_2026/"
+"why": "1 permit a year; hunter report of 35\" wide buck and 2-3 200\" bucks on island, which tag holders target. Thin",
+"src": "https://rokslide.com/forums/threads/antelope-island-mule-deer-unguided.385608/post-3962130",
+"audit": "2026-12"
 },
 "Fillmore, Oak Creek LE": {
-"s": 4,
-"why": "LE unit; Eastmans 2026 trophy grade A",
-"src": "https://eastmans.com/utah_limited-entry_deer_2026/"
+"s": 3,
+"why": "Huntin Fool: quality down since burns, holds 170-180\" potential (top end), so typical ~160-175\"",
+"src": "https://onx.huntinfool.com/utah-mule-deer-hunting",
+"audit": "2026-12"
 },
 "West Desert, Vernon": {
-"s": 4,
-"why": "LE unit; Eastmans 2026 trophy grade A",
-"src": "https://eastmans.com/utah_limited-entry_deer_2026/"
+"s": 3,
+"why": "Huntin Fool: some 180\"+ bucks but the average is 160-170\"",
+"src": "https://onx.huntinfool.com/utah-mule-deer-hunting",
+"audit": "2026-12"
 },
 "San Juan, Elk Ridge": {
 "s": 4,
 "why": "LE unit; Eastmans 2026 trophy grade B; known for mature bucks (reputation)",
-"src": "https://eastmans.com/utah_limited-entry_deer_2026/"
+"src": "https://eastmans.com/utah_limited-entry_deer_2026/",
+"rep": true
 },
 "Book Cliffs": {
 "s": 4,
 "why": "LE unit; Eastmans 2026 trophy grade B; roadless big-buck country (reputation)",
-"src": "https://eastmans.com/utah_limited-entry_deer_2026/"
+"src": "https://eastmans.com/utah_limited-entry_deer_2026/",
+"rep": true
 },
 "Dolores Triangle": {
-"s": 4,
-"why": "LE unit; Eastmans 2026 trophy grade B",
-"src": "https://eastmans.com/utah_limited-entry_deer_2026/"
+"s": 3,
+"why": "Huntin Fool: 170-180\" potential (top end), older bucks along river corridors; typical ~160-175\"",
+"src": "https://onx.huntinfool.com/utah-mule-deer-hunting",
+"audit": "2026-12"
 },
 "Diamond Mtn": {
 "s": 3,
@@ -726,49 +747,58 @@
 "AZ": {
 "E": {
 "1": {
-"s": 5,
-"why": "Alpine/White Mtns; perennial top-tier AZ bull unit (reputation)",
-"src": "https://outdoors-international.com/arizona-elk-units/"
+"s": 3,
+"why": "HF: 300-320in herd bulls common, 340 doable early archery; AZGFD 2021 avg 6.4-6.5 pts. Not a 360+ unit",
+"src": "https://onx.huntinfool.com/arizona-elk-hunting",
+"audit": "2026-12"
 },
 "9": {
-"s": 5,
-"why": "Premier tier: bulls ~370in, 380+ potential per outfitter unit guide",
-"src": "https://outdoors-international.com/arizona-elk-units/"
+"s": 4,
+"why": "HF: 360in+ is the potential on Sept hunts, not typical; AZGFD 2021 avg 6.7 pts early, 4.8 general",
+"src": "https://onx.huntinfool.com/arizona-elk-hunting",
+"audit": "2026-12"
 },
 "10": {
-"s": 5,
-"why": "Premier tier: bulls ~370in, 380+ potential; Big Boquillas giants",
-"src": "https://outdoors-international.com/arizona-elk-units/"
+"s": 4,
+"why": "HF: 350in+ potential on early Sept hunts; AZGFD 2021 avg 6.8 pts archery, 5.9 general. Typical under 360",
+"src": "https://onx.huntinfool.com/arizona-elk-hunting",
+"audit": "2026-12"
 },
 "23": {
 "s": 4,
-"why": "Premier tier per outfitter guide (~370in bulls, 380+ potential)",
-"src": "https://outdoors-international.com/arizona-elk-units/"
+"why": "HF: 340-350in+ bulls in 23N, 350in+ possible in 23S; AZGFD 2021 avg 6.6-6.8 pts on few tags",
+"src": "https://onx.huntinfool.com/arizona-elk-hunting",
+"audit": "2026-12"
 },
 "3A": {
 "s": 4,
-"why": "Premier tier (3A/3C) per outfitter guide: ~370in, 380+ potential",
-"src": "https://outdoors-international.com/arizona-elk-units/"
+"why": "HF: 350in+ potential early, about 300in late; AZGFD 2021 3A/3C avg 6.7-7.0 pts, highest listed",
+"src": "https://onx.huntinfool.com/arizona-elk-hunting",
+"audit": "2026-12"
 },
 "3C": {
 "s": 4,
-"why": "Premier tier (3A/3C) per outfitter guide: ~370in, 380+ potential",
-"src": "https://outdoors-international.com/arizona-elk-units/"
+"why": "HF: 350in+ potential early, about 300in late; AZGFD 2021 3A/3C avg 6.7-7.0 pts, highest listed",
+"src": "https://onx.huntinfool.com/arizona-elk-hunting",
+"audit": "2026-12"
 },
 "8": {
-"s": 4,
-"why": "Premier tier per outfitter guide: ~370in, 380+ potential",
-"src": "https://outdoors-international.com/arizona-elk-units/"
+"s": 3,
+"why": "HF gives no inch figure, says quality declining; AZGFD 2021 avg 5.8 pts archery, 4.7 general. No 330in+ data",
+"src": "https://onx.huntinfool.com/arizona-elk-hunting",
+"audit": "2026-12"
 },
 "7": {
-"s": 4,
-"why": "7 West premier (~370in); 7 East mid-tier (340-350in) per outfitter guide",
-"src": "https://outdoors-international.com/arizona-elk-units/"
+"s": 3,
+"why": "HF: 7W 320in+ on archery, 7E few bulls over 340in; AZGFD 2021 avg 6.0-6.1 pts early, 4.3-5.3 general",
+"src": "https://onx.huntinfool.com/arizona-elk-hunting",
+"audit": "2026-12"
 },
 "27": {
-"s": 4,
-"why": "Blue Range wilderness; older bulls, low pressure (reputation)",
-"src": "https://outdoors-international.com/arizona-elk-units/"
+"s": 3,
+"why": "HF: most hunts yield sub-300in bulls, a few mature ones early; AZGFD 2021 avg 6.6 pts archery, 5.8 general",
+"src": "https://onx.huntinfool.com/arizona-elk-hunting",
+"audit": "2026-12"
 },
 "5A": {
 "s": 3,
@@ -977,23 +1007,27 @@
 "D": {
 "13A": {
 "s": 5,
-"why": "Arizona Strip; long history of record-book bucks",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"why": "HF: 190-200in bucks on Strip East; very low density, drought trimming antler growth",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "13B": {
 "s": 5,
-"why": "Arizona Strip; long history of record-book bucks",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"why": "HF: 190-200in bucks on Strip West; low but rising population, drought trimming antler growth",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "12A": {
 "s": 4,
-"why": "Kaibab North; highest deer density of alt-management units, Kaibab genetics",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"why": "HF: 175-185in (12A East), 175-190in+ (12A West); poor moisture holding antlers down",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "12B": {
 "s": 4,
-"why": "Kaibab/Strip; among top areas for mule deer genetics and size",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"why": "HF: 175-190in+ on Paria side and late west hunt; early 12B West only 160-170in",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "3A": {
 "s": 3,
@@ -1456,54 +1490,64 @@
 },
 "C": {
 "33": {
-"s": 4,
-"why": "Sky-island Coues; mature bucks common (reputation)",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"s": 3,
+"why": "HF: 90in+; few mature bucks after 2020 fire and drought, tags cut",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "34A": {
 "s": 4,
-"why": "Santa Ritas; mature Coues, northern drought impacts limited per HF",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"why": "HF: 100in+ in Santa Ritas, population strong and improving. Low end of 4",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "35A": {
-"s": 4,
-"why": "Border sky islands; big Coues (reputation)",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"s": 3,
+"why": "HF: 90-100in+ in Huachucas; numbers below historic, older bucks only on steep slopes",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "35B": {
-"s": 4,
-"why": "Huachucas/border; big Coues (reputation)",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"s": 3,
+"why": "HF: 80-90in+; top densities but few mature bucks from heavy early tags. Low 3, could be 2",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "36A": {
-"s": 4,
-"why": "Border unit; noted big-Coues area (reputation)",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"s": 3,
+"why": "HF: 80-90in+; mostly young age classes, top bucks rare. Low 3, could be 2",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "36B": {
-"s": 4,
-"why": "Border unit; noted big-Coues area (reputation)",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"s": 3,
+"why": "HF: 80-90in+; top densities, heavy early pressure, few mature bucks. Low 3, could be 2",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "36C": {
-"s": 4,
-"why": "Border unit; noted big-Coues area (reputation)",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"s": 3,
+"why": "HF: 90-100in+; best odds of a 100in+ buck but many small bucks per mature one. High 3",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "27": {
 "s": 4,
-"why": "Blue Range; large-bodied mature Coues (reputation)",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"why": "HF: 27/28 rated 100-110in; strong population and trophy potential below the Rim",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "31": {
 "s": 4,
-"why": "Galiuro/Pinaleno area; mature Coues (reputation)",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"why": "HF: 100-110in in Pinalenos; high quality, moderate density",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "32": {
-"s": 4,
-"why": "Galiuro area; mature Coues (reputation)",
-"src": "https://www.huntinfool.com/states/arizona/deer"
+"s": 3,
+"why": "HF: 90-100in in Galiuros; lion predation limits herd, backpack/horse access",
+"src": "https://onx.huntinfool.com/arizona-deer-hunting",
+"audit": "2026-12"
 },
 "30A": {
 "s": 3,
@@ -1593,44 +1637,52 @@
 },
 "P": {
 "10": {
-"s": 5,
-"why": "Big Boquillas; perennial top AZ/record-book pronghorn unit (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2024-arizona-elk-and-antelope"
+"s": 4,
+"why": "HF: herd struggling, B&C (82in) bucks hard to find, occasional giant; no figure supports 82in+ typical",
+"src": "https://onx.huntinfool.com/arizona-antelope-hunting",
+"audit": "2026-12"
 },
 "3A": {
-"s": 5,
-"why": "NE AZ grasslands; perennial top AZ pronghorn unit (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2024-arizona-elk-and-antelope"
+"s": 3,
+"why": "HF: 75in-class bucks are the top end; small drought-hit herd on checkerboard land. Could be 2",
+"src": "https://onx.huntinfool.com/arizona-antelope-hunting",
+"audit": "2026-12"
 },
 "3C": {
 "s": 4,
 "why": "Grouped with 3A; strong record-book history (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2024-arizona-elk-and-antelope"
+"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2024-arizona-elk-and-antelope",
+"rep": true
 },
 "9": {
-"s": 4,
-"why": "Coconino grasslands; big bucks (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2024-arizona-elk-and-antelope"
+"s": 3,
+"why": "HF: very few 80in bucks remain; declining herd, quality well below historic",
+"src": "https://onx.huntinfool.com/arizona-antelope-hunting",
+"audit": "2026-12"
 },
 "19A": {
-"s": 4,
-"why": "Prescott-area grasslands; big bucks (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2024-arizona-elk-and-antelope"
+"s": 3,
+"why": "HF: 19A North 78-80in+ is typically the top end, so a typical mature buck falls below 78in",
+"src": "https://onx.huntinfool.com/arizona-antelope-hunting",
+"audit": "2026-12"
 },
 "18B": {
 "s": 4,
-"why": "Big Chino/Prescott grasslands; strong bucks (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2024-arizona-elk-and-antelope"
+"why": "HF: 78-80in+ potential; small scattered herd, poor public access around ORO Ranch. Low end of 4",
+"src": "https://onx.huntinfool.com/arizona-antelope-hunting",
+"audit": "2026-12"
 },
 "17B": {
 "s": 4,
-"why": "Prescott/Chino Valley; strong bucks (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2024-arizona-elk-and-antelope"
+"why": "HF: over 80in possible in 17B/19B; stable herd mostly in 19B, private land limits access",
+"src": "https://onx.huntinfool.com/arizona-antelope-hunting",
+"audit": "2026-12"
 },
 "1": {
-"s": 4,
-"why": "Springerville grasslands; strong bucks (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2024-arizona-elk-and-antelope"
+"s": 3,
+"why": "HF: 75in potential, very few 80in+ bucks; too many tags for older bucks",
+"src": "https://onx.huntinfool.com/arizona-antelope-hunting",
+"audit": "2026-12"
 },
 "3B": {
 "s": 3,
@@ -1732,49 +1784,58 @@
 "NM": {
 "E": {
 "16A": {
-"s": 5,
-"why": "Gila; trophy bull quality, 340+ potential per unit guide",
-"src": "https://prohunt.pages.dev/articles/new-mexico-elk-hunting-complete-guide/"
+"s": 4,
+"why": "HF: 300-340in+ bulls; Eastmans rates all hunts excellent. Typical well under 360in",
+"src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+"audit": "2026-12"
 },
 "17": {
-"s": 5,
-"why": "Gila/Black Range; quality bulls (320-340 typ, bigger possible) (reputation)",
-"src": "https://prohunt.pages.dev/articles/new-mexico-elk-hunting-complete-guide/"
+"s": 3,
+"why": "HF: 290-320in+ bulls with occasional giants; Eastmans excellent early, good on rifle",
+"src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+"audit": "2026-12"
 },
 "15": {
-"s": 4,
-"why": "Trophy tier: 350+ potential per unit guide",
-"src": "https://prohunt.pages.dev/articles/new-mexico-elk-hunting-complete-guide/"
+"s": 3,
+"why": "HF: 300-330in+ bulls (youth hunt 300-340in+); Eastmans excellent early, good later. High 3",
+"src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+"audit": "2026-12"
 },
 "34": {
-"s": 4,
-"why": "Sacramento Mtns; trophy tier, 350+ potential per unit guide",
-"src": "https://prohunt.pages.dev/articles/new-mexico-elk-hunting-complete-guide/"
+"s": 3,
+"why": "HF: 290-320in+ potential; high elk numbers, rifle hunts miss the rut; Eastmans excellent/good",
+"src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+"audit": "2026-12"
 },
 "16B": {
 "s": 4,
-"why": "Gila; quality bulls 320-350 per unit guide",
-"src": "https://prohunt.pages.dev/articles/new-mexico-elk-hunting-complete-guide/"
+"why": "HF: 16B/22 300-340in+ in wilderness; Eastmans excellent early, good late. Low end of 4",
+"src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+"audit": "2026-12"
 },
 "16C": {
-"s": 4,
-"why": "Gila; quality bulls (reputation)",
-"src": "https://gohunt.com/insider/species/new-mexico-elk"
+"s": 2,
+"why": "HF: 260-300in bulls, potential rising; Eastmans only good on most hunts. Could be 3",
+"src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+"audit": "2026-12"
 },
 "16D": {
 "s": 4,
-"why": "Gila; quality bulls (reputation)",
-"src": "https://gohunt.com/insider/species/new-mexico-elk"
+"why": "HF: 300-340in+ with some giants, slight recent decline; Eastmans excellent on all hunts",
+"src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+"audit": "2026-12"
 },
 "16E": {
-"s": 4,
-"why": "Gila; quality bulls (reputation)",
-"src": "https://gohunt.com/insider/species/new-mexico-elk"
+"s": 3,
+"why": "HF: 260-300in+ with rising potential, but Eastmans rates most hunts excellent. Low 3",
+"src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+"audit": "2026-12"
 },
 "13": {
-"s": 4,
-"why": "Catron Co. high country; big bulls (reputation)",
-"src": "https://gohunt.com/insider/species/new-mexico-elk"
+"s": 3,
+"why": "HF: 280-320in+ bulls, a few giants yearly, access issues; Eastmans excellent, 44% public",
+"src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+"audit": "2026-12"
 },
 "21A": {
 "s": 3,
@@ -1787,9 +1848,10 @@
 "src": "https://gohunt.com/insider/species/new-mexico-elk"
 },
 "55A": {
-"s": 4,
-"why": "Mostly private; many mature bulls (reputation)",
-"src": "https://gohunt.com/insider/species/new-mexico-elk"
+"s": 3,
+"why": "HF: Valle Vidal 300-330in+, some 350in+ yearly; Eastmans excellent. Rest of unit private. High 3",
+"src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+"audit": "2026-12"
 },
 "52": {
 "s": 3,
@@ -2051,14 +2113,16 @@
 },
 "D": {
 "2B": {
-"s": 4,
-"why": "NW NM; historic big-buck unit (reputation)",
-"src": "https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/big-game-records/"
+"s": 3,
+"why": "HF: 150-170in+ with numbers and quality down from many tags; Eastmans excellent on late hunts only",
+"src": "https://onx.huntinfool.com/new-mexico-deer-hunting",
+"audit": "2026-12"
 },
 "4": {
 "s": 4,
 "why": "Private-heavy northern unit; mature bucks (reputation)",
-"src": "https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/big-game-records/"
+"src": "https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/big-game-records/",
+"rep": true
 },
 "2C": {
 "s": 3,
@@ -2431,14 +2495,16 @@
 },
 "C": {
 "27": {
-"s": 4,
-"why": "Peloncillo/bootheel; best NM Coues habitat (reputation)",
-"src": "https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/big-game-records/"
+"s": 3,
+"why": "HF: 90-100in+ bucks on first rifle, backpack hunt; Eastmans excellent on rifle. High 3",
+"src": "https://onx.huntinfool.com/new-mexico-deer-hunting",
+"audit": "2026-12"
 },
 "26": {
-"s": 4,
-"why": "Animas/bootheel; strong Coues (reputation)",
-"src": "https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/big-game-records/"
+"s": 3,
+"why": "No inch data; Eastmans rates the lone draw hunt marginal vs excellent in adjacent 27 (HF 90-100in+)",
+"src": "https://eastmans.com/2026-nm-coues-deer_th-table/",
+"audit": "2026-12"
 },
 "23": {
 "s": 3,
@@ -2687,49 +2753,58 @@
 "CO": {
 "E": {
 "2": {
-"s": 5,
-"why": "Top-tier: 29+ NR pts, bulls ~340in per HF",
-"src": "https://www.huntinfool.com/states/colorado/elk"
+"s": 4,
+"why": "Huntin' Fool: mature bulls 340-350in+; GoHunt top end 360in+. Typical sits in the 330-360 band, not 360+",
+"src": "https://onx.huntinfool.com/colorado-elk-hunting",
+"audit": "2026-12"
 },
 "10": {
-"s": 5,
-"why": "Top-tier: 29+ pts; bulls commonly 340-360+, record-book history",
-"src": "https://www.huntinfool.com/states/colorado/elk"
+"s": 4,
+"why": "Huntin' Fool: 340in-class bulls, herd steady; GoHunt top end 350in+. Typical is 330-360, not 360+",
+"src": "https://onx.huntinfool.com/colorado-elk-hunting",
+"audit": "2026-12"
 },
 "201": {
-"s": 5,
-"why": "Top-tier: 29+ pts, bulls ~340in per HF",
-"src": "https://www.huntinfool.com/states/colorado/elk"
+"s": 4,
+"why": "Huntin' Fool: 330-350in+ bulls; GoHunt top end 370in+. Typical mature bull is 330-350, not 360+",
+"src": "https://onx.huntinfool.com/colorado-elk-hunting",
+"audit": "2026-12"
 },
 "1": {
-"s": 5,
-"why": "Top-tier: 29+ pts, bulls ~340in per HF",
-"src": "https://www.huntinfool.com/states/colorado/elk"
+"s": 4,
+"why": "Huntin' Fool: mature bulls 330-340in, small herd shared with Utah; GoHunt top end 350in+",
+"src": "https://onx.huntinfool.com/colorado-elk-hunting",
+"audit": "2026-12"
 },
 "61": {
-"s": 4,
-"why": "Second-tier (~20 pts), bulls ~320-330in per HF; 330-370 reported",
-"src": "https://www.huntinfool.com/states/colorado/elk"
+"s": 3,
+"why": "Huntin' Fool: 300-330in bulls, quality fell and is only stabilising; 350in+ is GoHunt's top end",
+"src": "https://onx.huntinfool.com/colorado-elk-hunting",
+"audit": "2026-12"
 },
 "76": {
-"s": 4,
-"why": "Second-tier (~20 pts) per HF; managed for quality",
-"src": "https://www.huntinfool.com/states/colorado/elk"
+"s": 2,
+"why": "Huntin' Fool: most bulls 280-300in despite a high bull ratio; 350in+ is only GoHunt's top end",
+"src": "https://onx.huntinfool.com/colorado-elk-hunting",
+"audit": "2026-12"
 },
 "40": {
-"s": 4,
-"why": "Second-tier (~20 pts), bulls ~320-330in per HF",
-"src": "https://www.huntinfool.com/states/colorado/elk"
+"s": 3,
+"why": "Huntin' Fool: 320-330in class, quality down, a 340in bull is hard to find even on outfitted private land",
+"src": "https://onx.huntinfool.com/colorado-elk-hunting",
+"audit": "2026-12"
 },
 "851": {
-"s": 4,
-"why": "Spanish Peaks; draw-only, mature bulls (reputation)",
-"src": "https://cpw.state.co.us/activities/hunting/big-game/hunting-elk/elk-statistics"
+"s": 3,
+"why": "Huntin' Fool: Bosque del Oso bulls 300-320in in recent years, quality and numbers down; unit 2% public",
+"src": "https://onx.huntinfool.com/colorado-elk-hunting",
+"audit": "2026-12"
 },
 "85": {
 "s": 4,
 "why": "Draw-only, mature bulls (reputation)",
-"src": "https://cpw.state.co.us/activities/hunting/big-game/hunting-elk/elk-statistics"
+"src": "https://cpw.state.co.us/activities/hunting/big-game/hunting-elk/elk-statistics",
+"rep": true
 },
 "54": {
 "s": 3,
@@ -3502,54 +3577,64 @@
 },
 "D": {
 "2": {
-"s": 5,
-"why": "NW CO; among top-tier CO deer draws, 20+ pts (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2025-colorado-mule-deer"
+"s": 3,
+"why": "Huntin' Fool: most bucks 150-170in, few older bucks; herd under objective after 2022-23 winter. Borderline 2/3",
+"src": "https://onx.huntinfool.com/colorado-deer-hunting",
+"audit": "2026-12"
 },
 "10": {
-"s": 5,
-"why": "NW CO; among top-tier CO deer draws (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2025-colorado-mule-deer"
+"s": 3,
+"why": "Huntin' Fool: 170-180in bucks slowly returning; GoHunt top end only 180in+. Borderline 3/4, far from 190+",
+"src": "https://onx.huntinfool.com/colorado-deer-hunting",
+"audit": "2026-12"
 },
 "201": {
-"s": 5,
-"why": "NW CO; among top-tier CO deer draws (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2025-colorado-mule-deer"
+"s": 3,
+"why": "Huntin' Fool: 170in+ bucks 'very tough to find', low density, no longer the trophy hunt it was",
+"src": "https://onx.huntinfool.com/colorado-deer-hunting",
+"audit": "2026-12"
 },
 "61": {
-"s": 5,
-"why": "Uncompahgre; top-tier CO buck unit (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2025-colorado-mule-deer"
+"s": 3,
+"why": "Huntin' Fool: 160-170in bucks, herd declining 10+ years; GoHunt top end only 180in+",
+"src": "https://onx.huntinfool.com/colorado-deer-hunting",
+"audit": "2026-12"
 },
 "44": {
 "s": 4,
-"why": "Eagle area; late-season rut hunts, big bucks (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2025-colorado-mule-deer"
+"why": "Huntin' Fool: 180-190in+ bucks on later hunts, good genetics, few tags; GoHunt top end 190in+",
+"src": "https://onx.huntinfool.com/colorado-deer-hunting",
+"audit": "2026-12"
 },
 "54": {
-"s": 4,
-"why": "High-country wilderness bucks (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2025-colorado-mule-deer"
+"s": 3,
+"why": "Huntin' Fool: 160-170in+ bucks, quality and numbers sliding; GoHunt top end 180in+",
+"src": "https://onx.huntinfool.com/colorado-deer-hunting",
+"audit": "2026-12"
 },
 "55": {
-"s": 4,
-"why": "Big-buck reputation, high point draw (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2025-colorado-mule-deer"
+"s": 3,
+"why": "Huntin' Fool: 160-170in bucks, a few bigger in good years; 190in+ is only GoHunt's top end",
+"src": "https://onx.huntinfool.com/colorado-deer-hunting",
+"audit": "2026-12"
 },
 "551": {
-"s": 4,
-"why": "Big-buck reputation (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2025-colorado-mule-deer"
+"s": 3,
+"why": "Huntin' Fool: some 160-170in bucks, struggling to produce older bucks; GoHunt top end 180in+",
+"src": "https://onx.huntinfool.com/colorado-deer-hunting",
+"audit": "2026-12"
 },
 "76": {
-"s": 4,
-"why": "Quality management, mature bucks (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2025-colorado-mule-deer"
+"s": 3,
+"why": "Huntin' Fool: 170in+ bucks but low deer density, big bucks not common; not on GoHunt's hit list",
+"src": "https://onx.huntinfool.com/colorado-deer-hunting",
+"audit": "2026-12"
 },
 "851": {
 "s": 4,
 "why": "Spanish Peaks; mature bucks (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2025-colorado-mule-deer"
+"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-2025-colorado-mule-deer",
+"rep": true
 },
 "40": {
 "s": 3,
@@ -4730,19 +4815,22 @@
 },
 "P": {
 "2": {
-"s": 4,
-"why": "NW CO high-point pronghorn draw; big bucks (reputation)",
-"src": "https://cpw.state.co.us/activities/hunting/big-game/hunting-pronghorn/pronghorn-statistics"
+"s": 3,
+"why": "GoHunt lists 1/2/201 at 80in+ TOP end; Huntin' Fool puts the standard Colorado buck at 70-78in",
+"src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+"audit": "2026-12"
 },
 "10": {
-"s": 4,
-"why": "NW CO; big bucks (reputation)",
-"src": "https://cpw.state.co.us/activities/hunting/big-game/hunting-pronghorn/pronghorn-statistics"
+"s": 3,
+"why": "Statewide only: Huntin' Fool says standard CO buck is 70-78in, 80in+ exceptional; 10 not on GoHunt hit list",
+"src": "https://www.huntinfool.com/states/colorado/antelope",
+"audit": "2026-12"
 },
 "201": {
-"s": 4,
-"why": "NW CO; big bucks (reputation)",
-"src": "https://cpw.state.co.us/activities/hunting/big-game/hunting-pronghorn/pronghorn-statistics"
+"s": 3,
+"why": "GoHunt lists 1/2/201 at 80in+ TOP end; Huntin' Fool puts the standard Colorado buck at 70-78in",
+"src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+"audit": "2026-12"
 },
 "1": {
 "s": 3,
@@ -5483,44 +5571,52 @@
 "WY": {
 "E": {
 "124": {
-"s": 5,
-"why": "Limited-quota trophy area; among WY's best bulls (reputation)",
-"src": "https://eastmans.com/wy_elk_2026/"
+"s": 4,
+"why": "WGFD tooth ages: harvested bulls avg 6.5 yrs in 2024, 3-yr avg 6.8. Mature, but no inch data backing 360+",
+"src": "https://wgfd.wyo.gov/media/32988/download",
+"audit": "2026-12"
 },
 "100": {
-"s": 5,
-"why": "Limited-quota desert trophy area; among WY's best bulls (reputation)",
-"src": "https://eastmans.com/wy_elk_2026/"
+"s": 4,
+"why": "WGFD: Type 1 harvested bulls avg 6.6 yrs in 2024 (6.1 in 2023). Mature, but no inch data backing 360+",
+"src": "https://wgfd.wyo.gov/media/32988/download",
+"audit": "2026-12"
 },
 "2": {
-"s": 4,
-"why": "Fortification; Eastmans 2026 trophy forecast Excellent",
-"src": "https://eastmans.com/wy_elk_2026/"
+"s": 3,
+"why": "No inch or age data; Eastmans 2026 trophy grade is B, the grade the first pass scored 3 elsewhere",
+"src": "https://eastmans.com/wy_elk_2026/",
+"audit": "2026-12"
 },
 "16": {
 "s": 4,
 "why": "Shirley Mtn; Eastmans 2026 trophy forecast Excellent",
-"src": "https://eastmans.com/wy_elk_2026/"
+"src": "https://eastmans.com/wy_elk_2026/",
+"rep": true
 },
 "30": {
 "s": 4,
-"why": "Aspen Mtn; Eastmans 2026 trophy forecast Excellent",
-"src": "https://eastmans.com/wy_elk_2026/"
+"why": "WGFD: South Rock Springs harvested bulls avg 6.2 yrs in 2024 (5.7 in 2022-23); no inch data, a soft 4",
+"src": "https://wgfd.wyo.gov/media/32988/download",
+"audit": "2026-12"
 },
 "31": {
 "s": 4,
-"why": "Little Mtn; Eastmans 2026 trophy forecast Excellent",
-"src": "https://eastmans.com/wy_elk_2026/"
+"why": "WGFD: South Rock Springs harvested bulls avg 6.2 yrs in 2024 (5.7 in 2022-23); no inch data, a soft 4",
+"src": "https://wgfd.wyo.gov/media/32988/download",
+"audit": "2026-12"
 },
 "32": {
 "s": 4,
-"why": "Pine Mtn; Eastmans 2026 trophy forecast Excellent",
-"src": "https://eastmans.com/wy_elk_2026/"
+"why": "WGFD: South Rock Springs harvested bulls avg 6.2 yrs in 2024 (5.7 in 2022-23); no inch data, a soft 4",
+"src": "https://wgfd.wyo.gov/media/32988/download",
+"audit": "2026-12"
 },
 "7": {
 "s": 4,
-"why": "Laramie Mtns, private-heavy; large mature bulls (reputation)",
-"src": "https://eastmans.com/wy_elk_2026/"
+"why": "WGFD: harvested bulls avg 6.3-7.0 yrs 2021-23, 73% of sampled bulls 6-pt/heavy 5x5; no inches; private-heavy",
+"src": "https://wgfd.wyo.gov/media/30972/download",
+"audit": "2026-12"
 },
 "1": {
 "s": 3,
@@ -5972,49 +6068,58 @@
 },
 "D": {
 "102": {
-"s": 5,
-"why": "Aspen Mtn; Eastmans 2026 trophy grade A; 22-27in 4-pts common per Eastmans",
-"src": "https://eastmans.com/2026_wy_deer/"
+"s": 4,
+"why": "WGFD: areas 101-102 harvested bucks avg 5.6 yrs (2023-24), old bucks, but no inch data supporting 190+",
+"src": "https://wgfd.wyo.gov/media/32988/download",
+"audit": "2026-12"
 },
 "128": {
-"s": 5,
+"s": 4,
 "why": "Wind River (Dubois); Eastmans 2026 trophy grade A; Nov. rut dates",
-"src": "https://eastmans.com/2026_wy_deer/"
+"src": "https://eastmans.com/2026_wy_deer/",
+"rep": true
 },
 "87": {
-"s": 4,
-"why": "Ferris; Eastmans 2026 trophy grade A",
-"src": "https://eastmans.com/2026_wy_deer/"
+"s": 3,
+"why": "WGFD checks: avg antler spread 23.2in (2022), one Class 3 (>25in) buck; HF says quality trending down",
+"src": "https://wgfd.wyo.gov/media/29387/download",
+"audit": "2026-12"
 },
 "101": {
 "s": 4,
-"why": "Black Butte; Eastmans 2026 trophy grade A",
-"src": "https://eastmans.com/2026_wy_deer/"
+"why": "WGFD: areas 101-102 harvested bucks avg 5.6 yrs in 2023-24 (5.7 in 2022); no inch data, age supports 4",
+"src": "https://wgfd.wyo.gov/media/32988/download",
+"audit": "2026-12"
 },
 "119": {
-"s": 4,
-"why": "Anchor; Eastmans 2026 trophy grade A",
-"src": "https://eastmans.com/2026_wy_deer/"
+"s": 3,
+"why": "Huntin' Fool: western WY limited units incl. 119 yield 160-170in-class bucks; fewer mature deer expected",
+"src": "https://www.huntinfool.com/wyoming-mule-deer-hunting",
+"audit": "2026-12"
 },
 "130": {
 "s": 4,
 "why": "Big Sandy; Eastmans 2026 trophy grade A",
-"src": "https://eastmans.com/2026_wy_deer/"
+"src": "https://eastmans.com/2026_wy_deer/",
+"rep": true
 },
 "105": {
 "s": 4,
 "why": "Beartooth; Eastmans 2026 trophy grade A",
-"src": "https://eastmans.com/2026_wy_deer/"
+"src": "https://eastmans.com/2026_wy_deer/",
+"rep": true
 },
 "106": {
 "s": 4,
 "why": "Crandall-Sunlight; Eastmans 2026 trophy grade A",
-"src": "https://eastmans.com/2026_wy_deer/"
+"src": "https://eastmans.com/2026_wy_deer/",
+"rep": true
 },
 "109": {
 "s": 4,
 "why": "Bald Ridge; Eastmans 2026 trophy grade A",
-"src": "https://eastmans.com/2026_wy_deer/"
+"src": "https://eastmans.com/2026_wy_deer/",
+"rep": true
 },
 "112": {
 "s": 3,
@@ -6152,24 +6257,28 @@
 "src": "https://eastmans.com/2026_wy_deer/"
 },
 "135": {
-"s": 4,
-"why": "Region G (Wyoming Range); harvest avg ~3 yrs, ~20% 4+ yrs, a few giants yearly",
-"src": "https://www.huntinfool.com/articles/type/staff-articles/regions-g--h-expectations"
+"s": 3,
+"why": "Huntin' Fool: avg harvested buck ~3 yrs, ~20% 4+; western WY bucks 160-170in class; Eastmans grade B",
+"src": "https://www.huntinfool.com/blog/regions-g-h-expectations",
+"audit": "2026-12"
 },
 "143": {
-"s": 4,
-"why": "Region G (Wyoming Range); harvest avg ~3 yrs, ~20% 4+ yrs, a few giants yearly",
-"src": "https://www.huntinfool.com/articles/type/staff-articles/regions-g--h-expectations"
+"s": 3,
+"why": "Huntin' Fool: avg harvested buck ~3 yrs, ~20% 4+; western WY bucks 160-170in class; Eastmans grade B",
+"src": "https://www.huntinfool.com/blog/regions-g-h-expectations",
+"audit": "2026-12"
 },
 "144": {
-"s": 4,
-"why": "Region G (Wyoming Range); harvest avg ~3 yrs, ~20% 4+ yrs, a few giants yearly",
-"src": "https://www.huntinfool.com/articles/type/staff-articles/regions-g--h-expectations"
+"s": 3,
+"why": "Huntin' Fool: avg harvested buck ~3 yrs, ~20% 4+; western WY bucks 160-170in class; Eastmans grade B",
+"src": "https://www.huntinfool.com/blog/regions-g-h-expectations",
+"audit": "2026-12"
 },
 "145": {
-"s": 4,
-"why": "Region G (Wyoming Range); harvest avg ~3 yrs, ~20% 4+ yrs, a few giants yearly",
-"src": "https://www.huntinfool.com/articles/type/staff-articles/regions-g--h-expectations"
+"s": 3,
+"why": "Huntin' Fool: avg harvested buck ~3 yrs, ~20% 4+; western WY bucks 160-170in class; Eastmans grade B",
+"src": "https://www.huntinfool.com/blog/regions-g-h-expectations",
+"audit": "2026-12"
 },
 "A": {
 "s": 1,
@@ -6293,59 +6402,70 @@
 },
 "P": {
 "55": {
-"s": 5,
+"s": 4,
 "why": "Red Rim; Eastmans 2026 trophy forecast Excellent",
-"src": "https://eastmans.com/2026_wy_antelope/"
+"src": "https://eastmans.com/2026_wy_antelope/",
+"rep": true
 },
 "59": {
 "s": 4,
 "why": "Aspen Mtn; Eastmans 2026 trophy forecast Excellent",
-"src": "https://eastmans.com/2026_wy_antelope/"
+"src": "https://eastmans.com/2026_wy_antelope/",
+"rep": true
 },
 "60": {
-"s": 5,
-"why": "Table Rock; Eastmans trophy forecast Excellent (2011 and 2026)",
-"src": "https://eastmans.com/2026_wy_antelope/"
+"s": 3,
+"why": "WGFD measured Red Desert bucks: avg horn 13.6in, 43% 14in+ (2022); 13.1in in 2024. Not 82in+ B&C",
+"src": "https://wgfd.wyo.gov/media/29387/download",
+"audit": "2026-12"
 },
 "61": {
-"s": 5,
-"why": "Chain Lakes; Eastmans trophy forecast Excellent (2011 and 2026)",
-"src": "https://eastmans.com/2026_wy_antelope/"
+"s": 3,
+"why": "WGFD measured Red Desert bucks: avg horn 13.6in, 43% 14in+ (2022); 13.1in in 2024. Area 61 had 59% 14in+ in 2022.",
+"src": "https://wgfd.wyo.gov/media/29387/download",
+"audit": "2026-12"
 },
 "64": {
-"s": 5,
-"why": "Bison Basin; Eastmans trophy forecast Excellent (2011 and 2026)",
-"src": "https://eastmans.com/2026_wy_antelope/"
+"s": 3,
+"why": "WGFD measured Red Desert bucks: avg horn 13.6in, 43% 14in+ (2022); 13.1in in 2024. Not 82in+ B&C",
+"src": "https://wgfd.wyo.gov/media/29387/download",
+"audit": "2026-12"
 },
 "80": {
 "s": 4,
 "why": "Badger Basin; Eastmans trophy forecast Excellent (2011 and 2026)",
-"src": "https://eastmans.com/2026_wy_antelope/"
+"src": "https://eastmans.com/2026_wy_antelope/",
+"rep": true
 },
 "91": {
 "s": 4,
 "why": "Dry Sandy; Eastmans 2026 trophy forecast Excellent",
-"src": "https://eastmans.com/2026_wy_antelope/"
+"src": "https://eastmans.com/2026_wy_antelope/",
+"rep": true
 },
 "92": {
 "s": 4,
 "why": "Steamboat; Eastmans trophy forecast Excellent (2011 and 2026)",
-"src": "https://eastmans.com/2026_wy_antelope/"
+"src": "https://eastmans.com/2026_wy_antelope/",
+"rep": true
 },
 "114": {
 "s": 4,
 "why": "Nowater; Eastmans trophy forecast Excellent (2011 and 2026)",
-"src": "https://eastmans.com/2026_wy_antelope/"
+"src": "https://eastmans.com/2026_wy_antelope/",
+"rep": true
 },
 "73": {
-"s": 4,
-"why": "North Natrona; numerous B&C bucks in past decade per Eastmans 2020",
-"src": "https://blog.eastmans.com/guy-eastmans-top-wy-antelope-areas-2020/"
+"s": 3,
+"why": "No horn data; Eastmans 2026 now rates it only 'Good', trophy grade B; measured top herd averages 13.6in",
+"src": "https://eastmans.com/2026_wy_antelope/",
+"audit": "2026-12"
 },
 "75": {
-"s": 4,
-"why": "Badwater; many record-book bucks over the years per Eastmans 2020",
-"src": "https://blog.eastmans.com/guy-eastmans-top-wy-antelope-areas-2020/"
+"s": 3,
+"why": "No horn data; Eastmans 2026 now rates it only 'Good', trophy grade B; measured top herd averages 13.6in",
+"src": "https://eastmans.com/2026_wy_antelope/",
+"audit": "2026-12"
 },
 "74": {
 "s": 3,
@@ -6895,34 +7015,40 @@
 "NV": {
 "E": {
 "231": {
-"s": 5,
-"why": "Lincoln/White Pine; among the top trophy elk units in the West (reputation)",
-"src": "https://gohunt.com/insider/species/nevada-elk"
+"s": 4,
+"why": "NDOW grp 231: 29-40% of bulls 50\"+ main beam 2013-17, avg beam 45\" in 2017; same as groups rated 4, ~330-350 class",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "221": {
-"s": 5,
-"why": "221-223 group; perennial 380-400in-class bulls (reputation)",
-"src": "https://gohunt.com/insider/species/nevada-elk"
+"s": 4,
+"why": "NDOW grp 221-223: 34-47% of bulls 50\"+ main beam 2013-17, avg beam 46\" in 2017; same as groups rated 4, ~330-350 class",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "222": {
-"s": 5,
-"why": "221-223 group; perennial 380-400in-class bulls (reputation)",
-"src": "https://gohunt.com/insider/species/nevada-elk"
+"s": 4,
+"why": "NDOW grp 221-223: 34-47% of bulls 50\"+ main beam 2013-17, avg beam 46\" in 2017; same as groups rated 4, ~330-350 class",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "223": {
-"s": 5,
-"why": "221-223 group; perennial 380-400in-class bulls (reputation)",
-"src": "https://gohunt.com/insider/species/nevada-elk"
+"s": 4,
+"why": "NDOW grp 221-223: 34-47% of bulls 50\"+ main beam 2013-17, avg beam 46\" in 2017; same as groups rated 4, ~330-350 class",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "241": {
 "s": 4,
 "why": "Lincoln Co. 241-245 group; mature bulls common (reputation)",
-"src": "https://gohunt.com/insider/species/nevada-elk"
+"src": "https://gohunt.com/insider/species/nevada-elk",
+"rep": true
 },
 "242": {
 "s": 4,
 "why": "Lincoln Co. 241-245 group; mature bulls common (reputation)",
-"src": "https://gohunt.com/insider/species/nevada-elk"
+"src": "https://gohunt.com/insider/species/nevada-elk",
+"rep": true
 },
 "243": {
 "s": 3,
@@ -6941,13 +7067,15 @@
 },
 "111": {
 "s": 4,
-"why": "White Pine 111-115 group; quality bulls (reputation)",
-"src": "https://gohunt.com/insider/species/nevada-elk"
+"why": "NDOW grp 111-115: 40-48% of bulls 50\"+ main beam 2013-17 (state ~30%), avg beam 46\", 136 bulls in 2017",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "112": {
 "s": 4,
-"why": "White Pine 111-115 group; quality bulls (reputation)",
-"src": "https://gohunt.com/insider/species/nevada-elk"
+"why": "NDOW grp 111-115: 40-48% of bulls 50\"+ main beam 2013-17 (state ~30%), avg beam 46\", 136 bulls in 2017",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "113": {
 "s": 3,
@@ -7208,9 +7336,10 @@
 },
 "D": {
 "033": {
-"s": 4,
-"why": "Sheldon NWR: 53 bucks:100 does, 44% harvest 4-pt+ (NDOW 2014-15)",
-"src": "https://mountainlion.org/wp-content/uploads/2021/01/NV-A-NDOW-2015-Big-Game-Status.pdf"
+"s": 3,
+"why": "NDOW unit 033: 33-63% of bucks 4pt+ 2013-17 (avg ~44%, state ~40%); Huntin Fool: north NV mostly 150-170\" bucks",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "065": {
 "s": 3,
@@ -7308,64 +7437,76 @@
 "src": "https://mountainlion.org/wp-content/uploads/2021/01/NV-A-NDOW-2015-Big-Game-Status.pdf"
 },
 "161": {
-"s": 4,
-"why": "Area 16 central NV; renowned big-buck units (reputation)",
-"src": "https://www.gohunt.com/tools/profiles/nevada/species/mule-deer"
+"s": 3,
+"why": "NDOW grp 161-164: 30-44% of bucks 4pt+ 2013-17 (state ~40%); Huntin Fool: central NV mostly 150-170\" bucks",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "162": {
-"s": 4,
-"why": "Area 16 central NV; renowned big-buck units (reputation)",
-"src": "https://www.gohunt.com/tools/profiles/nevada/species/mule-deer"
+"s": 3,
+"why": "NDOW grp 161-164: 30-44% of bucks 4pt+ 2013-17 (state ~40%); Huntin Fool: central NV mostly 150-170\" bucks",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "163": {
-"s": 4,
-"why": "Area 16 central NV; renowned big-buck units (reputation)",
-"src": "https://www.gohunt.com/tools/profiles/nevada/species/mule-deer"
+"s": 3,
+"why": "NDOW grp 161-164: 30-44% of bucks 4pt+ 2013-17 (state ~40%); Huntin Fool: central NV mostly 150-170\" bucks",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "164": {
-"s": 4,
-"why": "Area 16 central NV; renowned big-buck units (reputation)",
-"src": "https://www.gohunt.com/tools/profiles/nevada/species/mule-deer"
+"s": 3,
+"why": "NDOW grp 161-164: 30-44% of bucks 4pt+ 2013-17 (state ~40%); Huntin Fool: central NV mostly 150-170\" bucks",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "171": {
-"s": 4,
-"why": "Area 17; low density, mature bucks (reputation)",
-"src": "https://www.gohunt.com/tools/profiles/nevada/species/mule-deer"
+"s": 2,
+"why": "NDOW grp 171-173: 25-33% of bucks 4pt+ 2013-17, below state ~40%; Huntin Fool: central NV 150-170\" bucks",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "172": {
-"s": 4,
-"why": "Area 17; low density, mature bucks (reputation)",
-"src": "https://www.gohunt.com/tools/profiles/nevada/species/mule-deer"
+"s": 2,
+"why": "NDOW grp 171-173: 25-33% of bucks 4pt+ 2013-17, below state ~40%; Huntin Fool: central NV 150-170\" bucks",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "221": {
-"s": 4,
-"why": "Lincoln/White Pine; mature bucks (reputation)",
-"src": "https://www.gohunt.com/tools/profiles/nevada/species/mule-deer"
+"s": 3,
+"why": "NDOW grp 221-223: 37-49% of bucks 4pt+ 2013-17, near state ~40%; no source shows 175\"+ typical",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "222": {
-"s": 4,
-"why": "Lincoln/White Pine; mature bucks (reputation)",
-"src": "https://www.gohunt.com/tools/profiles/nevada/species/mule-deer"
+"s": 3,
+"why": "NDOW grp 221-223: 37-49% of bucks 4pt+ 2013-17, near state ~40%; no source shows 175\"+ typical",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "223": {
-"s": 4,
-"why": "Lincoln/White Pine; mature bucks (reputation)",
-"src": "https://www.gohunt.com/tools/profiles/nevada/species/mule-deer"
+"s": 3,
+"why": "NDOW grp 221-223: 37-49% of bucks 4pt+ 2013-17, near state ~40%; no source shows 175\"+ typical",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "231": {
 "s": 4,
-"why": "Lincoln/White Pine; mature bucks (reputation)",
-"src": "https://www.gohunt.com/tools/profiles/nevada/species/mule-deer"
+"why": "NDOW unit 231: 54-65% of bucks 4pt+ 2013-17 (state ~40%), 2nd tier in NV; no inch data found, low-end 4",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "241": {
 "s": 4,
-"why": "Lincoln Co. 241-245; mature bucks (reputation)",
-"src": "https://www.gohunt.com/tools/profiles/nevada/species/mule-deer"
+"why": "NDOW grp 241-245: 62-75% of bucks 4pt+ every year 2013-17 (state ~40%); no inch data found",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "242": {
 "s": 4,
-"why": "Lincoln Co. 241-245; mature bucks (reputation)",
-"src": "https://www.gohunt.com/tools/profiles/nevada/species/mule-deer"
+"why": "NDOW grp 241-245: 62-75% of bucks 4pt+ every year 2013-17 (state ~40%); no inch data found",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "111": {
 "s": 3,
@@ -7943,14 +8084,16 @@
 },
 "P": {
 "033": {
-"s": 4,
-"why": "Sheldon NWR high desert; strong pronghorn bucks (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-nevada-elk-and-antelope-draw-insights-tips-and-info-to-help-you-apply"
+"s": 3,
+"why": "NDOW unit 033: 19-48% of bucks 15\"+ horns 2013-17 (30% in 2017, state 28%); was 55-66% in 2009-11",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "031": {
-"s": 4,
-"why": "Vya/NW Washoe; strong pronghorn bucks (reputation)",
-"src": "https://www.gohunt.com/browse/application-strategies/application-strategy-nevada-elk-and-antelope-draw-insights-tips-and-info-to-help-you-apply"
+"s": 3,
+"why": "NDOW unit 031: 18-27% of bucks 15\"+ horns 2013-17, under state 28%; Huntin Fool: NW NV hard to find 75-78\"",
+"src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+"audit": "2026-12"
 },
 "032": {
 "s": 3,
@@ -8562,18 +8705,21 @@
 "E": {
 "Wenaha": {
 "s": 4,
-"why": "Bull rifle LE 256Y1; Eastmans 2026 trophy grade A",
-"src": "https://eastmans.com/2026-oregon-elk/"
+"why": "Hunter reports: many 280-300\" six-points, 320-340\" mature bulls taken or passed, rare 367-380\". Low-end 4",
+"src": "https://rokslide.com/forums/threads/weneha-elk.179165/",
+"audit": "2026-12"
 },
 "Mount Emily": {
 "s": 4,
 "why": "Bull rifle LE 254Y1; Eastmans 2026 trophy grade A",
-"src": "https://eastmans.com/2026-oregon-elk/"
+"src": "https://eastmans.com/2026-oregon-elk/",
+"rep": true
 },
 "Walla Walla": {
 "s": 4,
-"why": "Bull rifle LE 255Y1; Eastmans 2026 trophy grade A",
-"src": "https://eastmans.com/2026-oregon-elk/"
+"why": "Hunter reports: 330\" is a bull to shoot, few top 350\", one party packed out two 350\"+. Low-end 4",
+"src": "https://rokslide.com/forums/threads/walla-walla-archery-elk-oregon.175350/",
+"audit": "2026-12"
 },
 "Maury": {
 "s": 3,
@@ -9090,9 +9236,10 @@
 "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf"
 },
 "Beatys Butte": {
-"s": 4,
-"why": "ODFW post-season 43 bucks:100 does (2025)",
-"src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf"
+"s": 3,
+"why": "Huntin Fool: 140-170\"+ bucks with better potential (rifle and archery); 43 bucks:100 does is not size",
+"src": "https://onx.huntinfool.com/oregon-deer-hunting",
+"audit": "2026-12"
 },
 "Juniper": {
 "s": 2,
@@ -9557,34 +9704,40 @@
 "ID": {
 "D": {
 "11": {
-"s": 4,
-"why": "Controlled hunt 1002: 88% of harvested bucks 4+ pts (IDFG 2017)",
-"src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/"
+"s": 3,
+"why": "Huntin Fool: 160-170\"+ bucks, 180\" potential; IDFG 2025 83-87% 4pt+ does not make them 175\"+",
+"src": "https://onx.huntinfool.com/idaho-mule-deer-hunting",
+"audit": "2026-12"
 },
 "32": {
 "s": 4,
 "why": "Controlled hunt 1022: 91% of harvested bucks 4+ pts (IDFG 2017)",
-"src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/"
+"src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/",
+"rep": true
 },
 "42": {
-"s": 4,
-"why": "Owyhee; controlled hunt 1031: 87% of bucks 4+ pts (IDFG 2017)",
-"src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/"
+"s": 2,
+"why": "Huntin Fool: 140-160\" bucks, rare giant; IDFG 2025 hunt 1033: only 59% of 29 bucks 4pt+",
+"src": "https://onx.huntinfool.com/idaho-mule-deer-hunting",
+"audit": "2026-12"
 },
 "40": {
-"s": 4,
-"why": "Owyhee; controlled hunt 1029: 80% of bucks 4+ pts (IDFG 2017)",
-"src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/"
+"s": 3,
+"why": "Huntin Fool: mostly 150-170\" bucks (rifle 150-160\"), 180\"+ upside; IDFG 2025: 84% of 155 bucks 4pt+",
+"src": "https://onx.huntinfool.com/idaho-mule-deer-hunting",
+"audit": "2026-12"
 },
 "45": {
 "s": 4,
-"why": "Controlled hunt 1033: 83% of harvested bucks 4+ pts (IDFG 2017)",
-"src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/"
+"why": "Huntin Fool: rifle 180\"+ bucks, archery/muzzleloader 160-180\"; IDFG 2025 hunt 1035: 89% of 61 bucks 4pt+",
+"src": "https://onx.huntinfool.com/idaho-mule-deer-hunting",
+"audit": "2026-12"
 },
 "26": {
 "s": 4,
 "why": "Controlled hunt 1016: 84% of harvested bucks 4+ pts (IDFG 2017)",
-"src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/"
+"src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/",
+"rep": true
 },
 "27": {
 "s": 3,
@@ -9969,44 +10122,52 @@
 },
 "E": {
 "44": {
-"s": 4,
-"why": "Controlled-only bulls; strong mature-bull unit (reputation)",
-"src": "https://gohunt.com/browse/application-strategies/application-strategy-2024-idaho-deer-elk-and-antelope"
+"s": 3,
+"why": "Huntin Fool: 300-330\"+ on the rut hunt; IDFG 2023 55-58% 6pt on the two bull hunts",
+"src": "https://onx.huntinfool.com/idaho-elk-hunting",
+"audit": "2026-12"
 },
 "45": {
-"s": 4,
-"why": "Controlled-only bulls; strong mature-bull unit (reputation)",
-"src": "https://gohunt.com/browse/application-strategies/application-strategy-2024-idaho-deer-elk-and-antelope"
+"s": 3,
+"why": "Huntin Fool: 280-320\"+ potential; IDFG 2023 68% 6pt. Low-end 3",
+"src": "https://onx.huntinfool.com/idaho-elk-hunting",
+"audit": "2026-12"
 },
 "54": {
 "s": 4,
-"why": "South Hills controlled bulls; big bulls (reputation)",
-"src": "https://gohunt.com/browse/application-strategies/application-strategy-2024-idaho-deer-elk-and-antelope"
+"why": "Huntin Fool: 340-350\"+ bulls, some 380\"+ on muzzleloader hunt; IDFG 2023 92-100% 6pt",
+"src": "https://onx.huntinfool.com/idaho-elk-hunting",
+"audit": "2026-12"
 },
 "55": {
-"s": 4,
-"why": "Controlled bulls; big bulls (reputation)",
-"src": "https://gohunt.com/browse/application-strategies/application-strategy-2024-idaho-deer-elk-and-antelope"
+"s": 3,
+"why": "Huntin Fool: hunt 55-1 280-320\"+ bulls, 55-2 280-330\" potential; IDFG 2023 74% 6pt. Low-end 3",
+"src": "https://onx.huntinfool.com/idaho-elk-hunting",
+"audit": "2026-12"
 },
 "40": {
-"s": 4,
-"why": "Owyhee controlled bulls; mature bulls (reputation)",
-"src": "https://gohunt.com/browse/application-strategies/application-strategy-2024-idaho-deer-elk-and-antelope"
+"s": 3,
+"why": "Main 60-tag hunt only 50% 6pt (IDFG 2023, Eastmans Good); Huntin Fool 350\"+ applies to 5-tag early hunt 40-1",
+"src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+"audit": "2026-12"
 },
 "41": {
-"s": 4,
-"why": "Owyhee controlled bulls; mature bulls (reputation)",
-"src": "https://gohunt.com/browse/application-strategies/application-strategy-2024-idaho-deer-elk-and-antelope"
+"s": 3,
+"why": "Huntin Fool: 300-340\"+ bulls; IDFG 2023 58-74% 6pt on the two hunts",
+"src": "https://onx.huntinfool.com/idaho-elk-hunting",
+"audit": "2026-12"
 },
 "42": {
 "s": 4,
-"why": "Owyhee controlled bulls; mature bulls (reputation)",
-"src": "https://gohunt.com/browse/application-strategies/application-strategy-2024-idaho-deer-elk-and-antelope"
+"why": "Huntin Fool: 320-350\"+ bulls; IDFG 2023 100% 6pt on a 15-tag hunt. Low-end 4",
+"src": "https://onx.huntinfool.com/idaho-elk-hunting",
+"audit": "2026-12"
 },
 "63": {
-"s": 4,
-"why": "Desert controlled bulls; big bulls (reputation)",
-"src": "https://gohunt.com/browse/application-strategies/application-strategy-2024-idaho-deer-elk-and-antelope"
+"s": 3,
+"why": "No inch figure; IDFG 2023 31% and 62% 6pt on either-sex hunts, Eastmans forecast Good not Excellent",
+"src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+"audit": "2026-12"
 },
 "48": {
 "s": 3,
@@ -10493,34 +10654,40 @@
 "MT": {
 "E": {
 "410": {
-"s": 5,
-"why": "Missouri Breaks permit district; perennial top-tier bulls (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-river-breaks-elk-guide/"
+"s": 3,
+"why": "Huntin' Fool: 260-330in+ bulls (archery 240-330in+), herd under objective, Breaks bull size down in drought",
+"src": "https://onx.huntinfool.com/montana-elk-hunting",
+"audit": "2026-12"
 },
 "417": {
-"s": 5,
-"why": "Missouri Breaks permit district; perennial top-tier bulls (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-river-breaks-elk-guide/"
+"s": 3,
+"why": "Huntin' Fool: 240-330in+ bulls, mostly private land; Breaks bull size down with drought",
+"src": "https://onx.huntinfool.com/montana-elk-hunting",
+"audit": "2026-12"
 },
 "621": {
-"s": 5,
-"why": "Missouri Breaks permit district; perennial top-tier bulls (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-river-breaks-elk-guide/"
+"s": 3,
+"why": "Huntin' Fool: 260-330in+ bulls, herd under objective, Breaks bull size down with drought",
+"src": "https://onx.huntinfool.com/montana-elk-hunting",
+"audit": "2026-12"
 },
 "622": {
-"s": 5,
-"why": "Missouri Breaks permit district; perennial top-tier bulls (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-river-breaks-elk-guide/"
+"s": 3,
+"why": "Huntin' Fool: 260-330in+ bulls, herd under objective, Breaks bull size down with drought",
+"src": "https://onx.huntinfool.com/montana-elk-hunting",
+"audit": "2026-12"
 },
 "700": {
-"s": 5,
-"why": "Missouri Breaks permit district; perennial top-tier bulls (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-river-breaks-elk-guide/"
+"s": 3,
+"why": "Huntin' Fool: 240-320in+ bulls with about one 350in bull a year; herd under objective. Borderline 2/3",
+"src": "https://onx.huntinfool.com/montana-elk-hunting",
+"audit": "2026-12"
 },
 "590": {
-"s": 4,
-"why": "Bull Mtns permit district; mature bulls (reputation)",
-"src": "https://fwp.mt.gov/hunt"
+"s": 3,
+"why": "Huntin' Fool: 280-350in+ bulls, 380in+ only on private; FWP lists 10% public. Borderline 3/4",
+"src": "https://onx.huntinfool.com/montana-elk-hunting",
+"audit": "2026-12"
 },
 "270": {
 "s": 3,
@@ -10862,59 +11029,70 @@
 },
 "D": {
 "410": {
-"s": 4,
-"why": "Breaks/prairie mule deer; mature bucks possible (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-breaks-mule-deer-guide/"
+"s": 2,
+"why": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+"src": "https://www.huntinfool.com/states/montana/deer",
+"audit": "2026-12"
 },
 "417": {
-"s": 4,
-"why": "Breaks/prairie mule deer; mature bucks possible (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-breaks-mule-deer-guide/"
+"s": 2,
+"why": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+"src": "https://www.huntinfool.com/states/montana/deer",
+"audit": "2026-12"
 },
 "620": {
-"s": 4,
-"why": "Breaks/prairie mule deer; mature bucks possible (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-breaks-mule-deer-guide/"
+"s": 2,
+"why": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+"src": "https://www.huntinfool.com/states/montana/deer",
+"audit": "2026-12"
 },
 "621": {
-"s": 4,
-"why": "Breaks/prairie mule deer; mature bucks possible (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-breaks-mule-deer-guide/"
+"s": 2,
+"why": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+"src": "https://www.huntinfool.com/states/montana/deer",
+"audit": "2026-12"
 },
 "622": {
-"s": 4,
-"why": "Breaks/prairie mule deer; mature bucks possible (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-breaks-mule-deer-guide/"
+"s": 2,
+"why": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+"src": "https://www.huntinfool.com/states/montana/deer",
+"audit": "2026-12"
 },
 "630": {
-"s": 4,
-"why": "Breaks/prairie mule deer; mature bucks possible (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-breaks-mule-deer-guide/"
+"s": 2,
+"why": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+"src": "https://www.huntinfool.com/states/montana/deer",
+"audit": "2026-12"
 },
 "650": {
-"s": 4,
-"why": "Breaks/prairie mule deer; mature bucks possible (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-breaks-mule-deer-guide/"
+"s": 2,
+"why": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+"src": "https://www.huntinfool.com/states/montana/deer",
+"audit": "2026-12"
 },
 "652": {
 "s": 4,
 "why": "Breaks/prairie mule deer; mature bucks possible (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-breaks-mule-deer-guide/"
+"src": "https://prohunt.pages.dev/articles/montana-missouri-breaks-mule-deer-guide/",
+"rep": true
 },
 "670": {
-"s": 4,
-"why": "Breaks/prairie mule deer; mature bucks possible (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-breaks-mule-deer-guide/"
+"s": 2,
+"why": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+"src": "https://www.huntinfool.com/states/montana/deer",
+"audit": "2026-12"
 },
 "690": {
-"s": 4,
-"why": "Breaks/prairie mule deer; mature bucks possible (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-breaks-mule-deer-guide/"
+"s": 2,
+"why": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+"src": "https://www.huntinfool.com/states/montana/deer",
+"audit": "2026-12"
 },
 "700": {
-"s": 4,
-"why": "Breaks/prairie mule deer; mature bucks possible (reputation)",
-"src": "https://prohunt.pages.dev/articles/montana-missouri-breaks-mule-deer-guide/"
+"s": 2,
+"why": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+"src": "https://www.huntinfool.com/states/montana/deer",
+"audit": "2026-12"
 },
 "270": {
 "s": 3,

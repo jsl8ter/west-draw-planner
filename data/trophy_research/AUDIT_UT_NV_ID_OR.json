@@ -1,0 +1,400 @@
+{
+ "UT": {
+  "E": {
+   "Beaver, East": {
+    "verdict": "keep",
+    "s": 5,
+    "evidence": "Huntin Fool: strong chance at 360\"+ class bulls; DWR avg harvested bull age 9.4, oldest in Utah",
+    "src": "https://onx.huntinfool.com/utah-elk-hunting"
+   },
+   "Book Cliffs, Little Creek Roadless": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No inch figure found; Huntin Fool notes severe elk declines. Only DWR avg bull age 8.0 (proxy)",
+    "src": "https://onx.huntinfool.com/utah-elk-hunting"
+   },
+   "Boulder": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "Huntin Fool: 340-360\"+ potential, high density of mature bulls; DWR avg bull age 8.3",
+    "src": "https://onx.huntinfool.com/utah-elk-hunting"
+   },
+   "Fillmore, Pahvant": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "Huntin Fool: quality rebounded in 2024 with 370\"+ bulls at the top end; DWR avg bull age 7.6",
+    "src": "https://onx.huntinfool.com/utah-elk-hunting"
+   },
+   "Monroe": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "Huntin Fool: 340-350\"+ bull hunts, many 300-320\" bulls to pass; typical mature bull is under 360\" (age 8.7)",
+    "src": "https://onx.huntinfool.com/utah-elk-hunting"
+   },
+   "Mt Dutton": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "Huntin Fool: 340-350\"+ potential; DWR avg bull age 7.8. Low-end 4",
+    "src": "https://onx.huntinfool.com/utah-elk-hunting"
+   },
+   "Panguitch Lake": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin Fool: quality trending down, 340\"+ only \"possible\" (top end), so typical mature bull ~310-330\"; age 7.7",
+    "src": "https://onx.huntinfool.com/utah-elk-hunting"
+   },
+   "San Juan Bull Elk": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "Huntin Fool: quality lower, 350\"+ \"possible\" (top end, not typical); DWR avg bull age 7.9, same as units rated 4",
+    "src": "https://onx.huntinfool.com/utah-elk-hunting"
+   },
+   "Southwest Desert, North": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No inch figure found; Huntin Fool: scattered elk, long hard hunt. Only DWR avg bull age 8.5 (proxy)",
+    "src": "https://onx.huntinfool.com/utah-elk-hunting"
+   },
+   "Southwest Desert, South": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin Fool: quality improving, 340\"+ \"seen\" (top end), low elk numbers; typical ~310-330\" despite avg age 8.2",
+    "src": "https://onx.huntinfool.com/utah-elk-hunting"
+   },
+   "West Desert, Deep Creek": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No inch figure found (absent from Huntin Fool table). Only DWR avg bull age 7.6 vs 3.5-4.5 objective (proxy)",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+   },
+   "Barney Top/Kaiparowits": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin Fool: holds 340\"+ \"potential\" (top end); DWR bull age swings 5.7-9.4 on few permits; typical ~310-330\"",
+    "src": "https://onx.huntinfool.com/utah-elk-hunting"
+   },
+   "Dolores Triangle": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No inch figure found; one year of DWR age data (9.0, 2024) from a handful of bulls. Sibling id rated 3",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf"
+   }
+  },
+  "D": {
+   "Henry Mtns": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "Huntin Fool: quality improving, 180-190\"+ potential; DWR avg harvested buck age 5.5. No source shows 190\"+ typical",
+    "src": "https://onx.huntinfool.com/utah-mule-deer-hunting"
+   },
+   "Paunsaugunt": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "Huntin Fool: good quality, 190-200\" only in wet years, so a typical mature buck is ~180-190\"",
+    "src": "https://onx.huntinfool.com/utah-mule-deer-hunting"
+   },
+   "Antelope Island": {
+    "verdict": "keep",
+    "s": 5,
+    "evidence": "1 permit a year; hunter report of 35\" wide buck and 2-3 200\" bucks on island, which tag holders target. Thin",
+    "src": "https://rokslide.com/forums/threads/antelope-island-mule-deer-unguided.385608/post-3962130"
+   },
+   "Fillmore, Oak Creek LE": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin Fool: quality down since burns, holds 170-180\" potential (top end), so typical ~160-175\"",
+    "src": "https://onx.huntinfool.com/utah-mule-deer-hunting"
+   },
+   "West Desert, Vernon": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin Fool: some 180\"+ bucks but the average is 160-170\"",
+    "src": "https://onx.huntinfool.com/utah-mule-deer-hunting"
+   },
+   "San Juan, Elk Ridge": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No inch figure found; Huntin Fool expects a down year; DWR only gives 34-46 bucks:100 does (avg 40)",
+    "src": "https://wildlife.utah.gov/pdf/bg/plans/deer_14_2025.pdf"
+   },
+   "Book Cliffs": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No inch figure found; Huntin Fool says quality stable, gives no size; 321 permits; sub-hunts were rated 3",
+    "src": "https://onx.huntinfool.com/utah-mule-deer-hunting"
+   },
+   "Dolores Triangle": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin Fool: 170-180\" potential (top end), older bucks along river corridors; typical ~160-175\"",
+    "src": "https://onx.huntinfool.com/utah-mule-deer-hunting"
+   }
+  }
+ },
+ "NV": {
+  "E": {
+   "231": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "NDOW grp 231: 29-40% of bulls 50\"+ main beam 2013-17, avg beam 45\" in 2017; same as groups rated 4, ~330-350 class",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "221": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "NDOW grp 221-223: 34-47% of bulls 50\"+ main beam 2013-17, avg beam 46\" in 2017; same as groups rated 4, ~330-350 class",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "222": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "NDOW grp 221-223: 34-47% of bulls 50\"+ main beam 2013-17, avg beam 46\" in 2017; same as groups rated 4, ~330-350 class",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "223": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "NDOW grp 221-223: 34-47% of bulls 50\"+ main beam 2013-17, avg beam 46\" in 2017; same as groups rated 4, ~330-350 class",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "241": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "NDOW grp 241/242: only 2 bulls measured in 2017 (avg beam 40\", 1 of 2 at 50\"+); too few to judge size",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "242": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "NDOW grp 241/242: only 2 bulls measured in 2017 (avg beam 40\", 1 of 2 at 50\"+); too few to judge size",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "111": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "NDOW grp 111-115: 40-48% of bulls 50\"+ main beam 2013-17 (state ~30%), avg beam 46\", 136 bulls in 2017",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "112": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "NDOW grp 111-115: 40-48% of bulls 50\"+ main beam 2013-17 (state ~30%), avg beam 46\", 136 bulls in 2017",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   }
+  },
+  "D": {
+   "033": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "NDOW unit 033: 33-63% of bucks 4pt+ 2013-17 (avg ~44%, state ~40%); Huntin Fool: north NV mostly 150-170\" bucks",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "161": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "NDOW grp 161-164: 30-44% of bucks 4pt+ 2013-17 (state ~40%); Huntin Fool: central NV mostly 150-170\" bucks",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "162": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "NDOW grp 161-164: 30-44% of bucks 4pt+ 2013-17 (state ~40%); Huntin Fool: central NV mostly 150-170\" bucks",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "163": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "NDOW grp 161-164: 30-44% of bucks 4pt+ 2013-17 (state ~40%); Huntin Fool: central NV mostly 150-170\" bucks",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "164": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "NDOW grp 161-164: 30-44% of bucks 4pt+ 2013-17 (state ~40%); Huntin Fool: central NV mostly 150-170\" bucks",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "171": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "NDOW grp 171-173: 25-33% of bucks 4pt+ 2013-17, below state ~40%; Huntin Fool: central NV 150-170\" bucks",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "172": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "NDOW grp 171-173: 25-33% of bucks 4pt+ 2013-17, below state ~40%; Huntin Fool: central NV 150-170\" bucks",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "221": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "NDOW grp 221-223: 37-49% of bucks 4pt+ 2013-17, near state ~40%; no source shows 175\"+ typical",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "222": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "NDOW grp 221-223: 37-49% of bucks 4pt+ 2013-17, near state ~40%; no source shows 175\"+ typical",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "223": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "NDOW grp 221-223: 37-49% of bucks 4pt+ 2013-17, near state ~40%; no source shows 175\"+ typical",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "231": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "NDOW unit 231: 54-65% of bucks 4pt+ 2013-17 (state ~40%), 2nd tier in NV; no inch data found, low-end 4",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "241": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "NDOW grp 241-245: 62-75% of bucks 4pt+ every year 2013-17 (state ~40%); no inch data found",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "242": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "NDOW grp 241-245: 62-75% of bucks 4pt+ every year 2013-17 (state ~40%); no inch data found",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   }
+  },
+  "P": {
+   "033": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "NDOW unit 033: 19-48% of bucks 15\"+ horns 2013-17 (30% in 2017, state 28%); was 55-66% in 2009-11",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   },
+   "031": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "NDOW unit 031: 18-27% of bucks 15\"+ horns 2013-17, under state 28%; Huntin Fool: NW NV hard to find 75-78\"",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf"
+   }
+  }
+ },
+ "ID": {
+  "D": {
+   "11": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin Fool: 160-170\"+ bucks, 180\" potential; IDFG 2025 83-87% 4pt+ does not make them 175\"+",
+    "src": "https://onx.huntinfool.com/idaho-mule-deer-hunting"
+   },
+   "32": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No inch figure found; IDFG 2025 hunt 1023: 83% of 30 bucks 4pt+ (point class only)",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025"
+   },
+   "42": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "Huntin Fool: 140-160\" bucks, rare giant; IDFG 2025 hunt 1033: only 59% of 29 bucks 4pt+",
+    "src": "https://onx.huntinfool.com/idaho-mule-deer-hunting"
+   },
+   "40": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin Fool: mostly 150-170\" bucks (rifle 150-160\"), 180\"+ upside; IDFG 2025: 84% of 155 bucks 4pt+",
+    "src": "https://onx.huntinfool.com/idaho-mule-deer-hunting"
+   },
+   "45": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "Huntin Fool: rifle 180\"+ bucks, archery/muzzleloader 160-180\"; IDFG 2025 hunt 1035: 89% of 61 bucks 4pt+",
+    "src": "https://onx.huntinfool.com/idaho-mule-deer-hunting"
+   },
+   "26": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No inch figure found; IDFG 2025: 51% (35 bucks) and 91% (26 bucks) 4pt+ on the two hunts",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025"
+   }
+  },
+  "E": {
+   "44": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin Fool: 300-330\"+ on the rut hunt; IDFG 2023 55-58% 6pt on the two bull hunts",
+    "src": "https://onx.huntinfool.com/idaho-elk-hunting"
+   },
+   "45": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin Fool: 280-320\"+ potential; IDFG 2023 68% 6pt. Low-end 3",
+    "src": "https://onx.huntinfool.com/idaho-elk-hunting"
+   },
+   "54": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "Huntin Fool: 340-350\"+ bulls, some 380\"+ on muzzleloader hunt; IDFG 2023 92-100% 6pt",
+    "src": "https://onx.huntinfool.com/idaho-elk-hunting"
+   },
+   "55": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin Fool: hunt 55-1 280-320\"+ bulls, 55-2 280-330\" potential; IDFG 2023 74% 6pt. Low-end 3",
+    "src": "https://onx.huntinfool.com/idaho-elk-hunting"
+   },
+   "40": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Main 60-tag hunt only 50% 6pt (IDFG 2023, Eastmans Good); Huntin Fool 350\"+ applies to 5-tag early hunt 40-1",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf"
+   },
+   "41": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin Fool: 300-340\"+ bulls; IDFG 2023 58-74% 6pt on the two hunts",
+    "src": "https://onx.huntinfool.com/idaho-elk-hunting"
+   },
+   "42": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "Huntin Fool: 320-350\"+ bulls; IDFG 2023 100% 6pt on a 15-tag hunt. Low-end 4",
+    "src": "https://onx.huntinfool.com/idaho-elk-hunting"
+   },
+   "63": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "No inch figure; IDFG 2023 31% and 62% 6pt on either-sex hunts, Eastmans forecast Good not Excellent",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf"
+   }
+  }
+ },
+ "OR": {
+  "E": {
+   "Wenaha": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "Hunter reports: many 280-300\" six-points, 320-340\" mature bulls taken or passed, rare 367-380\". Low-end 4",
+    "src": "https://rokslide.com/forums/threads/weneha-elk.179165/"
+   },
+   "Mount Emily": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No inch figure found; Eastmans Excellent, but ODFW counts only 8-12 bulls:100 cows 2021-25",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Rocky%20Mountain%20Elk%20Population%20Estimates%20and%20Herd%20Composition%202021%20-%202025%20.pdf"
+   },
+   "Walla Walla": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "Hunter reports: 330\" is a bull to shoot, few top 350\", one party packed out two 350\"+. Low-end 4",
+    "src": "https://rokslide.com/forums/threads/walla-walla-archery-elk-oregon.175350/"
+   }
+  },
+  "D": {
+   "Beatys Butte": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin Fool: 140-170\"+ bucks with better potential (rifle and archery); 43 bucks:100 does is not size",
+    "src": "https://onx.huntinfool.com/oregon-deer-hunting"
+   }
+  }
+ }
+}

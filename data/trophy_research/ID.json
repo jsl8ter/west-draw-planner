@@ -1,0 +1,571 @@
+{
+ "state": "ID",
+ "ratings": {
+  "E": {
+   "11": {
+    "s": 3,
+    "why": "Hunt 2001: 65% 6pt bulls 2023 (IDFG via Eastmans), forecast Good; only 29% public - private-land access issue",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "13": {
+    "s": 3,
+    "why": "Hells Canyon zone, controlled bulls; neighbors 11 and 18 run 55-65% 6pt, forecast Good; mostly private land",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "18": {
+    "s": 3,
+    "why": "Hunt 2002: 55% 6pt bulls 2023 (IDFG via Eastmans), forecast Good; 77% public, steep Hells Canyon country",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "19A": {
+    "s": 2,
+    "why": "Hunt 2003: 0% 6pt bulls 2023, Eastmans forecast Marginal; McCall zone, 99% public",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "23": {
+    "s": 3,
+    "why": "Hunt 2004: 50% 6pt bulls 2023 but 22% success; Eastmans forecast Good; McCall zone",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "29": {
+    "s": 3,
+    "why": "Hunt 2005: 52% 6pt bulls 2023, 47% success; Eastmans forecast Good; Lemhi zone, 85% public",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "30": {
+    "s": 3,
+    "why": "Hunts 2006/2007: 47-58% 6pt bulls 2023; Eastmans forecast Good; Beaverhead zone, 80% public",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "30A": {
+    "s": 2,
+    "why": "Hunt 2123 either-sex muzzleloader: 34% 6pt 2023; Eastmans Good; no any-weapon bull data found",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "31": {
+    "s": 3,
+    "why": "Hunt 2008: 44% 6pt bulls 2023, 48% success; Eastmans forecast Good; Brownlee zone, about 50% public",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "37": {
+    "s": 3,
+    "why": "Hunt 2011: 61% 6pt bulls 2023, 59% success; Eastmans forecast Good; Lemhi zone, 90% public",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "46": {
+    "s": 3,
+    "why": "Hunts 2023/2024: 46-48% 6pt bulls 2023; Eastmans forecast Good, a tier below units 54/55",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "51": {
+    "s": 3,
+    "why": "Hunt 2030 early: 68% 6pt and 92% success 2023; late hunt 29% 6pt; Eastmans forecast Good",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "52A": {
+    "s": 3,
+    "why": "Hunt 2033: 74% 6pt bulls 2023, 59% success; Eastmans forecast Good; Big Desert, 80% public",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "58": {
+    "s": 2,
+    "why": "Hunt 2036 late bull: 36% 6pt 2023; Eastmans Good but below other Good hunts on 6pt share",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "61": {
+    "s": 2,
+    "why": "Hunt 2039: 17% 6pt bulls and 18% success 2023; Island Park zone; Eastmans forecast Good",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "64": {
+    "s": 2,
+    "why": "Hunt 2137 muzzleloader: 32% 6pt and 13% success 2023; Palisades zone; about 52% public",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "66": {
+    "s": 2,
+    "why": "Hunt 2138 muzzleloader: 22% 6pt 2023; Tex Creek zone; about 48% public, private land matters",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "66A": {
+    "s": 3,
+    "why": "Hunts 2040/2041: 46-66% 6pt bulls 2023; Eastmans forecast Good; Diamond Creek zone, 62% public",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "70": {
+    "s": 3,
+    "why": "Hunts 2042/2043: 61-78% 6pt bulls 2023; Eastmans Good; only 39% public - private-land dominated",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "75": {
+    "s": 3,
+    "why": "Hunt 2044: 46% 6pt bulls 2023, 48% success; Eastmans forecast Good; Bear River zone, 52% public",
+    "src": "https://eastmans.com/wp-content/uploads/2025/04/ID-Elk-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   }
+  },
+  "D": {
+   "11A": {
+    "s": 4,
+    "why": "Controlled hunt 1004: 84%, 92%, 82% of bucks 4+ pts 2025/24/23 (n=98); general season is whitetail",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "14": {
+    "s": 2,
+    "why": "Controlled hunts 1007/1008: 34-70% 4+ pts 2023-25, about 52% pooled; general harvest 97% whitetail",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "18": {
+    "s": 3,
+    "why": "Hunt 1009: 52-60% 4+ pts 2023-25; late hunt 1010: 71-91% (n=33); Hells Canyon",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "19A": {
+    "s": 2,
+    "why": "Controlled hunt 1011: about 75% 4+ pts but only 14 bucks in 3 yrs; general season 25% 4+ pts 2025",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "20A": {
+    "s": 3,
+    "why": "Controlled hunt 1012: 54%, 62%, 74% 4+ pts 2025/24/23 (n=123); Middle Fork wilderness",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "21": {
+    "s": 3,
+    "why": "5-tag late hunt 1013: 10 of 13 bucks 4+ pts 2023-25; general season 43% 4+ pts (n=361) 2025",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "21A": {
+    "s": 3,
+    "why": "Muzzleloader hunt: 9 of 9 bucks 4+ pts 2023-25 (tiny sample); general season 51% 4+ pts 2025",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "23": {
+    "s": 3,
+    "why": "Controlled hunt 1015: 66-83% 4+ pts 2023-25 (n=25); general season 43% 4+ pts, 67% whitetail",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "25": {
+    "s": 3,
+    "why": "Controlled hunt 1016: 75-100% 4+ pts 2023-25 (n=27); general 58% 4+ pts; small sample keeps it at 3",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "28": {
+    "s": 3,
+    "why": "5-tag hunt 1019: 73-100% 4+ pts 2023-25 (n=12); general season 45% 4+ pts (n=506) 2025",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "29": {
+    "s": 2,
+    "why": "Late muzzleloader hunt 29-1/29-2: 42-67% 4+ pts 2023-25 (n=63); general season 26% 4+ pts 2025",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "30": {
+    "s": 3,
+    "why": "5-tag hunt 1020: 11 of 12 bucks 4+ pts 2023-25 (tiny sample); general season only 25% 4+ pts",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "31": {
+    "s": 3,
+    "why": "Controlled hunt 1022: 77%, 61%, 87% 4+ pts 2025/24/23 (n=50); general season 34% 4+ pts",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "32A": {
+    "s": 3,
+    "why": "Controlled hunt 1024: 55%, 86%, 81% 4+ pts 2025/24/23 (n=58); general season 38% 4+ pts",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "33": {
+    "s": 2,
+    "why": "Late muzzleloader hunt 33-1: 55-63% 4+ pts 2023-25 (n=175); general season 33% 4+ pts 2025",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "36": {
+    "s": 3,
+    "why": "5-tag hunt 1025: 8 of 10 bucks 4+ pts 2023-25 (tiny sample); general season 47% 4+ pts (n=270)",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "36A": {
+    "s": 3,
+    "why": "5-tag hunt 1026: 11 of 13 bucks 4+ pts 2023-25; general season 58% 4+ pts 2025, high for general",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "36B": {
+    "s": 3,
+    "why": "Hunt 1027: 6 of 6 bucks 4+ pts 2023-25 (tiny sample); general season 41% 4+ pts (n=368) 2025",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "38": {
+    "s": 2,
+    "why": "Controlled hunts 38-1/38-2: 0-100% 4+ pts on 2-8 bucks a year; general 27%; mostly private/urban fringe",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "43": {
+    "s": 2,
+    "why": "General unit: 25% of bucks 4+ pts 2025 (n=836); muzzleloader hunt 19-34% 4+ pts; low end of 2",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=general&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "48": {
+    "s": 2,
+    "why": "General unit: 29% 4+ pts 2025 (n=646); 10-tag hunt 1038 9 of 10 bucks 4+ pts 2023-25 - 3 if drawn",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=general&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "49": {
+    "s": 2,
+    "why": "General unit: 26% 4+ pts 2025 (n=697); controlled hunt 1039 only 0-79% 4+ pts on 4-7 bucks a year",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=general&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "50": {
+    "s": 3,
+    "why": "Controlled hunt 50-1: 85-100% 4+ pts 2023-25 but only 19 bucks; general season 40% 4+ pts 2025",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "51": {
+    "s": 3,
+    "why": "Late muzzleloader hunt: 71%, 66%, 56% 4+ pts 2025/24/23 (n=62); general season 29% 4+ pts",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "52A": {
+    "s": 2,
+    "why": "Muzzleloader hunt: 56-67% 4+ pts 2023-25 (n=47); general season 44% 4+ pts 2025; Big Desert",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "53": {
+    "s": 2,
+    "why": "Archery hunt 53-1: 52-86% 4+ pts 2023-25; general 52% (n=61); farmland unit, mostly private",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "58": {
+    "s": 3,
+    "why": "Controlled hunt 58-1: 83-100% 4+ pts 2023-25 but only 25 bucks; general season 42% 4+ pts",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "60": {
+    "s": 4,
+    "why": "Hunt 1049 (area 60-1): 94%, 94%, 91% 4+ pts 2025/24/23 (n=113); general season only 14% 4+ pts",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "61": {
+    "s": 2,
+    "why": "General unit: 29% 4+ pts 2025 (n=248); muzzleloader hunt took almost no 4-pt bucks 2023-25",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=general&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "62": {
+    "s": 4,
+    "why": "Controlled hunt 1050: 85%, 100%, 81% 4+ pts 2025/24/23 (n=52); general season 30% 4+ pts",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "63A": {
+    "s": 1,
+    "why": "88-96% of harvest is whitetail; mule deer incidental; short-range-weapon river-bottom unit, mostly private",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=general&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "66": {
+    "s": 3,
+    "why": "Controlled hunt 1051: 82-100% 4+ pts 2023-25 but only 16 bucks; general season 48% 4+ pts",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "66A": {
+    "s": 3,
+    "why": "Hunt 1052: 4 of 4 bucks 4+ pts 2024-25 (tiny sample); general season 50% 4+ pts (n=58) 2025",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "68": {
+    "s": 2,
+    "why": "General unit: 29-34% 4+ pts 2025 (n=148); muzzleloader hunt 60-74% on only 5-6 bucks a year",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=general&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "68A": {
+    "s": 2,
+    "why": "Archery hunt 68A: 42% 4+ pts each year 2023-25; whitetail-heavy river corridor, mostly private land",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "69": {
+    "s": 3,
+    "why": "Hunt 1054: 9 of 11 bucks 4+ pts 2023-25 (tiny sample); general season 38-40% 4+ pts (n=412)",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "72": {
+    "s": 2,
+    "why": "Archery hunt 72-1: 45-69% 4+ pts 2023-25 (n=75); general season 27% 4+ pts 2025",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "73A": {
+    "s": 3,
+    "why": "Muzzleloader hunt: 86%, 69%, 74% 4+ pts 2025/24/23 (n=32); general any-weapon harvest tiny",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "74": {
+    "s": 3,
+    "why": "Muzzleloader hunt: 18 of 18 bucks 4+ pts 2023-25; general season 46% 4+ pts (n=366) 2025",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "78": {
+    "s": 3,
+    "why": "Controlled hunts: 47-94% 4+ pts 2023-25 (n~55/yr), late muzzleloader 91%; inconsistent, so 3 not 4",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=controlled&game=deer&yr=2025",
+    "basis": "unit",
+    "conf": "med"
+   }
+  },
+  "C": {},
+  "P": {
+   "28": {
+    "s": 2,
+    "why": "Archery hunt 4027 (area 28-1): 45 bucks averaged 11.8 in horns 2025 (IDFG)",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/78282",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "30A": {
+    "s": 1,
+    "why": "Muzzleloader hunt, unit 30A: avg horn 8.4-11.7 in 2021-25 (IDFG), lowest found in state",
+    "src": "https://idfg.idaho.gov/ifwis/huntPlanner/hunt/?id=82003",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "31": {
+    "s": 3,
+    "why": "Hunt 4003 (31-1): 11 bucks averaged about 14 in 2023-25 (IDFG); only 5 tags; much private land",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/82292",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "36": {
+    "s": 2,
+    "why": "Short-range hunt 4049 (36A-1): avg horn 11.2, 9.4, 12.0 in 2025/24/23 (IDFG); low end of 2",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/82211",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "36A": {
+    "s": 2,
+    "why": "Short-range hunt 4049 (36A-1): avg horn 11.2, 9.4, 12.0 in 2025/24/23 (IDFG); low end of 2",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/82211",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "38": {
+    "s": 2,
+    "why": "Eastmans blog: mid-70s bucks achievable in 38-1, book buck possible; no IDFG horn data pulled; private land",
+    "src": "https://blog.eastmans.com/idahos-best-antelope-units/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "39": {
+    "s": 2,
+    "why": "Any-weapon hunt 4007: avg horn 13.4, 12.6, 13.0 in 2025/24/23 (n=93, IDFG); top of the 2 band",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/?id=81970",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "44": {
+    "s": 2,
+    "why": "Archery hunt 44-3 (units 44/45/48/52): avg horn 11.0, 10.6, 12.8 in (IDFG); no rifle buck data found",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/?id=78321",
+    "basis": "region",
+    "conf": "low"
+   },
+   "45": {
+    "s": 2,
+    "why": "Archery hunt 44-3 (units 44/45/48/52): avg horn 11.0, 10.6, 12.8 in (IDFG); no rifle buck data found",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/?id=78321",
+    "basis": "region",
+    "conf": "low"
+   },
+   "46": {
+    "s": 2,
+    "why": "Any-weapon hunt 4012: avg horn 12.7, 12.5, 12.9 in 2025/24/23 (about 50 bucks a year, IDFG)",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/82043",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "47": {
+    "s": 2,
+    "why": "Muzzleloader hunt, unit 47: avg horn 12.1-12.5 in 2023-25, 9.2-11.3 in 2021-22 (IDFG)",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/78095",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "49": {
+    "s": 2,
+    "why": "Any-weapon hunt 4013: avg horn 11.3, 11.7, 11.5 in 2025/24/23 (IDFG); low end of 2",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/82059",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "54": {
+    "s": 3,
+    "why": "Any-weapon hunt 4018: avg horn 13.6, 13.9, 11.9, 13.8, 13.8 in 2025-21 (IDFG); best found in Idaho",
+    "src": "https://idfg.idaho.gov/ifwis/huntPlanner/hunt/82088",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "55": {
+    "s": 3,
+    "why": "Eastmans: highest avg horn length in state; IDFG archery hunt 55-1 avg 12-14.1 in on 5 bucks a year",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/82190",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "58": {
+    "s": 2,
+    "why": "Any-weapon hunt 4020: avg horn 12.3, 11.6, 9.7 in 2025/24/23 (about 37 bucks a year); low end of 2",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt?id=82101",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "59": {
+    "s": 2,
+    "why": "Any-weapon hunt 4021 (59-1): avg horn 13.1, 11.3, 11.1 in 2025/24/23 (IDFG)",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/82180",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "59A": {
+    "s": 2,
+    "why": "Any-weapon hunt 4021 (59-1): avg horn 13.1, 11.3, 11.1 in 2025/24/23 (IDFG)",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/82180",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "60A": {
+    "s": 1,
+    "why": "Muzzleloader hunt 4046 (60A-1): 13 bucks averaged 10.2 in 2025 (IDFG); single year only",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/78319",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "76": {
+    "s": 3,
+    "why": "Hunt 4024 (76-1): avg horn 14.0, 14.5, 12.6 in but only 3-6 bucks a year (IDFG); few tags",
+    "src": "https://idfg.idaho.gov/ifwis/huntplanner/hunt/82195",
+    "basis": "unit",
+    "conf": "low"
+   }
+  }
+ },
+ "no_evidence": {
+  "E": [
+   "62"
+  ]
+ },
+ "notes": "Elk: IDFG's elk stats pages were blocked in this session, so % 6-point figures are IDFG 2023 data as tabulated in Eastmans' public 2025 Idaho elk PDF (one year only, hence med). Mapping matches Oregon examples: forecast Excellent=4, Good with 45%+ 6pt=3, Good under 40% or Marginal=2. Example units 40 and 41 are only 'Good' (50-74% 6pt) on their main hunts (early hunt 40-1 is Excellent) and 44/45/54/55 are Excellent, so 40/41 at 4 may be a notch high. Unit 62 elk: no readable data. Deer: read IDFG controlled-hunt tables for 2023-25 and general 2025 directly. Followed the examples' standard (80%+ 4-pt in a controlled hunt=4) only where 3 years pooled gave 30+ bucks; 60-80% or small samples=3; general-only units=2. Percent 4-point is not antler score, so every deer 4 here (and in the examples) is probably generous against a 175-190 inch standard. Many 3s rest on 5-10 tag late hunts while the general season in the same unit is a 2; the 'why' says so. Pronghorn: IDFG average horn length per hunt, read from hunt planner pages (all bucks, mostly either-sex hunts): 13.5+ in=3, about 11.3-13.5=2, lower=1. Example unit 50 is rated 3 but IDFG shows average horn 11.5-12.5 in for 2021-25 (hunt 4014, 34-60 bucks a year), which is a 2 by this data; Idaho pronghorn examples at 3 on reputation look one step high in general (Eastmans calls Idaho trophy quality lacking outside units 54/55)."
+}

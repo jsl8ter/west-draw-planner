@@ -1,0 +1,838 @@
+{
+ "state": "WY",
+ "ratings": {
+  "E": {
+   "58": {
+    "s": 4,
+    "why": "Sage Creek LQ, 35 tags; Eastmans 2026 trophy grade A",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "59": {
+    "s": 4,
+    "why": "Boulder Basin Type 1 (10 tags) 2026 trophy grade A; general-license part of area only grade C",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "61": {
+    "s": 4,
+    "why": "N. Greybull River LQ; Eastmans 2026 trophy grade A; WGFD monitoring bull age structure here",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "111": {
+    "s": 4,
+    "why": "Seminoe LQ, 75 tags; Eastmans 2026 trophy grade A",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "113": {
+    "s": 4,
+    "why": "Rochelle Hills LQ; Eastmans 2026 trophy grade A; WGFD manages herd for older bulls; much private land",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "123": {
+    "s": 4,
+    "why": "Black Thunder LQ; Eastmans 2026 trophy grade A; WGFD calls it a predominantly private-access hunt",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "54": {
+    "s": 3,
+    "why": "Bald Ridge; Eastmans grade B on Type 1/3 rifle (archery graded A); late migratory hunt",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "55": {
+    "s": 3,
+    "why": "Grinnell Type 1 2026 trophy grade B; 10-tag late hunt graded A",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "56": {
+    "s": 2,
+    "why": "Wapiti Ridge general license 2026 trophy grade C; only the 10-tag late Type 1 is graded A",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "60": {
+    "s": 3,
+    "why": "Thorofare wilderness; Eastmans 2026 trophy grade B on general and archery rows",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "62": {
+    "s": 3,
+    "why": "S. Greybull LQ; Eastmans 2026 trophy grade B; WGFD Gooseberry herd under special (quality) management",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "63": {
+    "s": 3,
+    "why": "Wood River-Gooseberry LQ; Eastmans 2026 trophy grade B; Gooseberry herd special management",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "65": {
+    "s": 3,
+    "why": "Heart Mountain LQ; Eastmans trophy grade read as A/B but score code garbled in extraction",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "67": {
+    "s": 2,
+    "why": "Wiggins Fork general license 2026 trophy grade C; LQ archery row graded B",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "38": {
+    "s": 3,
+    "why": "Tongue (N. Bighorn herd, WGFD trophy-managed); Eastmans 2026 trophy grade B",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "40": {
+    "s": 3,
+    "why": "Horse Creek (N. Bighorn herd, WGFD trophy-managed); Eastmans 2026 trophy grade B",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "41": {
+    "s": 3,
+    "why": "Medicine Lodge LQ; Eastmans 2026 trophy grade B; WGFD notes adult bull ratio fell to 8:100 in 2023",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "45": {
+    "s": 3,
+    "why": "Paint Rock LQ; Eastmans 2026 trophy grade B",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "39": {
+    "s": 3,
+    "why": "Deer Creek; Eastmans grade C but forecast Good, and WGFD manages N. Bighorn herd for trophy",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "35": {
+    "s": 2,
+    "why": "Hunter Mesa; Eastmans 2026 trophy grade C, forecast Marginal, though herd is trophy-managed",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "36": {
+    "s": 2,
+    "why": "Rock Creek; general-license area under WGFD recreational management; Eastmans 2026 trophy grade C",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "37": {
+    "s": 2,
+    "why": "Goose; general-license area under WGFD recreational management; Eastmans 2026 trophy grade C",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "33": {
+    "s": 2,
+    "why": "Middle Fork (S. Bighorn herd); Eastmans 2026 trophy grade C; access limited by private land",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "34": {
+    "s": 2,
+    "why": "Upper Powder R. (S. Bighorn herd); Eastmans 2026 trophy grade C; heavy private land",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "47": {
+    "s": 2,
+    "why": "Copper Mountain (S. Bighorn herd); Eastmans 2026 trophy grade C",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "48": {
+    "s": 3,
+    "why": "Upper Nowood; Eastmans trophy grade B but forecast word Marginal; S. Bighorn herd",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "49": {
+    "s": 3,
+    "why": "Otter Creek LQ (S. Bighorn herd); Eastmans 2026 trophy grade B",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "51": {
+    "s": 3,
+    "why": "Sunlight-Crandall LQ; Eastmans 2026 trophy grade B; bull licenses cut for 2026 on declining counts",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "78": {
+    "s": 2,
+    "why": "Wilson; Eastmans 2026 trophy grade C; western WY feedground/general-type herd managed for opportunity",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "84": {
+    "s": 2,
+    "why": "Lower Hoback; Eastmans 2026 trophy grade C; western WY feedground/general-type herd managed for opportunity",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "87": {
+    "s": 2,
+    "why": "Raspberry Ridge; Eastmans 2026 trophy grade C; western WY feedground/general-type herd managed for opportunity",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "88": {
+    "s": 2,
+    "why": "Greys Feedground; Eastmans 2026 trophy grade C; western WY feedground/general-type herd managed for opportunity",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "91": {
+    "s": 2,
+    "why": "Salt River; Eastmans 2026 trophy grade C; western WY feedground/general-type herd managed for opportunity",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "93": {
+    "s": 2,
+    "why": "Waterdog Lakes; Eastmans 2026 trophy grade C; western WY feedground/general-type herd managed for opportunity",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "95": {
+    "s": 2,
+    "why": "Green River; Eastmans 2026 trophy grade C; western WY feedground/general-type herd managed for opportunity",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "96": {
+    "s": 2,
+    "why": "New Fork; Eastmans 2026 trophy grade C; western WY feedground/general-type herd managed for opportunity",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "97": {
+    "s": 2,
+    "why": "Pinedale; Eastmans 2026 trophy grade C; western WY feedground/general-type herd managed for opportunity",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "98": {
+    "s": 2,
+    "why": "Boulder; Eastmans 2026 trophy grade C; western WY feedground/general-type herd managed for opportunity",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "99": {
+    "s": 3,
+    "why": "Big Sandy LQ; Eastmans 2026 trophy grade B",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "106": {
+    "s": 3,
+    "why": "Uinta LQ; Eastmans 2026 trophy grade B; WGFD: 91% of bull harvest branch-antlered; outfitted private sanctuaries",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "108": {
+    "s": 3,
+    "why": "South Rawlins LQ; Eastmans 2026 trophy grade B; checkerboard ownership limits access",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "116": {
+    "s": 2,
+    "why": "North Black Hills; Eastmans 2026 trophy grade C; mostly private land",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "117": {
+    "s": 3,
+    "why": "South Black Hills; Eastmans 2026 trophy grade B; WGFD says younger bulls likely on Type 2/3; private land",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "118": {
+    "s": 2,
+    "why": "Shamrock Hills; Eastmans 2026 trophy grade C; significant private land",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "120": {
+    "s": 3,
+    "why": "Buffalo Creek (S. Bighorn herd); Eastmans 2026 trophy grade B; significant private land",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "122": {
+    "s": 3,
+    "why": "Pine Ridge; Eastmans 2026 trophy grade B; WGFD notes younger bulls on Type 2/3; private land",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "125": {
+    "s": 3,
+    "why": "Elk Mountain LQ; Eastmans 2026 trophy grade B; poor public access",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "8": {
+    "s": 2,
+    "why": "Boulder Ridge; Eastmans 2026 trophy grade C",
+    "src": "https://eastmans.com/wy_elk_2026/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Eastern": {
+    "s": 2,
+    "why": "General region; Eastmans trophy grade C; Huntin Fool says 250-300 class bulls are realistic on general tags",
+    "src": "https://www.huntinfool.com/wyoming-elk-hunting",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Southern": {
+    "s": 2,
+    "why": "General region; Eastmans trophy grade C; Huntin Fool says 250-300 class bulls are realistic on general tags",
+    "src": "https://www.huntinfool.com/wyoming-elk-hunting",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Western": {
+    "s": 2,
+    "why": "General region; Eastmans trophy grade C; Huntin Fool says 250-300 class bulls are realistic on general tags",
+    "src": "https://www.huntinfool.com/wyoming-elk-hunting",
+    "basis": "region",
+    "conf": "med"
+   }
+  },
+  "D": {
+   "A": {
+    "s": 1,
+    "why": "Black Hills herd (areas 1-6): 2023 WGFD count had 0 Class III and few Class II bucks; Eastmans grade C; private",
+    "src": "https://wgfd.wyo.gov/media/30972/download?inline=",
+    "basis": "region",
+    "conf": "med"
+   },
+   "B": {
+    "s": 2,
+    "why": "Cheyenne River herd, private-land managed; area 10 mean spread ~19-21in, few Class III; Eastmans grade C",
+    "src": "https://wgfd.wyo.gov/media/30972/download?inline=",
+    "basis": "region",
+    "conf": "med"
+   },
+   "C": {
+    "s": 2,
+    "why": "Powder River/Pumpkin Buttes herds, WGFD private-land strategy; Eastmans grade C on every area",
+    "src": "https://wgfd.wyo.gov/media/30979/download?inline=",
+    "basis": "region",
+    "conf": "med"
+   },
+   "D": {
+    "s": 2,
+    "why": "Bates Hole 2023: mean buck age 3.7, spread 17in; Eastmans grade C across Platte Valley/Sheep Mtn areas",
+    "src": "https://wgfd.wyo.gov/media/30972/download?inline=",
+    "basis": "region",
+    "conf": "med"
+   },
+   "F": {
+    "s": 2,
+    "why": "Clarks Fork/Upper Shoshone herds: harvested bucks avg 4.5 yrs, younger cohort; Eastmans mixed B/C",
+    "src": "https://wgfd.wyo.gov/media/30973/download?inline=",
+    "basis": "region",
+    "conf": "low"
+   },
+   "G": {
+    "s": 3,
+    "why": "Wyoming Range herd: Eastmans grade B; WGFD says older large-antlered bucks taken yearly but age gap from 2023 winter",
+    "src": "https://wgfd.wyo.gov/es/node/14019",
+    "basis": "region",
+    "conf": "med"
+   },
+   "H": {
+    "s": 3,
+    "why": "Sublette/Wyoming Range herds: Eastmans grade B; WGFD notes impressive antler growth, 4-pt rule, rebuilding herd",
+    "src": "https://wgfd.wyo.gov/es/node/14019",
+    "basis": "region",
+    "conf": "med"
+   },
+   "J": {
+    "s": 2,
+    "why": "Laramie Range/South Converse: 2023 bucks 60% Class I, 5% Class III; private land; Eastmans grade C",
+    "src": "https://wgfd.wyo.gov/media/30972/download?inline=",
+    "basis": "region",
+    "conf": "med"
+   },
+   "K": {
+    "s": 2,
+    "why": "Uinta herd: Eastmans grade B but WGFD says older age classes missing after 2023 winter; ranches leased",
+    "src": "https://wgfd.wyo.gov/es/node/14019",
+    "basis": "region",
+    "conf": "low"
+   },
+   "L": {
+    "s": 2,
+    "why": "Dubois/S. Wind River: Eastmans B, but WGFD says 3 age classes lost and harvest will be mostly young bucks",
+    "src": "https://wgfd.wyo.gov/es/node/14019",
+    "basis": "region",
+    "conf": "med"
+   },
+   "M": {
+    "s": 2,
+    "why": "SW Bighorns herd (35-40,164): buck ratio ~33:100, no quality data; Eastmans grade C on every area",
+    "src": "https://wgfd.wyo.gov/media/30973/download?inline=",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Q": {
+    "s": 2,
+    "why": "Sweetwater herd (96,97): adult bucks only 9-15 per 100 does under 4-pt rule; Eastmans grade C",
+    "src": "https://wgfd.wyo.gov/media/30976/download?inline=",
+    "basis": "region",
+    "conf": "med"
+   },
+   "R": {
+    "s": 2,
+    "why": "Paintrock/N. Bighorn herds: recreational management; Eastmans grade C on every area",
+    "src": "https://wgfd.wyo.gov/media/30973/download?inline=",
+    "basis": "region",
+    "conf": "med"
+   },
+   "T": {
+    "s": 2,
+    "why": "Area 15 SE Wyoming plains: Eastmans grade C, Marginal forecast; largely private",
+    "src": "https://eastmans.com/2026_wy_deer/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "W": {
+    "s": 2,
+    "why": "Baggs herd (82,100): Eastmans grade C; WGFD special mgmt, Class III bucks 12% in 2022, so could run higher",
+    "src": "https://wgfd.wyo.gov/media/29385/download?inline=",
+    "basis": "region",
+    "conf": "low"
+   },
+   "X": {
+    "s": 2,
+    "why": "Shoshone/Greybull River herds: Class II-III only 7-14% of bucks in 2022-23; Eastmans grade C",
+    "src": "https://wgfd.wyo.gov/media/30973/download?inline=",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Y": {
+    "s": 2,
+    "why": "N. Bighorn/Upper Powder herds: buck ratios 25-34:100, 18% CWD in bucks; Eastmans grade C",
+    "src": "https://wgfd.wyo.gov/media/30979/download?inline=",
+    "basis": "region",
+    "conf": "med"
+   }
+  },
+  "C": {},
+  "P": {
+   "1": {
+    "s": 2,
+    "why": "Crook; Eastmans 2026 trophy forecast Marginal; N. Black Hills herd mostly private",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "2": {
+    "s": 2,
+    "why": "Bear Lodge; Eastmans 2026 trophy forecast Marginal; N. Black Hills herd mostly private",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "3": {
+    "s": 2,
+    "why": "Keyhole; Eastmans 2026 trophy forecast Marginal; N. Black Hills herd mostly private",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "4": {
+    "s": 2,
+    "why": "Arch Creek; Eastmans 2026 trophy forecast Marginal; Black Thunder herd, buck ratio 34:100",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "5": {
+    "s": 2,
+    "why": "Inyan Kara; Eastmans 2026 trophy forecast Marginal; Black Thunder herd, buck ratio 34:100",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "6": {
+    "s": 2,
+    "why": "South Newcastle; Eastmans 2026 trophy forecast Marginal; Black Thunder herd, buck ratio 34:100",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "7": {
+    "s": 2,
+    "why": "South Upton; Eastmans 2026 trophy forecast Marginal; Black Thunder herd, buck ratio 34:100",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "8": {
+    "s": 2,
+    "why": "Niobrara; Eastmans 2026 trophy forecast Marginal; Black Thunder herd, buck ratio 34:100",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "9": {
+    "s": 2,
+    "why": "Lance Creek; Eastmans 2026 trophy forecast Marginal; Black Thunder herd, buck ratio 34:100",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "10": {
+    "s": 2,
+    "why": "Lake De Smet; Eastmans 2026 trophy forecast Marginal; Leiter herd predominantly private, little public access",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "15": {
+    "s": 2,
+    "why": "Clearmont; Eastmans 2026 trophy forecast Marginal; Leiter herd predominantly private, little public access",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "11": {
+    "s": 2,
+    "why": "Rawhide Butte; Eastmans 2026 trophy forecast Marginal; grassland herd, drought, private land",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "20": {
+    "s": 2,
+    "why": "Upper Powder River; Eastmans 2026 trophy forecast Marginal; Hazelton herd, harvest limited by private access",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "102": {
+    "s": 2,
+    "why": "Buffalo; Eastmans 2026 trophy forecast Marginal; Hazelton herd, harvest limited by private access",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "21": {
+    "s": 2,
+    "why": "Middle Fork; Eastmans 2026 trophy forecast Marginal; limited public land, crowding",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "27": {
+    "s": 2,
+    "why": "Bill; Eastmans 2026 trophy forecast Marginal; Black Thunder herd; nearby N. Converse bucks avg 10.7in horn",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "31": {
+    "s": 2,
+    "why": "Hat Six; Eastmans 2026 trophy forecast Marginal",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "32": {
+    "s": 3,
+    "why": "Bates Creek; Eastmans 2026 trophy forecast Good",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "34": {
+    "s": 2,
+    "why": "Goshen Hole; Eastmans 2026 trophy forecast Marginal; private grassland herd",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "37": {
+    "s": 2,
+    "why": "Harriman; Eastmans 2026 trophy forecast Marginal",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "38": {
+    "s": 2,
+    "why": "Iron Mountain; Eastmans 2026 trophy forecast Marginal; private grassland herd",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "43": {
+    "s": 2,
+    "why": "Cooper Lake; Eastmans 2026 trophy forecast Marginal",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "44": {
+    "s": 2,
+    "why": "South Laramie; Eastmans 2026 trophy forecast Marginal",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "45": {
+    "s": 2,
+    "why": "West Laramie; Eastmans 2026 trophy forecast Marginal",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "65": {
+    "s": 3,
+    "why": "South Pass; Eastmans Good; Beaver Rim herd special mgmt, but WGFD says buck quality down since 2023 winter",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "66": {
+    "s": 3,
+    "why": "Lander; Eastmans Good; Beaver Rim herd special mgmt, but WGFD says buck quality down since 2023 winter",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "69": {
+    "s": 3,
+    "why": "South Rattlesnake; Eastmans Good; Beaver Rim herd special mgmt, but WGFD says buck quality down since 2023 winter",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "70": {
+    "s": 2,
+    "why": "Kendrick; Eastmans 2026 trophy forecast Marginal; agriculture-dominated Rattlesnake herd",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "76": {
+    "s": 3,
+    "why": "Copper Mountain; Eastmans 2026 trophy forecast Good; herd buck ratio fell to 30:100 in 2023",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "79": {
+    "s": 3,
+    "why": "Big Horn; Eastmans 2026 trophy forecast Good; licenses largely private-land",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "81": {
+    "s": 2,
+    "why": "South Fork; Eastmans 2026 trophy forecast Marginal; Carter Mtn herd buck ratios declining",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "82": {
+    "s": 2,
+    "why": "N. Greybull River; Eastmans Marginal (east portion Good); Carter Mtn herd buck ratios declining",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "84": {
+    "s": 3,
+    "why": "Wind River; Eastmans 2026 trophy forecast Good; WGFD buck ratio 65:100",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "86": {
+    "s": 3,
+    "why": "Hoback; Eastmans Good but hunt closed since 2023 winterkill; tiny herd",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "87": {
+    "s": 2,
+    "why": "Pinedale; Eastmans 2026 trophy forecast Marginal; Sublette herd lost over half in 2023, buck tags cut 80%",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "88": {
+    "s": 2,
+    "why": "Beaver; Eastmans 2026 trophy forecast Marginal; Sublette herd lost over half in 2023, buck tags cut 80%",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "89": {
+    "s": 2,
+    "why": "Piney; Eastmans 2026 trophy forecast Marginal; Sublette herd lost over half in 2023, buck tags cut 80%",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "94": {
+    "s": 2,
+    "why": "Carter Lease; Eastmans 2026 trophy forecast Marginal",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "95": {
+    "s": 3,
+    "why": "Cedar Mountain; Eastmans 2026 trophy forecast Good; WGFD says it tends to produce the herd's largest bucks",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "97": {
+    "s": 2,
+    "why": "Boysen/Crowheart; Eastmans 2026 trophy forecast Marginal; Project herd buck ratio 15:100, reservation mixed ownership",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "99": {
+    "s": 2,
+    "why": "Uinta; Eastmans 2026 trophy forecast Marginal; private-land damage area",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "101": {
+    "s": 3,
+    "why": "Yellow Point; Eastmans 2026 trophy forecast Good; Sublette herd still recovering from 2023 winter",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "107": {
+    "s": 2,
+    "why": "Upper Sweetwater; Eastmans 2026 trophy forecast Marginal (handgun/muzzleloader hunt rated Good)",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "109": {
+    "s": 2,
+    "why": "Beckton; Eastmans 2026 trophy forecast Marginal; predominantly private, buck ratio 28:100",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "110": {
+    "s": 3,
+    "why": "S. Greybull River; Eastmans 2026 trophy forecast Good; Fifteenmile herd buck ratios low (~43:100)",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "111": {
+    "s": 2,
+    "why": "Chalk Bluffs; Eastmans 2026 trophy forecast Marginal",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "112": {
+    "s": 3,
+    "why": "Pine Mountain; Eastmans 2026 trophy forecast Good; S. Rock Springs herd buck ratios at low end",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "113": {
+    "s": 2,
+    "why": "Salt Creek; Eastmans 2026 trophy forecast Marginal; Crazy Woman herd, access limited by private land",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "115": {
+    "s": 3,
+    "why": "Upper Nowood; Eastmans 2026 trophy forecast Good",
+    "src": "https://eastmans.com/2026_wy_antelope/",
+    "basis": "unit",
+    "conf": "med"
+   }
+  }
+ },
+ "no_evidence": {
+  "E": [],
+  "D": [],
+  "C": [],
+  "P": []
+ },
+ "notes": "Method: Eastmans 2026 public MRS tables are the unit-level backbone (elk/deer = first letter of the score code, i.e. trophy-quality grade A/B/C; antelope = Excellent/Good/Marginal forecast), mapped A/Excellent->4, B/Good->3, C/Marginal->2, then adjusted with WGFD herd-unit JCRs and the WGFD 2026 hunt forecast. No WY unit here has measured antler/horn data, so nothing is 'high' confidence. Caveat: the Eastmans elk/deer tables are run-together text; the forecast WORD could not be read reliably for elk (it changed between extractions), so I used the letter grade, which was stable; conf 'low' marks rows where word and letter disagreed or the row was garbled (65, 48, 39, 33, 35). Many areas have several license types with different grades (54, 55, 56, 59, 67): the score reflects the main/most available license, see 'why'. Deer ids are nonresident general regions, all basis=region from the herd units inside them. Calibration disagreements: (1) antelope 60/61/64 are rated 5 (82+), but WGFD Red Desert herd data for exactly those areas show average harvested horn 13.6in and 43% of bucks 14in+ (2022), which is a 4 at best; my 'Good'=3 / 'Marginal'=2 may likewise be about half a step generous (WGFD: N. Converse bucks average 10.7in, Iron Springs 12.2in). (2) Elk area 2 is rated 4 but Eastmans' trophy grade for it is B (same as areas I scored 3). (3) Lander/Pinedale/Green River antelope and western deer are still short of older males after the 2022-23 winter; WGFD says so explicitly."
+}

@@ -1,0 +1,2294 @@
+{
+ "state": "CO",
+ "ratings": {
+  "E": {
+   "5": {
+    "s": 1,
+    "why": "E-2 Bears Ears: OTC rifle bull herd, CPW observed only 11-14 bulls/100 cows; hunters unhappy with bulls seen",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/kftqyootvv/item.3.7_consent_finaldraft_nwelkherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "14": {
+    "s": 1,
+    "why": "E-2 Bears Ears: OTC rifle bull herd, CPW observed only 11-14 bulls/100 cows; hunters unhappy with bulls seen",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/kftqyootvv/item.3.7_consent_finaldraft_nwelkherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "214": {
+    "s": 1,
+    "why": "E-2 Bears Ears: OTC rifle bull herd, CPW observed only 11-14 bulls/100 cows; hunters unhappy with bulls seen",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/kftqyootvv/item.3.7_consent_finaldraft_nwelkherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "6": {
+    "s": 2,
+    "why": "E-3 North Park: OTC bull herd, 15-24 bulls/100 cows per CPW; no unit size data, ordinary opportunity bulls",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/kftqyootvv/item.3.7_consent_finaldraft_nwelkherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "16": {
+    "s": 2,
+    "why": "E-3 North Park: OTC bull herd, 15-24 bulls/100 cows per CPW; no unit size data, ordinary opportunity bulls",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/kftqyootvv/item.3.7_consent_finaldraft_nwelkherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "17": {
+    "s": 2,
+    "why": "E-3 North Park: OTC bull herd, 15-24 bulls/100 cows per CPW; no unit size data, ordinary opportunity bulls",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/kftqyootvv/item.3.7_consent_finaldraft_nwelkherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "161": {
+    "s": 2,
+    "why": "E-3 North Park: OTC bull herd, 15-24 bulls/100 cows per CPW; no unit size data, ordinary opportunity bulls",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/kftqyootvv/item.3.7_consent_finaldraft_nwelkherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "171": {
+    "s": 2,
+    "why": "E-3 North Park: OTC bull herd, 15-24 bulls/100 cows per CPW; no unit size data, ordinary opportunity bulls",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/kftqyootvv/item.3.7_consent_finaldraft_nwelkherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "7": {
+    "s": 2,
+    "why": "E-4 Poudre/Red Feather: OTC herd at 19 bulls/100 cows, below CPW objective; no unit-specific size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "8": {
+    "s": 2,
+    "why": "E-4 Poudre/Red Feather: OTC herd at 19 bulls/100 cows, below CPW objective; no unit-specific size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "9": {
+    "s": 2,
+    "why": "E-4 Poudre/Red Feather: OTC herd at 19 bulls/100 cows, below CPW objective; no unit-specific size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "19": {
+    "s": 2,
+    "why": "E-4 Poudre/Red Feather: OTC herd at 19 bulls/100 cows, below CPW objective; no unit-specific size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "191": {
+    "s": 2,
+    "why": "E-4 Poudre/Red Feather: OTC herd at 19 bulls/100 cows, below CPW objective; no unit-specific size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "131": {
+    "s": 1,
+    "why": "E-6 White River: huge OTC herd, 17 bulls/100; HF says same-herd units run 250-280in, 300+ hard to find",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "region",
+    "conf": "med"
+   },
+   "231": {
+    "s": 1,
+    "why": "E-6 White River: huge OTC herd, 17 bulls/100; HF says same-herd units run 250-280in, 300+ hard to find",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "region",
+    "conf": "med"
+   },
+   "15": {
+    "s": 2,
+    "why": "E-7 Gore Pass: 25 (3-yr) to 42 bulls/100 cows per CPW; no published size data, ordinary opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "27": {
+    "s": 2,
+    "why": "E-7 Gore Pass: 25 (3-yr) to 42 bulls/100 cows per CPW; no published size data, ordinary opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "18": {
+    "s": 2,
+    "why": "HF: 300in-class bull is a realistic top goal here; E-8 Troublesome at 29 bulls/100; roadless burn country",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "181": {
+    "s": 2,
+    "why": "HF: 300in-class bull is a realistic top goal here; E-8 Troublesome at 29 bulls/100; roadless burn country",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "20": {
+    "s": 3,
+    "why": "Limited E-9 herd, 38 bulls/100; GoHunt lists 340+ top-end potential, but much private/open space and few tags",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "31": {
+    "s": 2,
+    "why": "HF: 260-300in+ bulls in the 21/22/30/31/32 group; E-10 Yellow Creek at 20 bulls/100 cows",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "32": {
+    "s": 2,
+    "why": "HF: 260-300in+ bulls in the 21/22/30/31/32 group; E-10 Yellow Creek at 20 bulls/100 cows",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "35": {
+    "s": 2,
+    "why": "HF: 260-300in bulls at higher elevations in 35/36/361; E-12 Piney River at 31 bulls/100 cows",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "36": {
+    "s": 2,
+    "why": "HF: 260-300in bulls at higher elevations in 35/36/361; E-12 Piney River at 31 bulls/100 cows",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "361": {
+    "s": 2,
+    "why": "HF: 260-300in bulls at higher elevations in 35/36/361; E-12 Piney River at 31 bulls/100 cows",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "28": {
+    "s": 2,
+    "why": "E-13 Williams Fork: 27 (3-yr) to 40 bulls/100 cows per CPW; no published size data, opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "37": {
+    "s": 2,
+    "why": "E-13 Williams Fork: 27 (3-yr) to 40 bulls/100 cows per CPW; no published size data, opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "371": {
+    "s": 2,
+    "why": "E-13 Williams Fork: 27 (3-yr) to 40 bulls/100 cows per CPW; no published size data, opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "41": {
+    "s": 1,
+    "why": "HF: Grand Mesa group tops out around 250-280in+ under heavy 2nd/3rd rifle pressure (E-14)",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "42": {
+    "s": 1,
+    "why": "HF: Grand Mesa group tops out around 250-280in+ under heavy 2nd/3rd rifle pressure (E-14)",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "411": {
+    "s": 1,
+    "why": "HF: Grand Mesa group tops out around 250-280in+ under heavy 2nd/3rd rifle pressure (E-14)",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "421": {
+    "s": 1,
+    "why": "HF: Grand Mesa group tops out around 250-280in+ under heavy 2nd/3rd rifle pressure (E-14)",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "52": {
+    "s": 1,
+    "why": "HF: Grand Mesa group tops out around 250-280in+ under heavy 2nd/3rd rifle pressure (E-14)",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "521": {
+    "s": 1,
+    "why": "HF: Grand Mesa group tops out around 250-280in+ under heavy 2nd/3rd rifle pressure (E-14)",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "43": {
+    "s": 2,
+    "why": "E-15 Avalanche Creek: 22-24 bulls/100 cows per CPW; no unit-specific size data, ordinary opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "431": {
+    "s": 2,
+    "why": "E-15 Avalanche Creek: 22-24 bulls/100 cows per CPW; no unit-specific size data, ordinary opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "45": {
+    "s": 2,
+    "why": "E-16 Frying Pan: 22-28 bulls/100 cows per CPW; no unit-specific size data, ordinary opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "481": {
+    "s": 2,
+    "why": "HF: 280-300in bulls; steep, mostly public, foot/horse access; limited draw all seasons (E-17)",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "48": {
+    "s": 2,
+    "why": "E-17 Collegiate herd: limited, 24 bulls/100 (below objective); HF puts neighbouring 481 at 280-300in",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "56": {
+    "s": 2,
+    "why": "E-17 Collegiate herd: limited, 24 bulls/100 (below objective); HF puts neighbouring 481 at 280-300in",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "561": {
+    "s": 2,
+    "why": "E-17 Collegiate herd: limited, 24 bulls/100 (below objective); HF puts neighbouring 481 at 280-300in",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "501": {
+    "s": 2,
+    "why": "HF: about 300in with a few larger; low elk density wilderness; limited E-18 herd at 38 bulls/100 cows",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "50": {
+    "s": 2,
+    "why": "E-18 South Park: limited, 38 bulls/100 cows; HF puts same-herd unit 501 at about 300in, few larger",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "500": {
+    "s": 2,
+    "why": "E-18 South Park: limited, 38 bulls/100 cows; HF puts same-herd unit 501 at about 300in, few larger",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "49": {
+    "s": 3,
+    "why": "HF: 300-320in, occasional larger; GoHunt lists 340+ top end; steep roadless limited unit (E-22)",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "57": {
+    "s": 2,
+    "why": "HF: 280-300in+ bulls; limited draw (2-3 pts); 58 has more elk but more private land (E-22)",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "58": {
+    "s": 2,
+    "why": "HF: 280-300in+ bulls; limited draw (2-3 pts); 58 has more elk but more private land (E-22)",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "511": {
+    "s": 2,
+    "why": "E-23 herd: limited licenses, 33 bulls/100 cows per CPW; no published size data; mixed private/military land",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "581": {
+    "s": 2,
+    "why": "E-23 herd: limited licenses, 33 bulls/100 cows per CPW; no published size data; mixed private/military land",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "59": {
+    "s": 2,
+    "why": "E-23 herd: limited licenses, 33 bulls/100 cows per CPW; no published size data; mixed private/military land",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "591": {
+    "s": 2,
+    "why": "E-23 herd: limited licenses, 33 bulls/100 cows per CPW; no published size data; mixed private/military land",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "72": {
+    "s": 1,
+    "why": "E-24 Disappointment Creek: only 12 bulls/100 cows per CPW, OTC opportunity herd with young bull age structure",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "73": {
+    "s": 1,
+    "why": "E-24 Disappointment Creek: only 12 bulls/100 cows per CPW, OTC opportunity herd with young bull age structure",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "53": {
+    "s": 2,
+    "why": "E-5 West Elk: OTC herd at 18 bulls/100 cows, below CPW objective; no unit-specific size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "63": {
+    "s": 2,
+    "why": "E-5 West Elk: OTC herd at 18 bulls/100 cows, below CPW objective; no unit-specific size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "68": {
+    "s": 2,
+    "why": "E-26 Saguache: 21 bulls/100 cows per CPW; no unit-specific size data, ordinary opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "681": {
+    "s": 2,
+    "why": "E-26 Saguache: 21 bulls/100 cows per CPW; no unit-specific size data, ordinary opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "86": {
+    "s": 2,
+    "why": "E-27 Sangre de Cristo: 18 bulls/100 cows per CPW; no unit-specific size data, ordinary opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "691": {
+    "s": 2,
+    "why": "E-27 Sangre de Cristo: 18 bulls/100 cows per CPW; no unit-specific size data, ordinary opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "861": {
+    "s": 2,
+    "why": "E-27 Sangre de Cristo: 18 bulls/100 cows per CPW; no unit-specific size data, ordinary opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "69": {
+    "s": 2,
+    "why": "HF: 280-320in on public in early hunts; herd declining and elk shift to private later (E-28, limited)",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "84": {
+    "s": 2,
+    "why": "HF: 280-320in on public in early hunts; herd declining and elk shift to private later (E-28, limited)",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "741": {
+    "s": 2,
+    "why": "E-30 Hermosa: 18 bulls/100 cows per CPW; OTC opportunity herd, no unit-specific size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "80": {
+    "s": 2,
+    "why": "HF covers 80/81 but gives no bull size; E-32 at 19 bulls/100 cows; public mountains on NM line",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "81": {
+    "s": 2,
+    "why": "HF covers 80/81 but gives no bull size; E-32 at 19 bulls/100 cows; public mountains on NM line",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "83": {
+    "s": 2,
+    "why": "E-33 Trinidad: 32 bulls/100; Las Animas Co B&C bulls come largely off private ranches; unit mostly private",
+    "src": "https://gohunt.com/insider/species/colorado-elk",
+    "basis": "region",
+    "conf": "low"
+   },
+   "140": {
+    "s": 2,
+    "why": "E-33 Trinidad: 32 bulls/100; Las Animas Co B&C bulls come largely off private ranches; unit mostly private",
+    "src": "https://gohunt.com/insider/species/colorado-elk",
+    "basis": "region",
+    "conf": "low"
+   },
+   "79": {
+    "s": 2,
+    "why": "E-34 Upper Rio Grande: 31 bulls/100 cows; HF puts sister unit 76 at mostly 280-300in",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "64": {
+    "s": 2,
+    "why": "E-35 Cimarron: 28 bulls/100 cows per CPW; no unit-specific size data, ordinary opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "65": {
+    "s": 2,
+    "why": "E-35 Cimarron: 28 bulls/100 cows per CPW; no unit-specific size data, ordinary opportunity herd",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "29": {
+    "s": 2,
+    "why": "E-38 Clear Creek: small limited herd, 36 bulls/100 cows; heavy private/open-space; no size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "38": {
+    "s": 2,
+    "why": "E-38 Clear Creek: small limited herd, 36 bulls/100 cows; heavy private/open-space; no size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "39": {
+    "s": 2,
+    "why": "E-39 Mount Evans: small limited herd, 29 bulls/100 cows; about half private; no published size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "46": {
+    "s": 2,
+    "why": "E-39 Mount Evans: small limited herd, 29 bulls/100 cows; about half private; no published size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "391": {
+    "s": 2,
+    "why": "E-39 Mount Evans: small limited herd, 29 bulls/100 cows; about half private; no published size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "461": {
+    "s": 2,
+    "why": "E-39 Mount Evans: small limited herd, 29 bulls/100 cows; about half private; no published size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "60": {
+    "s": 2,
+    "why": "E-40 Paradox: small herd (~1,300), 34 bulls/100 cows per CPW; no unit-specific size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "82": {
+    "s": 2,
+    "why": "E-11 Sand Dunes: 42 bulls/100 cows per CPW but no size data found; elk concentrate on park/refuge/private",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "51": {
+    "s": 2,
+    "why": "HF: 280-300in bulls; low elk numbers, split private/public, Hayman burn; 0-3 pts (E-51)",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "104": {
+    "s": 2,
+    "why": "E-51 plains edge herd, 39 bulls/100; HF puts sister unit 51 at 280-300in; almost all private land",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "133": {
+    "s": 2,
+    "why": "E-53 SE plains herd (~1,500), 33 bulls/100 cows; no size data; almost entirely private land",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "134": {
+    "s": 2,
+    "why": "E-53 SE plains herd (~1,500), 33 bulls/100 cows; no size data; almost entirely private land",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "141": {
+    "s": 2,
+    "why": "E-53 SE plains herd (~1,500), 33 bulls/100 cows; no size data; almost entirely private land",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "142": {
+    "s": 2,
+    "why": "E-53 SE plains herd (~1,500), 33 bulls/100 cows; no size data; almost entirely private land",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   }
+  },
+  "D": {
+   "1": {
+    "s": 2,
+    "why": "D-1 Little Snake: HF says most bucks in sister unit 2 run 150-170in and 170+ is very tough in 201",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "med"
+   },
+   "5": {
+    "s": 3,
+    "why": "HF: 170-class buck a realistic chance, but very limited tags and a struggling herd (D-2 Bears Ears)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "14": {
+    "s": 3,
+    "why": "HF: realistically a 160-170in buck hunt (14/16/161 group), bigger always possible",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "3": {
+    "s": 2,
+    "why": "D-2 Bears Ears: 22 bucks/100 does and a struggling herd per HF; no unit size figure, ordinary bucks",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "301": {
+    "s": 2,
+    "why": "D-2 Bears Ears: 22 bucks/100 does and a struggling herd per HF; no unit size figure, ordinary bucks",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "4": {
+    "s": 2,
+    "why": "HF lists 4/14/214/441 with no size figure and a struggling herd; D-2 at 22 bucks/100 does",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "214": {
+    "s": 2,
+    "why": "HF lists 4/14/214/441 with no size figure and a struggling herd; D-2 at 22 bucks/100 does",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "441": {
+    "s": 2,
+    "why": "HF lists 4/14/214/441 with no size figure and a struggling herd; D-2 at 22 bucks/100 does",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "6": {
+    "s": 3,
+    "why": "HF: 160-170in+ bucks with outside chance at bigger; low pressure and few tags (D-3 North Park)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "16": {
+    "s": 3,
+    "why": "HF: realistically a 160-170in buck hunt (14/16/161 group); D-3 North Park at 36 bucks/100 does",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "161": {
+    "s": 3,
+    "why": "HF: realistically a 160-170in buck hunt (14/16/161 group); D-3 North Park at 36 bucks/100 does",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "17": {
+    "s": 3,
+    "why": "D-3 North Park: 36 bucks/100 does; HF puts sister units 6/16/161 at 160-170in",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "171": {
+    "s": 3,
+    "why": "D-3 North Park: 36 bucks/100 does; HF puts sister units 6/16/161 at 160-170in",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "7": {
+    "s": 2,
+    "why": "D-4 Red Feather: 34 bucks/100 but CPW is cutting buck age structure for CWD; 40% private; no size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "8": {
+    "s": 2,
+    "why": "D-4 Red Feather: 34 bucks/100 but CPW is cutting buck age structure for CWD; 40% private; no size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "9": {
+    "s": 2,
+    "why": "D-4 Red Feather: 34 bucks/100 but CPW is cutting buck age structure for CWD; 40% private; no size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "19": {
+    "s": 2,
+    "why": "D-4 Red Feather: 34 bucks/100 but CPW is cutting buck age structure for CWD; 40% private; no size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "191": {
+    "s": 2,
+    "why": "D-4 Red Feather: 34 bucks/100 but CPW is cutting buck age structure for CWD; 40% private; no size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "20": {
+    "s": 2,
+    "why": "D-10 Big Thompson: 39-45 bucks/100 does but no size data; 42% private plus national park; CWD area",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "131": {
+    "s": 2,
+    "why": "D-7 White River: 29 bucks/100 does; HF puts same-herd unit 22 at mostly 150-160in",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "231": {
+    "s": 2,
+    "why": "D-7 White River: 29 bucks/100 does; HF puts same-herd unit 22 at mostly 150-160in",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "35": {
+    "s": 2,
+    "why": "HF: 150-170in potential with a few special bucks; D-8 State Bridge at 24 bucks/100 (below objective)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "36": {
+    "s": 2,
+    "why": "HF: 150-170in potential with a few special bucks; D-8 State Bridge at 24 bucks/100 (below objective)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "361": {
+    "s": 2,
+    "why": "HF: 150-170in potential with a few special bucks; D-8 State Bridge at 24 bucks/100 (below objective)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "45": {
+    "s": 2,
+    "why": "HF: 150-170in potential with a few special bucks; D-8 State Bridge at 24 bucks/100 (below objective)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "15": {
+    "s": 2,
+    "why": "D-8 State Bridge: 24 bucks/100 does; HF puts same-herd 35/36/45 at 150-170in",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "18": {
+    "s": 2,
+    "why": "D-9 Middle Park: 31 bucks/100 does; historic big-buck area but no current size data; treat as ordinary",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "27": {
+    "s": 2,
+    "why": "D-9 Middle Park: 31 bucks/100 does; historic big-buck area but no current size data; treat as ordinary",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "28": {
+    "s": 2,
+    "why": "D-9 Middle Park: 31 bucks/100 does; historic big-buck area but no current size data; treat as ordinary",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "37": {
+    "s": 2,
+    "why": "D-9 Middle Park: 31 bucks/100 does; historic big-buck area but no current size data; treat as ordinary",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "181": {
+    "s": 2,
+    "why": "D-9 Middle Park: 31 bucks/100 does; historic big-buck area but no current size data; treat as ordinary",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "371": {
+    "s": 2,
+    "why": "D-9 Middle Park: 31 bucks/100 does; historic big-buck area but no current size data; treat as ordinary",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "41": {
+    "s": 2,
+    "why": "HF: 150-160in bucks with a few bigger; D-12 North Grand Mesa at 28 bucks/100 does",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "42": {
+    "s": 2,
+    "why": "HF: 150-160in bucks with a few bigger; D-12 North Grand Mesa at 28 bucks/100 does",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "421": {
+    "s": 2,
+    "why": "HF: 150-160in bucks with a few bigger; D-12 North Grand Mesa at 28 bucks/100 does",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "43": {
+    "s": 3,
+    "why": "HF: 170in+ potential on early hunts, late-season bucks harder on public (D-13 Maroon Bells)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "431": {
+    "s": 3,
+    "why": "HF: 170in+ potential on early hunts, late-season bucks harder on public (D-13 Maroon Bells)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "47": {
+    "s": 3,
+    "why": "D-13 Maroon Bells: HF puts sister units 43/431 at 170in+ on early high-country hunts; 26 bucks/100",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "471": {
+    "s": 3,
+    "why": "D-13 Maroon Bells: HF puts sister units 43/431 at 170in+ on early high-country hunts; 26 bucks/100",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "48": {
+    "s": 2,
+    "why": "D-15 Cottonwood Creek: 23 bucks/100 does, well under objective; no published size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "56": {
+    "s": 2,
+    "why": "D-15 Cottonwood Creek: 23 bucks/100 does, well under objective; no published size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "481": {
+    "s": 2,
+    "why": "D-15 Cottonwood Creek: 23 bucks/100 does, well under objective; no published size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "561": {
+    "s": 2,
+    "why": "D-15 Cottonwood Creek: 23 bucks/100 does, well under objective; no published size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "49": {
+    "s": 2,
+    "why": "D-16 Cripple Creek: 24 bucks/100 does, under CPW objective; no published size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "57": {
+    "s": 2,
+    "why": "D-16 Cripple Creek: 24 bucks/100 does, under CPW objective; no published size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "58": {
+    "s": 2,
+    "why": "D-16 Cripple Creek: 24 bucks/100 does, under CPW objective; no published size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "581": {
+    "s": 2,
+    "why": "D-16 Cripple Creek: 24 bucks/100 does, under CPW objective; no published size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "51": {
+    "s": 2,
+    "why": "D-17 Bailey: 28-31 bucks/100; CPW survey shows public wanting older bucks; 50% private",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "391": {
+    "s": 2,
+    "why": "D-17 Bailey: 28-31 bucks/100; CPW survey shows public wanting older bucks; 50% private",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "29": {
+    "s": 2,
+    "why": "D-27 Boulder Creek: 44-51 bucks/100 does but 52% private + 20% open space; hunters see few deer",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "50": {
+    "s": 2,
+    "why": "HF: 150-160in with a few bigger; CPW plan calls mature bucks scarce in D-38 South Park",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "500": {
+    "s": 2,
+    "why": "HF: 150-160in with a few bigger; CPW plan calls mature bucks scarce in D-38 South Park",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "501": {
+    "s": 2,
+    "why": "HF: 150-160in with a few bigger; CPW plan calls mature bucks scarce in D-38 South Park",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "33": {
+    "s": 2,
+    "why": "D-42 Rifle Creek: 21 bucks/100 does, below objective; no unit size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "34": {
+    "s": 2,
+    "why": "D-43 Sweetwater: 18 bucks/100 does; HF puts same-herd units 25/26 at 150-160in",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "med"
+   },
+   "59": {
+    "s": 2,
+    "why": "D-50 Rampart: 29 bucks/100 does, under objective; no published size data; much private/military",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "511": {
+    "s": 2,
+    "why": "D-50 Rampart: 29 bucks/100 does, under objective; no published size data; much private/military",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "512": {
+    "s": 2,
+    "why": "D-50 Rampart: 29 bucks/100 does, under objective; no published size data; much private/military",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "591": {
+    "s": 2,
+    "why": "D-50 Rampart: 29 bucks/100 does, under objective; no published size data; much private/military",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "52": {
+    "s": 2,
+    "why": "HF: 170-class bucks are very few, though a handful of great bucks die yearly (D-51 S Grand Mesa)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "411": {
+    "s": 2,
+    "why": "HF: 170-class bucks are very few, though a handful of great bucks die yearly (D-51 S Grand Mesa)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "521": {
+    "s": 2,
+    "why": "HF: 170-class bucks are very few, though a handful of great bucks die yearly (D-51 S Grand Mesa)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "444": {
+    "s": 2,
+    "why": "D-53 Basalt: 25 bucks/100 does, well under 32-40 objective; no unit size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "53": {
+    "s": 4,
+    "why": "HF: 175-185in+ potential; GoHunt hit list 180+ (3rd/4th rifle best); D-20 at 35 bucks/100 does",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "63": {
+    "s": 3,
+    "why": "HF: 160-170in potential on public land; D-20 North Fork Gunnison at 35 bucks/100 does",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "60": {
+    "s": 3,
+    "why": "D-23 La Sal: 37 bucks/100 does, few licenses, stakeholders favour mature bucks; no inch data",
+    "src": "https://cpw.state.co.us/Documents/Hunting/BigGame/DAU/DRAFTPLANS/Deer(SW)_Draft_HMP_Full-Plan.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "68": {
+    "s": 2,
+    "why": "HF: 150-160in with a few better; GoHunt lists 180+ top end on late rifle hunts (D-26 Saguache)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "681": {
+    "s": 2,
+    "why": "HF: 150-160in with a few better; GoHunt lists 180+ top end on late rifle hunts (D-26 Saguache)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "682": {
+    "s": 2,
+    "why": "HF: 150-160in with a few better; GoHunt lists 180+ top end on late rifle hunts (D-26 Saguache)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "72": {
+    "s": 2,
+    "why": "D-29 Mesa Verde: 33 bucks/100 does; HF puts adjacent 71/711 at 150-160in; B&C output fell after 2008",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "73": {
+    "s": 2,
+    "why": "D-29 Mesa Verde: 33 bucks/100 does; HF puts adjacent 71/711 at 150-160in; B&C output fell after 2008",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "77": {
+    "s": 2,
+    "why": "D-30 San Juan: 32 bucks/100 does; once a big-buck area but B&C entries fell sharply; no size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "78": {
+    "s": 2,
+    "why": "D-30 San Juan: 32 bucks/100 does; once a big-buck area but B&C entries fell sharply; no size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "751": {
+    "s": 2,
+    "why": "D-30 San Juan: 32 bucks/100 does; once a big-buck area but B&C entries fell sharply; no size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "771": {
+    "s": 2,
+    "why": "D-30 San Juan: 32 bucks/100 does; once a big-buck area but B&C entries fell sharply; no size data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "65": {
+    "s": 2,
+    "why": "HF: 150-160in realistic on public, occasional bigger; GoHunt lists 180+ top end on early high-country rifle",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "85": {
+    "s": 2,
+    "why": "D-32 Trinidad: 36 bucks/100 does per CPW; no size data found; mostly private ranch land",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "140": {
+    "s": 2,
+    "why": "D-32 Trinidad: 36 bucks/100 does per CPW; no size data found; mostly private ranch land",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "86": {
+    "s": 3,
+    "why": "HF: 170in+ potential on a physically demanding early high-country hunt (82/86/861 group)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "861": {
+    "s": 3,
+    "why": "HF: 170in+ potential on a physically demanding early high-country hunt (82/86/861 group)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "69": {
+    "s": 2,
+    "why": "D-34 Wet Mountain: 34 bucks/100 does; HF 170+ figure is only for the 86/861 alpine hunt; mixed private",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "84": {
+    "s": 2,
+    "why": "D-34 Wet Mountain: 34 bucks/100 does; HF 170+ figure is only for the 86/861 alpine hunt; mixed private",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "691": {
+    "s": 2,
+    "why": "D-34 Wet Mountain: 34 bucks/100 does; HF 170+ figure is only for the 86/861 alpine hunt; mixed private",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "80": {
+    "s": 2,
+    "why": "HF: 150-160in potential with a few bigger bucks (D-35 Lower Rio Grande, 28 bucks/100 does)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "81": {
+    "s": 2,
+    "why": "HF: 150-160in potential with a few bigger bucks (D-35 Lower Rio Grande, 28 bucks/100 does)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "79": {
+    "s": 3,
+    "why": "HF: 160-170in+ potential, best in later rifle seasons (D-36 Upper Rio Grande)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "791": {
+    "s": 3,
+    "why": "HF: 160-170in+ potential, best in later rifle seasons (D-36 Upper Rio Grande)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "64": {
+    "s": 2,
+    "why": "D-40 Cimarron: 29 bucks/100 does; HF puts sister unit 65 at 150-160in on public land",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "med"
+   },
+   "741": {
+    "s": 3,
+    "why": "D-52 Hermosa: HF puts sister unit 74 at 160-170in+ with occasional trophy; 30 bucks/100 does",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "82": {
+    "s": 3,
+    "why": "HF: 170in+ potential on a physically demanding early high-country hunt (82/86/861 group)",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "83": {
+    "s": 2,
+    "why": "D-56 Sand Dunes: 29 bucks/100 does; HF 170+ applies to alpine 82, not this mostly private valley unit",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "142": {
+    "s": 3,
+    "why": "HF: 170-180in+ potential, mature bucks with occasional high scorer; permit access; mostly private",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "128": {
+    "s": 3,
+    "why": "D-45 Las Animas plains: HF puts same-herd unit 142 at 170-180in+; 31 bucks/100; private land",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "129": {
+    "s": 3,
+    "why": "D-45 Las Animas plains: HF puts same-herd unit 142 at 170-180in+; 31 bucks/100; private land",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "133": {
+    "s": 3,
+    "why": "D-45 Las Animas plains: HF puts same-herd unit 142 at 170-180in+; 31 bucks/100; private land",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "134": {
+    "s": 3,
+    "why": "D-45 Las Animas plains: HF puts same-herd unit 142 at 170-180in+; 31 bucks/100; private land",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "135": {
+    "s": 3,
+    "why": "D-45 Las Animas plains: HF puts same-herd unit 142 at 170-180in+; 31 bucks/100; private land",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "136": {
+    "s": 3,
+    "why": "D-45 Las Animas plains: HF puts same-herd unit 142 at 170-180in+; 31 bucks/100; private land",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "141": {
+    "s": 3,
+    "why": "D-45 Las Animas plains: HF puts same-herd unit 142 at 170-180in+; 31 bucks/100; private land",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "147": {
+    "s": 3,
+    "why": "D-45 Las Animas plains: HF puts same-herd unit 142 at 170-180in+; 31 bucks/100; private land",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "87": {
+    "s": 2,
+    "why": "D-5 N Tablelands: ~92% private; CPW cutting buck age structure for CWD; HF says plains quality down",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "88": {
+    "s": 2,
+    "why": "D-5 N Tablelands: ~92% private; CPW cutting buck age structure for CWD; HF says plains quality down",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "89": {
+    "s": 2,
+    "why": "D-5 N Tablelands: ~92% private; CPW cutting buck age structure for CWD; HF says plains quality down",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "90": {
+    "s": 2,
+    "why": "D-5 N Tablelands: ~92% private; CPW cutting buck age structure for CWD; HF says plains quality down",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "95": {
+    "s": 2,
+    "why": "D-5 N Tablelands: ~92% private; CPW cutting buck age structure for CWD; HF says plains quality down",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "91": {
+    "s": 2,
+    "why": "D-44 S Platte: ~98% private, many whitetails; CPW reducing buck age structure for CWD",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "92": {
+    "s": 2,
+    "why": "D-44 S Platte: ~98% private, many whitetails; CPW reducing buck age structure for CWD",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "94": {
+    "s": 2,
+    "why": "D-44 S Platte: ~98% private, many whitetails; CPW reducing buck age structure for CWD",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "96": {
+    "s": 2,
+    "why": "D-44 S Platte: ~98% private, many whitetails; CPW reducing buck age structure for CWD",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "951": {
+    "s": 2,
+    "why": "D-44 S Platte: ~98% private, many whitetails; CPW reducing buck age structure for CWD",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "93": {
+    "s": 2,
+    "why": "D-54 S Tablelands: private land; 34% CWD in bucks, CPW cutting buck age structure",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "97": {
+    "s": 2,
+    "why": "D-54 S Tablelands: private land; 34% CWD in bucks, CPW cutting buck age structure",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "98": {
+    "s": 2,
+    "why": "D-54 S Tablelands: private land; 34% CWD in bucks, CPW cutting buck age structure",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "99": {
+    "s": 2,
+    "why": "D-54 S Tablelands: private land; 34% CWD in bucks, CPW cutting buck age structure",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "100": {
+    "s": 2,
+    "why": "D-54 S Tablelands: private land; 34% CWD in bucks, CPW cutting buck age structure",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "101": {
+    "s": 2,
+    "why": "D-55 Arikaree: ~99% private; 44% CWD in bucks and past die-offs; CPW cutting buck age structure",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "102": {
+    "s": 2,
+    "why": "D-55 Arikaree: ~99% private; 44% CWD in bucks and past die-offs; CPW cutting buck age structure",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "105": {
+    "s": 2,
+    "why": "D-49 Bijou Creek: 43-50 bucks/100 does, nearly all private; public wants more quality; no inch data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "106": {
+    "s": 2,
+    "why": "D-49 Bijou Creek: 43-50 bucks/100 does, nearly all private; public wants more quality; no inch data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/7an80hhuj8/item.3.3_consent_northeastdeerherdmangement-plan_finaldraft_octoberpwc.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "107": {
+    "s": 3,
+    "why": "D-46 Big Sandy: 68 bucks/100 does (managed for mature bucks); private plains; no inch data, HF says quality down",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "112": {
+    "s": 3,
+    "why": "D-46 Big Sandy: 68 bucks/100 does (managed for mature bucks); private plains; no inch data, HF says quality down",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "113": {
+    "s": 3,
+    "why": "D-46 Big Sandy: 68 bucks/100 does (managed for mature bucks); private plains; no inch data, HF says quality down",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "114": {
+    "s": 3,
+    "why": "D-46 Big Sandy: 68 bucks/100 does (managed for mature bucks); private plains; no inch data, HF says quality down",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "115": {
+    "s": 3,
+    "why": "D-46 Big Sandy: 68 bucks/100 does (managed for mature bucks); private plains; no inch data, HF says quality down",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "120": {
+    "s": 3,
+    "why": "D-46 Big Sandy: 68 bucks/100 does (managed for mature bucks); private plains; no inch data, HF says quality down",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "121": {
+    "s": 3,
+    "why": "D-46 Big Sandy: 68 bucks/100 does (managed for mature bucks); private plains; no inch data, HF says quality down",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "143": {
+    "s": 3,
+    "why": "D-33 Mesa de Maya: 50 bucks/100 does, adjoins D-45 where HF cites 170-180in; private land; no inch data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "144": {
+    "s": 3,
+    "why": "D-33 Mesa de Maya: 50 bucks/100 does, adjoins D-45 where HF cites 170-180in; private land; no inch data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "145": {
+    "s": 3,
+    "why": "D-33 Mesa de Maya: 50 bucks/100 does, adjoins D-45 where HF cites 170-180in; private land; no inch data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "103": {
+    "s": 2,
+    "why": "D-47 S Republican: 36 bucks/100 (under objective); private plains; HF says plains trophy quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   },
+   "109": {
+    "s": 2,
+    "why": "D-47 S Republican: 36 bucks/100 (under objective); private plains; HF says plains trophy quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   },
+   "116": {
+    "s": 2,
+    "why": "D-47 S Republican: 36 bucks/100 (under objective); private plains; HF says plains trophy quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   },
+   "117": {
+    "s": 2,
+    "why": "D-47 S Republican: 36 bucks/100 (under objective); private plains; HF says plains trophy quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   },
+   "111": {
+    "s": 2,
+    "why": "D-48 Chico Basin: only 17 bucks/100 does vs 45 objective; private plains; no inch data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "118": {
+    "s": 2,
+    "why": "D-48 Chico Basin: only 17 bucks/100 does vs 45 objective; private plains; no inch data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "119": {
+    "s": 2,
+    "why": "D-48 Chico Basin: only 17 bucks/100 does vs 45 objective; private plains; no inch data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "123": {
+    "s": 2,
+    "why": "D-48 Chico Basin: only 17 bucks/100 does vs 45 objective; private plains; no inch data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "124": {
+    "s": 2,
+    "why": "D-48 Chico Basin: only 17 bucks/100 does vs 45 objective; private plains; no inch data",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/8bmv0axnrx/item.11_2025-04-24_2025_big_game_license_recommendations_summary_and_dau_maps.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "122": {
+    "s": 2,
+    "why": "D-28 Arkansas River: 28 bucks/100 (under objective); private plains; HF says plains quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   },
+   "125": {
+    "s": 2,
+    "why": "D-28 Arkansas River: 28 bucks/100 (under objective); private plains; HF says plains quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   },
+   "126": {
+    "s": 2,
+    "why": "D-28 Arkansas River: 28 bucks/100 (under objective); private plains; HF says plains quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   },
+   "127": {
+    "s": 2,
+    "why": "D-28 Arkansas River: 28 bucks/100 (under objective); private plains; HF says plains quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   },
+   "130": {
+    "s": 2,
+    "why": "D-28 Arkansas River: 28 bucks/100 (under objective); private plains; HF says plains quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   },
+   "132": {
+    "s": 2,
+    "why": "D-28 Arkansas River: 28 bucks/100 (under objective); private plains; HF says plains quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   },
+   "137": {
+    "s": 2,
+    "why": "D-28 Arkansas River: 28 bucks/100 (under objective); private plains; HF says plains quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   },
+   "138": {
+    "s": 2,
+    "why": "D-28 Arkansas River: 28 bucks/100 (under objective); private plains; HF says plains quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   },
+   "139": {
+    "s": 2,
+    "why": "D-28 Arkansas River: 28 bucks/100 (under objective); private plains; HF says plains quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   },
+   "146": {
+    "s": 2,
+    "why": "D-28 Arkansas River: 28 bucks/100 (under objective); private plains; HF says plains quality has fallen",
+    "src": "https://www.huntinfool.com/states/colorado/deer",
+    "basis": "region",
+    "conf": "low"
+   }
+  },
+  "C": {},
+  "P": {
+   "6": {
+    "s": 3,
+    "why": "GoHunt hit list: 80in+ top end for North Park hunt; PH-3 at 52 bucks/100 does; typical bucks mid-70s",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "16": {
+    "s": 3,
+    "why": "GoHunt hit list: 80in+ top end for North Park hunt; PH-3 at 52 bucks/100 does; typical bucks mid-70s",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "17": {
+    "s": 3,
+    "why": "GoHunt hit list: 80in+ top end for North Park hunt; PH-3 at 52 bucks/100 does; typical bucks mid-70s",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "161": {
+    "s": 3,
+    "why": "GoHunt hit list: 80in+ top end for North Park hunt; PH-3 at 52 bucks/100 does; typical bucks mid-70s",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "171": {
+    "s": 3,
+    "why": "GoHunt hit list: 80in+ top end for North Park hunt; PH-3 at 52 bucks/100 does; typical bucks mid-70s",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "301": {
+    "s": 3,
+    "why": "GoHunt hit list: 3/301 80in+ top end; PH-9 at 46 bucks/100; note 2022-23 winterkill in NW",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "5": {
+    "s": 2,
+    "why": "PH-9 Great Divide: 46 bucks/100 but heavy 2022-23 winterkill; not on GoHunt list; statewide norm 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "214": {
+    "s": 2,
+    "why": "PH-9 Great Divide: 46 bucks/100 but heavy 2022-23 winterkill; not on GoHunt list; statewide norm 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "441": {
+    "s": 2,
+    "why": "PH-9 Great Divide: 46 bucks/100 but heavy 2022-23 winterkill; not on GoHunt list; statewide norm 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "12": {
+    "s": 2,
+    "why": "PH-34: tiny herd (~180), 63 bucks/100 does; no horn data; GoHunt says most CO units top out 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "23": {
+    "s": 2,
+    "why": "PH-34: tiny herd (~180), 63 bucks/100 does; no horn data; GoHunt says most CO units top out 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "211": {
+    "s": 2,
+    "why": "PH-34: tiny herd (~180), 63 bucks/100 does; no horn data; GoHunt says most CO units top out 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "15": {
+    "s": 2,
+    "why": "PH-37 Middle Park: ~800 animals, 29 bucks/100 (under objective); no horn data; statewide norm 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "18": {
+    "s": 2,
+    "why": "PH-37 Middle Park: ~800 animals, 29 bucks/100 (under objective); no horn data; statewide norm 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "26": {
+    "s": 2,
+    "why": "PH-37 Middle Park: ~800 animals, 29 bucks/100 (under objective); no horn data; statewide norm 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "27": {
+    "s": 2,
+    "why": "PH-37 Middle Park: ~800 animals, 29 bucks/100 (under objective); no horn data; statewide norm 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "28": {
+    "s": 2,
+    "why": "PH-37 Middle Park: ~800 animals, 29 bucks/100 (under objective); no horn data; statewide norm 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "37": {
+    "s": 2,
+    "why": "PH-37 Middle Park: ~800 animals, 29 bucks/100 (under objective); no horn data; statewide norm 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "181": {
+    "s": 2,
+    "why": "PH-37 Middle Park: ~800 animals, 29 bucks/100 (under objective); no horn data; statewide norm 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "231": {
+    "s": 2,
+    "why": "PH-37 Middle Park: ~800 animals, 29 bucks/100 (under objective); no horn data; statewide norm 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "58": {
+    "s": 2,
+    "why": "GoHunt lists South Park hunts at 75in+ top end; PH-30 at 31-39 bucks/100 does; 60% of range private",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "500": {
+    "s": 2,
+    "why": "GoHunt lists South Park hunts at 75in+ top end; PH-30 at 31-39 bucks/100 does; 60% of range private",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "501": {
+    "s": 2,
+    "why": "GoHunt lists South Park hunts at 75in+ top end; PH-30 at 31-39 bucks/100 does; 60% of range private",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "581": {
+    "s": 2,
+    "why": "GoHunt lists South Park hunts at 75in+ top end; PH-30 at 31-39 bucks/100 does; 60% of range private",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "48": {
+    "s": 2,
+    "why": "PH-39 Collegiate: ~270 animals, 19-38 bucks/100; no horn data; GoHunt says most CO units top out 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "56": {
+    "s": 2,
+    "why": "PH-39 Collegiate: ~270 animals, 19-38 bucks/100; no horn data; GoHunt says most CO units top out 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "481": {
+    "s": 2,
+    "why": "PH-39 Collegiate: ~270 animals, 19-38 bucks/100; no horn data; GoHunt says most CO units top out 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "67": {
+    "s": 3,
+    "why": "GoHunt hit list: 80in+ top end; small Gunnison Basin herd (PH-23, ~460) at 48 bucks/100 does",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "66": {
+    "s": 3,
+    "why": "PH-23 Gunnison Basin: same small herd as unit 67 (GoHunt 80in+ top end), 48 bucks/100 does",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "551": {
+    "s": 3,
+    "why": "PH-23 Gunnison Basin: same small herd as unit 67 (GoHunt 80in+ top end), 48 bucks/100 does",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "68": {
+    "s": 3,
+    "why": "GoHunt hit list: 68/681/682 80in+ top end; but PH-14 N San Luis Valley only 25 bucks/100 does",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "681": {
+    "s": 3,
+    "why": "GoHunt hit list: 68/681/682 80in+ top end; but PH-14 N San Luis Valley only 25 bucks/100 does",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "682": {
+    "s": 3,
+    "why": "GoHunt hit list: 68/681/682 80in+ top end; but PH-14 N San Luis Valley only 25 bucks/100 does",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "79": {
+    "s": 2,
+    "why": "GoHunt lists these San Luis Valley hunts at 75in+ top end; PH-14 at 25 bucks/100 (under objective)",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "791": {
+    "s": 2,
+    "why": "GoHunt lists these San Luis Valley hunts at 75in+ top end; PH-14 at 25 bucks/100 (under objective)",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "82": {
+    "s": 2,
+    "why": "GoHunt lists these San Luis Valley hunts at 75in+ top end; PH-14 at 25 bucks/100 (under objective)",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "80": {
+    "s": 3,
+    "why": "GoHunt hit list: 80in+ top end; PH-16 S San Luis Valley at 28 bucks/100 does; much private",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "81": {
+    "s": 3,
+    "why": "GoHunt hit list: 80in+ top end; PH-16 S San Luis Valley at 28 bucks/100 does; much private",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "83": {
+    "s": 2,
+    "why": "GoHunt groups 83 with 75in+ San Luis Valley hunts; PH-16 at 28 bucks/100 does; largely private",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "69": {
+    "s": 2,
+    "why": "PH-20 Wet Mountain: 35-45 bucks/100 does; no horn data; GoHunt says most CO units top out 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "84": {
+    "s": 2,
+    "why": "PH-20 Wet Mountain: 35-45 bucks/100 does; no horn data; GoHunt says most CO units top out 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "85": {
+    "s": 2,
+    "why": "PH-20 Wet Mountain: 35-45 bucks/100 does; no horn data; GoHunt says most CO units top out 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "86": {
+    "s": 2,
+    "why": "PH-20 Wet Mountain: 35-45 bucks/100 does; no horn data; GoHunt says most CO units top out 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "691": {
+    "s": 2,
+    "why": "PH-20 Wet Mountain: 35-45 bucks/100 does; no horn data; GoHunt says most CO units top out 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "861": {
+    "s": 2,
+    "why": "PH-20 Wet Mountain: 35-45 bucks/100 does; no horn data; GoHunt says most CO units top out 70-75in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "89": {
+    "s": 3,
+    "why": "GoHunt hit list: 87/88/89/90/95/951 group 80in+ top end; PH-1 at 38 bucks/100; ~92% private",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "951": {
+    "s": 3,
+    "why": "GoHunt hit list: 87/88/89/90/95/951 group 80in+ top end; PH-1 at 38 bucks/100; ~92% private",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "99": {
+    "s": 2,
+    "why": "PH-2 Hardpan: 32-45 bucks/100 does, mostly private; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/hyrscd0tc5/item.17_draft_nepronghornherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "100": {
+    "s": 2,
+    "why": "PH-2 Hardpan: 32-45 bucks/100 does, mostly private; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/hyrscd0tc5/item.17_draft_nepronghornherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "93": {
+    "s": 2,
+    "why": "PH-4 Sandhills: 24-37 bucks/100 does, mostly private; no horn data; statewide norm 70-75in",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/hyrscd0tc5/item.17_draft_nepronghornherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "97": {
+    "s": 2,
+    "why": "PH-4 Sandhills: 24-37 bucks/100 does, mostly private; no horn data; statewide norm 70-75in",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/hyrscd0tc5/item.17_draft_nepronghornherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "98": {
+    "s": 2,
+    "why": "PH-4 Sandhills: 24-37 bucks/100 does, mostly private; no horn data; statewide norm 70-75in",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/hyrscd0tc5/item.17_draft_nepronghornherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "104": {
+    "s": 2,
+    "why": "PH-35 Kiowa: 43-51 bucks/100 does, ~90% private; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/hyrscd0tc5/item.17_draft_nepronghornherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "105": {
+    "s": 2,
+    "why": "PH-35 Kiowa: 43-51 bucks/100 does, ~90% private; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/hyrscd0tc5/item.17_draft_nepronghornherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "120": {
+    "s": 2,
+    "why": "PH-5 Haswell: 28-50 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "121": {
+    "s": 2,
+    "why": "PH-5 Haswell: 28-50 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "125": {
+    "s": 2,
+    "why": "PH-5 Haswell: 28-50 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "126": {
+    "s": 2,
+    "why": "PH-5 Haswell: 28-50 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "112": {
+    "s": 2,
+    "why": "PH-6 Hugo: 24-45 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "113": {
+    "s": 2,
+    "why": "PH-6 Hugo: 24-45 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "114": {
+    "s": 2,
+    "why": "PH-6 Hugo: 24-45 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "115": {
+    "s": 2,
+    "why": "PH-6 Hugo: 24-45 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "128": {
+    "s": 2,
+    "why": "PH-7 Thatcher: 31-47 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "129": {
+    "s": 2,
+    "why": "PH-7 Thatcher: 31-47 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "133": {
+    "s": 2,
+    "why": "PH-7 Thatcher: 31-47 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "134": {
+    "s": 2,
+    "why": "PH-7 Thatcher: 31-47 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "135": {
+    "s": 2,
+    "why": "PH-7 Thatcher: 31-47 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "140": {
+    "s": 2,
+    "why": "PH-7 Thatcher: 31-47 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "141": {
+    "s": 2,
+    "why": "PH-7 Thatcher: 31-47 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "142": {
+    "s": 2,
+    "why": "PH-7 Thatcher: 31-47 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "147": {
+    "s": 2,
+    "why": "PH-7 Thatcher: 31-47 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "110": {
+    "s": 2,
+    "why": "PH-8 Yoder: 23-60 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "111": {
+    "s": 2,
+    "why": "PH-8 Yoder: 23-60 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "118": {
+    "s": 2,
+    "why": "PH-8 Yoder: 23-60 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "119": {
+    "s": 2,
+    "why": "PH-8 Yoder: 23-60 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "123": {
+    "s": 2,
+    "why": "PH-8 Yoder: 23-60 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "124": {
+    "s": 2,
+    "why": "PH-8 Yoder: 23-60 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "116": {
+    "s": 2,
+    "why": "PH-12 Cheyenne: 27-45 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "117": {
+    "s": 2,
+    "why": "PH-12 Cheyenne: 27-45 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "122": {
+    "s": 2,
+    "why": "PH-12 Cheyenne: 27-45 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "127": {
+    "s": 2,
+    "why": "PH-12 Cheyenne: 27-45 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "130": {
+    "s": 2,
+    "why": "PH-13 Tobe: 20-29 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "136": {
+    "s": 2,
+    "why": "PH-13 Tobe: 20-29 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "137": {
+    "s": 2,
+    "why": "PH-13 Tobe: 20-29 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "138": {
+    "s": 2,
+    "why": "PH-13 Tobe: 20-29 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "143": {
+    "s": 2,
+    "why": "PH-13 Tobe: 20-29 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "144": {
+    "s": 2,
+    "why": "PH-13 Tobe: 20-29 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "146": {
+    "s": 2,
+    "why": "PH-13 Tobe: 20-29 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "106": {
+    "s": 2,
+    "why": "PH-19 Last Chance: 33 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "107": {
+    "s": 2,
+    "why": "PH-19 Last Chance: 33 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "109": {
+    "s": 2,
+    "why": "PH-19 Last Chance: 33 bucks/100 does; private plains; no horn data; statewide norm 70-75in per GoHunt",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply",
+    "basis": "region",
+    "conf": "low"
+   },
+   "191": {
+    "s": 2,
+    "why": "PH-33 Cherokee Park: 32-42 bucks/100 does, 61% private; no horn data; statewide norm 70-75in",
+    "src": "https://cpw.state.co.us/sites/default/files/dam/hyrscd0tc5/item.17_draft_nepronghornherdmanagementplans.pdf",
+    "basis": "region",
+    "conf": "low"
+   }
+  }
+ },
+ "no_evidence": {
+  "E": [
+   "128"
+  ],
+  "P": [
+   "55",
+   "59",
+   "132",
+   "139",
+   "145",
+   "591"
+  ]
+ },
+ "notes": "Method: GMUs mapped to CPW DAUs from the 2025 license-recommendation summary (2024 post-hunt sex ratios). Size figures come from Huntin' Fool public unit write-ups (typical bucks/bulls) and GoHunt's public 2026 strategy articles (hit lists = TOP-END potential, not typical, so I scored below them). basis=unit means a write-up names that unit (often as part of a hunt-code group). Most region/low ratings rest on DAU sex ratios plus statewide norms, not inch data: treat plains deer (3s in D-33/D-46 especially) and all plains pronghorn 2s as weak placeholders; those units are ~90%+ private. Elk rule used where no size data: OTC/opportunity herd = 2, =1 when CPW shows very low bull ratios or HF gives 250-280in. No_evidence: elk 128 (in no CPW elk DAU); pronghorn 55 (no DAU), 59/591 (PH-31 Ft Carson, no data), 132/139/145 (PH-18, no ratio data). Calibration disagreements: HF now puts elk 76 at mostly 280-300in (=2, example says 4) and 61 at 300-330in (=3, example 4); 1/2/10/201 at 330-350in fit a 4 rather than 5 on the stated scale. Deer: HF says unit 2 is mostly 150-170in, 201 170+ 'very tough', 10 is 170-180, 61 is 160-170 - examples rate all four 5; GoHunt top-end for 10/61 is only 180+. Deer 44 (HF 180-190+) and 54 (HF 160-170+, declining) suggest 44 could be 4-5 and 54 a 3. Pronghorn examples look reasonable. The CPW elk table read E-31 bull ratio as 2/100 (likely garbled) - not used. Old cpw.state.co.us:443 HMP PDFs and gohunt 2025 articles could not be opened."
+}

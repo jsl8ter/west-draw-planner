@@ -1,0 +1,416 @@
+{
+ "state": "MT",
+ "ratings": {
+  "E": {
+   "690": {
+    "s": 4,
+    "why": "Bears Paw: Huntin Fool lists 350-370\"+ bulls taken annually; 35 rifle permits; 81% private land",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "339": {
+    "s": 3,
+    "why": "Sieben/Sleeping Giant permit: Huntin Fool lists 260-320\"+; FWP goal avg permit-bull age 5.5+",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "411": {
+    "s": 3,
+    "why": "Snowies permit: Huntin Fool 240-350\"+, biggest on private; FWP goal 75% 6-pt; ~2.5% assured public access",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "447": {
+    "s": 3,
+    "why": "Highwoods permit: Huntin Fool 240-330\"+; FWP: 74.8% of bulls 6-pt+ since 2004; 79% private",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "455": {
+    "s": 3,
+    "why": "Beartooth WMA permit: Huntin Fool 240-320\"; all public land",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "595": {
+    "s": 3,
+    "why": "Archery permit bundle (Bull Mtns/Pryors etc.): Huntin Fool 240-350\"+; biggest bulls on private",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "620": {
+    "s": 3,
+    "why": "South Phillips Breaks: Huntin Fool 240-330\"+, bull size down with drought; bull ratio 31:100 in 2020",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "630": {
+    "s": 3,
+    "why": "Lower Breaks: Huntin Fool 260-330\"+; 99% of elk range publicly accessible; bull size down with drought",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "702": {
+    "s": 3,
+    "why": "Custer EMU (702/704/705): Huntin Fool 260-330\"+; only 24% public, private access limits hunting",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "799": {
+    "s": 3,
+    "why": "Custer/Pine Hills permit (702/704/705): Huntin Fool lists 260-330\"+ bulls; mostly private",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "401": {
+    "s": 3,
+    "why": "Sweet Grass Hills: Huntin Fool says bulls to 320\"+; FWP goal only 30% 6-pt; 88% private",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "412": {
+    "s": 3,
+    "why": "Snowy Mtns EMU with 411 (240-350\"+); FWP goal 75% 6-pt; only ~7% public/BMA land",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/conservation/elk/elk-management-plan/region-4-elk-plan.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "426": {
+    "s": 3,
+    "why": "Missouri Breaks EMU (HF 240-330\"+ for Breaks units); 60 permits, goal 75% 6-pt; 83% private",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/conservation/elk/elk-management-plan/region-4-elk-plan.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "445": {
+    "s": 3,
+    "why": "Devils Kitchen EMU shared with 455 (HF 240-320\"); goal 75% 6-pt; ~90% private",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/conservation/elk/elk-management-plan/region-4-elk-plan.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "420": {
+    "s": 2,
+    "why": "NE Little Belts EMU; Huntin Fool lists Little Belt units as bulls to 300\"+; modest bull goals",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "425": {
+    "s": 3,
+    "why": "Sun River/Bob Marshall EMU: FWP goal 15% of bulls 6.5+ yrs; HF lists Bob Marshall bulls to 320\"+",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/conservation/elk/elk-management-plan/region-4-elk-plan.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "441": {
+    "s": 3,
+    "why": "Bob Marshall EMU (Front): FWP emphasizes mature bulls, 60% brow-tined goal; no size data; 60% private",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/conservation/elk/elk-management-plan/region-4-elk-plan.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "502": {
+    "s": 3,
+    "why": "Absaroka EMU permit: FWP goal 50% 6-pt; in HF 595-21 bundle (240-350\"+); 89% private",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/conservation/elk/elk-management-plan/region-5-elk-plan.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "555": {
+    "s": 3,
+    "why": "Absaroka EMU permit: FWP goal 50% 6-pt; in HF 595-21 bundle (240-350\"+); 69% public",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/conservation/elk/elk-management-plan/region-5-elk-plan.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "217": {
+    "s": 3,
+    "why": "Flint Creek EMU: FWP goal is 50%+ of permit bulls 6-pt; no size data; 71% private",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/conservation/elk/elk-management-plan/region-2-elk-plan.pdf",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "General": {
+    "s": 2,
+    "why": "Huntin Fool lists general-season districts as bulls to ~300\", heavy pressure",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting",
+    "basis": "region",
+    "conf": "med"
+   }
+  },
+  "D": {
+   "202": {
+    "s": 3,
+    "why": "Limited buck permit, FWP goal 40 bucks:100 does (often unmet); HF: W. MT mountains hold more mature bucks; no size data",
+    "src": "https://archive.legmt.gov/content/Committees/Interim/2017-2018/EQC/Meetings/May-2018/mule-deer-effects-of-regulation-on-pop-harvest.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "210": {
+    "s": 3,
+    "why": "Limited buck permit, FWP goal 40 bucks:100 does (often unmet); HF: W. MT mountains hold more mature bucks; no size data",
+    "src": "https://archive.legmt.gov/content/Committees/Interim/2017-2018/EQC/Meetings/May-2018/mule-deer-effects-of-regulation-on-pop-harvest.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "291": {
+    "s": 3,
+    "why": "Limited buck permit, FWP goal 40 bucks:100 does (often unmet); HF: W. MT mountains hold more mature bucks; no size data",
+    "src": "https://archive.legmt.gov/content/Committees/Interim/2017-2018/EQC/Meetings/May-2018/mule-deer-effects-of-regulation-on-pop-harvest.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "300": {
+    "s": 3,
+    "why": "Limited buck permit; FWP goal 25:100 and 30% of bucks 4+ yrs, met in only 5 of 18 yrs; no size data",
+    "src": "https://archive.legmt.gov/content/Committees/Interim/2017-2018/EQC/Meetings/May-2018/mule-deer-effects-of-regulation-on-pop-harvest.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "441": {
+    "s": 3,
+    "why": "Front limited permit (last 3 wks, private land); FWP goal 60% 4-pt met 26 of 29 yrs; no size data",
+    "src": "https://archive.legmt.gov/content/Committees/Interim/2017-2018/EQC/Meetings/May-2018/mule-deer-effects-of-regulation-on-pop-harvest.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "240": {
+    "s": 2,
+    "why": "Formerly unlimited buck permit (goal just >10 bucks:100 does), now general license; opportunity unit",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/commission/2021/dec-14/wildlife/d---a---deer-master-list-dec-1-2021-final.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "250": {
+    "s": 2,
+    "why": "West Fork Bitterroot; unlimited-then-limited permit with low >10:100 buck goal, rarely met",
+    "src": "https://archive.legmt.gov/content/Committees/Interim/2017-2018/EQC/Meetings/May-2018/mule-deer-effects-of-regulation-on-pop-harvest.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "400": {
+    "s": 2,
+    "why": "North R4 prairie: CWD buck permits after either-sex general season; ~4.3 pts/side; mostly private access",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/commission/2021/feb-4/2b---northern-region-4-cwd-and-buck-permit-summary-report.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "401": {
+    "s": 2,
+    "why": "North R4 prairie: CWD buck permits after either-sex general season; ~4.3 pts/side; mostly private access",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/commission/2021/feb-4/2b---northern-region-4-cwd-and-buck-permit-summary-report.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "403": {
+    "s": 2,
+    "why": "North R4 prairie: CWD buck permits after either-sex general season; ~4.3 pts/side; mostly private access",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/commission/2021/feb-4/2b---northern-region-4-cwd-and-buck-permit-summary-report.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "406": {
+    "s": 2,
+    "why": "North R4 prairie: CWD buck permits after either-sex general season; ~4.3 pts/side; mostly private access",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/commission/2021/feb-4/2b---northern-region-4-cwd-and-buck-permit-summary-report.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "447": {
+    "s": 2,
+    "why": "Highwoods: general license antlered-buck unit; Huntin Fool says MT general bucks rarely top 150\"",
+    "src": "https://www.huntinfool.com/montana-mule-deer-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "535": {
+    "s": 2,
+    "why": "Snowies buck permit is high-quota (850 cut to 500); buck harvest 52% below average; limited private access",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/commission/2023/dec/deer-and-elk/region-5-deer-elk-season-setting-justifications.pdf",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "General": {
+    "s": 2,
+    "why": "Huntin Fool: opportunity management, low age class, a 150\" public-land buck is hard to find",
+    "src": "https://www.huntinfool.com/montana-mule-deer-hunting",
+    "basis": "region",
+    "conf": "med"
+   }
+  },
+  "C": {},
+  "P": {
+   "007": {
+    "s": 2,
+    "why": "Region 7 license: Eastmans calls MT quality marginal, realistic trophy ~70\"; best bucks on private",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "med"
+   },
+   "900": {
+    "s": 2,
+    "why": "Archery permit (R4-7): Eastmans says no top-tier MT units, realistic trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "338": {
+    "s": 2,
+    "why": "Region 3: herds at historic lows after overharvest (Eastmans); statewide realistic trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "371": {
+    "s": 2,
+    "why": "Region 3: herds at historic lows after overharvest (Eastmans); statewide realistic trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "381": {
+    "s": 2,
+    "why": "Region 3: herds at historic lows after overharvest (Eastmans); statewide realistic trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "388": {
+    "s": 2,
+    "why": "Region 3: herds at historic lows after overharvest (Eastmans); statewide realistic trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "399": {
+    "s": 2,
+    "why": "Region 3 archery permit: herds at historic lows; statewide realistic trophy ~70\" (Eastmans)",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "215": {
+    "s": 2,
+    "why": "Region 2 small valley herd; only statewide evidence: Eastmans says realistic MT trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "291": {
+    "s": 2,
+    "why": "Region 2 small valley herd; only statewide evidence: Eastmans says realistic MT trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "401": {
+    "s": 2,
+    "why": "Region 4: FWP notes populations down since 2010; Eastmans says realistic MT trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "404": {
+    "s": 2,
+    "why": "Region 4: FWP notes populations down since 2010; Eastmans says realistic MT trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "413": {
+    "s": 2,
+    "why": "Region 4: FWP notes populations down since 2010; Eastmans says realistic MT trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "506": {
+    "s": 2,
+    "why": "Region 5 (renumbered district); only statewide evidence: Eastmans says realistic MT trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "516": {
+    "s": 2,
+    "why": "Region 5 (renumbered district); only statewide evidence: Eastmans says realistic MT trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "526": {
+    "s": 2,
+    "why": "Region 5 (renumbered district); only statewide evidence: Eastmans says realistic MT trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "536": {
+    "s": 2,
+    "why": "Region 5 (renumbered district); only statewide evidence: Eastmans says realistic MT trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "556": {
+    "s": 2,
+    "why": "Region 5 (renumbered district); only statewide evidence: Eastmans says realistic MT trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "576": {
+    "s": 2,
+    "why": "Region 5 (renumbered district); only statewide evidence: Eastmans says realistic MT trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "586": {
+    "s": 2,
+    "why": "Region 5 (renumbered district); only statewide evidence: Eastmans says realistic MT trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "596": {
+    "s": 2,
+    "why": "Region 5 (renumbered district); only statewide evidence: Eastmans says realistic MT trophy ~70\"",
+    "src": "https://blog.eastmans.com/montana-antelope-what-to-know-before-applying-in-2026/",
+    "basis": "region",
+    "conf": "low"
+   },
+   "546": {
+    "s": 2,
+    "why": "FWP 2023: herd 33% above average, 52 bucks:100 does, mainly private; no horn data; statewide trophy ~70\"",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/commission/2023/dec/antelope/antelope-season-setting-justifications.pdf",
+    "basis": "region",
+    "conf": "low"
+   }
+  }
+ },
+ "no_evidence": {
+  "E": [
+   "282"
+  ],
+  "D": [
+   "282",
+   "471"
+  ],
+  "C": [],
+  "P": []
+ },
+ "notes": "Montana evidence is much thinner than Wyoming's. Elk: the publicly readable Huntin' Fool Montana elk page gives bull-size ranges per permit code (unit basis, med); other districts use FWP 2023 elk-plan EMU objectives (6-pt %, age goals), which are targets, not outcomes, so conf is low. Mule deer: no district-level antler data found anywhere public; scores rest on permit type and FWP buck objectives (EQC 2018 review) plus statewide statements, all conf low - treat deer 3s as 'managed for older bucks', not proven 160-175. Antelope: no district-level horn data exists publicly; every district is scored 2 from Eastmans' statewide statement that a realistic MT trophy is about 70in and there are no top-tier units (basis=region, really statewide; R5 5x6 numbers are newly renumbered districts). FWP per-district harvest tables (% 6-pt bulls / 4-pt bucks) are in an interactive tool I could not read; GOHUNT pages did not render. No_evidence: elk 282 (Blackfoot-Clearwater WMA, managed for the experience, no bull data), deer 282 (10 permits, excluded from FWP's review) and deer 471 (nothing found). Calibration disagreements: (1) Breaks elk 410/417/621/622/700 at 5 look too high - Huntin' Fool lists 240-330in+ for them, says bull size is down in every Breaks unit except 690, and that most big bulls come off private land; 3-4 fits better. 590 at 4 is supported (280-350in+). (2) Antelope 700-705 at 3 (74-78) is above Eastmans' statewide ~70in realistic trophy; 2 fits better. (3) Breaks mule deer at 4 conflicts with Huntin' Fool's account of very low age class in eastern MT."
+}

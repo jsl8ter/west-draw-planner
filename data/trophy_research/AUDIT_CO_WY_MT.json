@@ -1,0 +1,450 @@
+{
+ "CO": {
+  "E": {
+   "2": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "Huntin' Fool: mature bulls 340-350in+; GoHunt top end 360in+. Typical sits in the 330-360 band, not 360+",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting"
+   },
+   "10": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "Huntin' Fool: 340in-class bulls, herd steady; GoHunt top end 350in+. Typical is 330-360, not 360+",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting"
+   },
+   "201": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "Huntin' Fool: 330-350in+ bulls; GoHunt top end 370in+. Typical mature bull is 330-350, not 360+",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting"
+   },
+   "1": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "Huntin' Fool: mature bulls 330-340in, small herd shared with Utah; GoHunt top end 350in+",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting"
+   },
+   "61": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 300-330in bulls, quality fell and is only stabilising; 350in+ is GoHunt's top end",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting"
+   },
+   "76": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "Huntin' Fool: most bulls 280-300in despite a high bull ratio; 350in+ is only GoHunt's top end",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting"
+   },
+   "40": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 320-330in class, quality down, a 340in bull is hard to find even on outfitted private land",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting"
+   },
+   "851": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: Bosque del Oso bulls 300-320in in recent years, quality and numbers down; unit 2% public",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting"
+   },
+   "85": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No inch or age data found; HF page omits 85, GoHunt profile gives no size; forum says big bulls are on private",
+    "src": "https://onx.huntinfool.com/colorado-elk-hunting"
+   }
+  },
+  "D": {
+   "2": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: most bucks 150-170in, few older bucks; herd under objective after 2022-23 winter. Borderline 2/3",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting"
+   },
+   "10": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 170-180in bucks slowly returning; GoHunt top end only 180in+. Borderline 3/4, far from 190+",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting"
+   },
+   "201": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 170in+ bucks 'very tough to find', low density, no longer the trophy hunt it was",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting"
+   },
+   "61": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 160-170in bucks, herd declining 10+ years; GoHunt top end only 180in+",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting"
+   },
+   "44": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "Huntin' Fool: 180-190in+ bucks on later hunts, good genetics, few tags; GoHunt top end 190in+",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting"
+   },
+   "54": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 160-170in+ bucks, quality and numbers sliding; GoHunt top end 180in+",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting"
+   },
+   "55": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 160-170in bucks, a few bigger in good years; 190in+ is only GoHunt's top end",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting"
+   },
+   "551": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: some 160-170in bucks, struggling to produce older bucks; GoHunt top end 180in+",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting"
+   },
+   "76": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 170in+ bucks but low deer density, big bucks not common; not on GoHunt's hit list",
+    "src": "https://onx.huntinfool.com/colorado-deer-hunting"
+   },
+   "851": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No size data found: absent from Huntin' Fool and GoHunt deer tables; GoHunt profile gives no inches",
+    "src": "https://gohunt.com/browse/application-strategies/colorado-mule-deer-application-strategies-tips-and-insights-to-help-apply-for-hunts"
+   }
+  },
+  "P": {
+   "2": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "GoHunt lists 1/2/201 at 80in+ TOP end; Huntin' Fool puts the standard Colorado buck at 70-78in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply"
+   },
+   "201": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "GoHunt lists 1/2/201 at 80in+ TOP end; Huntin' Fool puts the standard Colorado buck at 70-78in",
+    "src": "https://gohunt.com/browse/application-strategies/application-strategy-colorado-elk-and-antelope-draw-strategies-plus-tactics-to-help-you-apply"
+   },
+   "10": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Statewide only: Huntin' Fool says standard CO buck is 70-78in, 80in+ exceptional; 10 not on GoHunt hit list",
+    "src": "https://www.huntinfool.com/states/colorado/antelope"
+   }
+  }
+ },
+ "WY": {
+  "E": {
+   "124": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "WGFD tooth ages: harvested bulls avg 6.5 yrs in 2024, 3-yr avg 6.8. Mature, but no inch data backing 360+",
+    "src": "https://wgfd.wyo.gov/media/32988/download"
+   },
+   "100": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "WGFD: Type 1 harvested bulls avg 6.6 yrs in 2024 (6.1 in 2023). Mature, but no inch data backing 360+",
+    "src": "https://wgfd.wyo.gov/media/32988/download"
+   },
+   "30": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "WGFD: South Rock Springs harvested bulls avg 6.2 yrs in 2024 (5.7 in 2022-23); no inch data, a soft 4",
+    "src": "https://wgfd.wyo.gov/media/32988/download"
+   },
+   "31": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "WGFD: South Rock Springs harvested bulls avg 6.2 yrs in 2024 (5.7 in 2022-23); no inch data, a soft 4",
+    "src": "https://wgfd.wyo.gov/media/32988/download"
+   },
+   "32": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "WGFD: South Rock Springs harvested bulls avg 6.2 yrs in 2024 (5.7 in 2022-23); no inch data, a soft 4",
+    "src": "https://wgfd.wyo.gov/media/32988/download"
+   },
+   "7": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "WGFD: harvested bulls avg 6.3-7.0 yrs 2021-23, 73% of sampled bulls 6-pt/heavy 5x5; no inches; private-heavy",
+    "src": "https://wgfd.wyo.gov/media/30972/download"
+   },
+   "16": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No age or inch data: WGFD reports only 99.6% branch-antlered harvest; Eastmans grade A is not a size figure",
+    "src": "https://wgfd.wyo.gov/media/32985/download"
+   },
+   "2": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "No inch or age data; Eastmans 2026 trophy grade is B, the grade the first pass scored 3 elsewhere",
+    "src": "https://eastmans.com/wy_elk_2026/"
+   }
+  },
+  "D": {
+   "102": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "WGFD: areas 101-102 harvested bucks avg 5.6 yrs (2023-24), old bucks, but no inch data supporting 190+",
+    "src": "https://wgfd.wyo.gov/media/32988/download"
+   },
+   "101": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "WGFD: areas 101-102 harvested bucks avg 5.6 yrs in 2023-24 (5.7 in 2022); no inch data, age supports 4",
+    "src": "https://wgfd.wyo.gov/media/32988/download"
+   },
+   "87": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "WGFD checks: avg antler spread 23.2in (2022), one Class 3 (>25in) buck; HF says quality trending down",
+    "src": "https://wgfd.wyo.gov/media/29387/download"
+   },
+   "119": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: western WY limited units incl. 119 yield 160-170in-class bucks; fewer mature deer expected",
+    "src": "https://www.huntinfool.com/wyoming-mule-deer-hunting"
+   },
+   "128": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No size or age data found; WGFD gives only 31 bucks:100 does for Dubois herd. Capped at 4",
+    "src": "https://wgfd.wyo.gov/media/29387/download"
+   },
+   "130": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No size data found; WGFD forecast only says herd is managed for large-antlered older deer",
+    "src": "https://eastmans.com/2026_wy_deer/"
+   },
+   "105": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No size or age data; WGFD Clarks Fork herd shows only 33 bucks:100 does; Eastmans grade A is not inches",
+    "src": "https://wgfd.wyo.gov/media/30973/download"
+   },
+   "106": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No size or age data; WGFD Clarks Fork herd shows only 33 bucks:100 does; Eastmans grade A is not inches",
+    "src": "https://wgfd.wyo.gov/media/30973/download"
+   },
+   "109": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No size or age data; WGFD Clarks Fork herd shows only 33 bucks:100 does; Eastmans grade A is not inches",
+    "src": "https://wgfd.wyo.gov/media/30973/download"
+   },
+   "135": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: avg harvested buck ~3 yrs, ~20% 4+; western WY bucks 160-170in class; Eastmans grade B",
+    "src": "https://www.huntinfool.com/blog/regions-g-h-expectations"
+   },
+   "143": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: avg harvested buck ~3 yrs, ~20% 4+; western WY bucks 160-170in class; Eastmans grade B",
+    "src": "https://www.huntinfool.com/blog/regions-g-h-expectations"
+   },
+   "144": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: avg harvested buck ~3 yrs, ~20% 4+; western WY bucks 160-170in class; Eastmans grade B",
+    "src": "https://www.huntinfool.com/blog/regions-g-h-expectations"
+   },
+   "145": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: avg harvested buck ~3 yrs, ~20% 4+; western WY bucks 160-170in class; Eastmans grade B",
+    "src": "https://www.huntinfool.com/blog/regions-g-h-expectations"
+   }
+  },
+  "P": {
+   "60": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "WGFD measured Red Desert bucks: avg horn 13.6in, 43% 14in+ (2022); 13.1in in 2024. Not 82in+ B&C",
+    "src": "https://wgfd.wyo.gov/media/29387/download"
+   },
+   "61": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "WGFD measured Red Desert bucks: avg horn 13.6in, 43% 14in+ (2022); 13.1in in 2024. Area 61 had 59% 14in+ in 2022.",
+    "src": "https://wgfd.wyo.gov/media/29387/download"
+   },
+   "64": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "WGFD measured Red Desert bucks: avg horn 13.6in, 43% 14in+ (2022); 13.1in in 2024. Not 82in+ B&C",
+    "src": "https://wgfd.wyo.gov/media/29387/download"
+   },
+   "55": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No horn data in text: WGFD gives only avg harvested buck age 5.3 yrs for area 55 (2024). Capped at 4",
+    "src": "https://wgfd.wyo.gov/media/32988/download"
+   },
+   "59": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No horn or age data found; Eastmans 'Excellent' forecast carries no inch figure",
+    "src": "https://eastmans.com/2026_wy_antelope/"
+   },
+   "80": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No horn data; WGFD Badger Basin shows only 33 bucks:100 does (2023); Eastmans forecast has no inches",
+    "src": "https://wgfd.wyo.gov/media/30973/download"
+   },
+   "91": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No horn or age data found; Eastmans 'Excellent' forecast has no inches; herd hit by 2022-23 winter",
+    "src": "https://eastmans.com/2026_wy_antelope/"
+   },
+   "92": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No horn or age data found; Eastmans 'Excellent' forecast has no inches; herd hit by 2022-23 winter",
+    "src": "https://eastmans.com/2026_wy_antelope/"
+   },
+   "114": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No horn data; WGFD Copper Mtn herd buck ratio fell to ~30:100 in 2023; Eastmans forecast has no inches",
+    "src": "https://wgfd.wyo.gov/media/30973/download"
+   },
+   "73": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "No horn data; Eastmans 2026 now rates it only 'Good', trophy grade B; measured top herd averages 13.6in",
+    "src": "https://eastmans.com/2026_wy_antelope/"
+   },
+   "75": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "No horn data; Eastmans 2026 now rates it only 'Good', trophy grade B; measured top herd averages 13.6in",
+    "src": "https://eastmans.com/2026_wy_antelope/"
+   }
+  }
+ },
+ "MT": {
+  "E": {
+   "410": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 260-330in+ bulls (archery 240-330in+), herd under objective, Breaks bull size down in drought",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting"
+   },
+   "417": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 240-330in+ bulls, mostly private land; Breaks bull size down with drought",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting"
+   },
+   "621": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 260-330in+ bulls, herd under objective, Breaks bull size down with drought",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting"
+   },
+   "622": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 260-330in+ bulls, herd under objective, Breaks bull size down with drought",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting"
+   },
+   "700": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 240-320in+ bulls with about one 350in bull a year; herd under objective. Borderline 2/3",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting"
+   },
+   "590": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "Huntin' Fool: 280-350in+ bulls, 380in+ only on private; FWP lists 10% public. Borderline 3/4",
+    "src": "https://onx.huntinfool.com/montana-elk-hunting"
+   }
+  },
+  "D": {
+   "410": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+    "src": "https://www.huntinfool.com/states/montana/deer"
+   },
+   "417": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+    "src": "https://www.huntinfool.com/states/montana/deer"
+   },
+   "620": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+    "src": "https://www.huntinfool.com/states/montana/deer"
+   },
+   "621": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+    "src": "https://www.huntinfool.com/states/montana/deer"
+   },
+   "622": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+    "src": "https://www.huntinfool.com/states/montana/deer"
+   },
+   "630": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+    "src": "https://www.huntinfool.com/states/montana/deer"
+   },
+   "650": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+    "src": "https://www.huntinfool.com/states/montana/deer"
+   },
+   "670": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+    "src": "https://www.huntinfool.com/states/montana/deer"
+   },
+   "690": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+    "src": "https://www.huntinfool.com/states/montana/deer"
+   },
+   "700": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "Region-wide only: Huntin' Fool says E. MT public land has very low buck age class; 150in buck hard to find",
+    "src": "https://www.huntinfool.com/states/montana/deer"
+   },
+   "652": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No size or age data; FWP: limited permit managed for older bucks, 111 bucks:100 does; quota raised to 200",
+    "src": "https://fwp.mt.gov/binaries/content/assets/fwp/commission/2021/feb-4/3a---2021-hd-652-50-permit-quota-range-change_final-1.pdf"
+   }
+  }
+ }
+}

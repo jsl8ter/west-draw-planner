@@ -1,0 +1,290 @@
+{
+ "AZ": {
+  "E": {
+   "1": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 300-320in herd bulls common, 340 doable early archery; AZGFD 2021 avg 6.4-6.5 pts. Not a 360+ unit",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting"
+   },
+   "9": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "HF: 360in+ is the potential on Sept hunts, not typical; AZGFD 2021 avg 6.7 pts early, 4.8 general",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting"
+   },
+   "10": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "HF: 350in+ potential on early Sept hunts; AZGFD 2021 avg 6.8 pts archery, 5.9 general. Typical under 360",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting"
+   },
+   "23": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "HF: 340-350in+ bulls in 23N, 350in+ possible in 23S; AZGFD 2021 avg 6.6-6.8 pts on few tags",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting"
+   },
+   "3A": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "HF: 350in+ potential early, about 300in late; AZGFD 2021 3A/3C avg 6.7-7.0 pts, highest listed",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting"
+   },
+   "3C": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "HF: 350in+ potential early, about 300in late; AZGFD 2021 3A/3C avg 6.7-7.0 pts, highest listed",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting"
+   },
+   "8": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF gives no inch figure, says quality declining; AZGFD 2021 avg 5.8 pts archery, 4.7 general. No 330in+ data",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting"
+   },
+   "7": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 7W 320in+ on archery, 7E few bulls over 340in; AZGFD 2021 avg 6.0-6.1 pts early, 4.3-5.3 general",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting"
+   },
+   "27": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: most hunts yield sub-300in bulls, a few mature ones early; AZGFD 2021 avg 6.6 pts archery, 5.8 general",
+    "src": "https://onx.huntinfool.com/arizona-elk-hunting"
+   }
+  },
+  "D": {
+   "13A": {
+    "verdict": "keep",
+    "s": 5,
+    "evidence": "HF: 190-200in bucks on Strip East; very low density, drought trimming antler growth",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   },
+   "13B": {
+    "verdict": "keep",
+    "s": 5,
+    "evidence": "HF: 190-200in bucks on Strip West; low but rising population, drought trimming antler growth",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   },
+   "12A": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "HF: 175-185in (12A East), 175-190in+ (12A West); poor moisture holding antlers down",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   },
+   "12B": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "HF: 175-190in+ on Paria side and late west hunt; early 12B West only 160-170in",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   }
+  },
+  "C": {
+   "33": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 90in+; few mature bucks after 2020 fire and drought, tags cut",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   },
+   "34A": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "HF: 100in+ in Santa Ritas, population strong and improving. Low end of 4",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   },
+   "35A": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 90-100in+ in Huachucas; numbers below historic, older bucks only on steep slopes",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   },
+   "35B": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 80-90in+; top densities but few mature bucks from heavy early tags. Low 3, could be 2",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   },
+   "36A": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 80-90in+; mostly young age classes, top bucks rare. Low 3, could be 2",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   },
+   "36B": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 80-90in+; top densities, heavy early pressure, few mature bucks. Low 3, could be 2",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   },
+   "36C": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 90-100in+; best odds of a 100in+ buck but many small bucks per mature one. High 3",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   },
+   "27": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "HF: 27/28 rated 100-110in; strong population and trophy potential below the Rim",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   },
+   "31": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "HF: 100-110in in Pinalenos; high quality, moderate density",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   },
+   "32": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 90-100in in Galiuros; lion predation limits herd, backpack/horse access",
+    "src": "https://onx.huntinfool.com/arizona-deer-hunting"
+   }
+  },
+  "P": {
+   "10": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "HF: herd struggling, B&C (82in) bucks hard to find, occasional giant; no figure supports 82in+ typical",
+    "src": "https://onx.huntinfool.com/arizona-antelope-hunting"
+   },
+   "3A": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 75in-class bucks are the top end; small drought-hit herd on checkerboard land. Could be 2",
+    "src": "https://onx.huntinfool.com/arizona-antelope-hunting"
+   },
+   "3C": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "Not in HF table; GOHUNT unit page has no sizes; only a forum mention of one ~82in buck",
+    "src": "https://onx.huntinfool.com/arizona-antelope-hunting"
+   },
+   "9": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: very few 80in bucks remain; declining herd, quality well below historic",
+    "src": "https://onx.huntinfool.com/arizona-antelope-hunting"
+   },
+   "19A": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 19A North 78-80in+ is typically the top end, so a typical mature buck falls below 78in",
+    "src": "https://onx.huntinfool.com/arizona-antelope-hunting"
+   },
+   "18B": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "HF: 78-80in+ potential; small scattered herd, poor public access around ORO Ranch. Low end of 4",
+    "src": "https://onx.huntinfool.com/arizona-antelope-hunting"
+   },
+   "17B": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "HF: over 80in possible in 17B/19B; stable herd mostly in 19B, private land limits access",
+    "src": "https://onx.huntinfool.com/arizona-antelope-hunting"
+   },
+   "1": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 75in potential, very few 80in+ bucks; too many tags for older bucks",
+    "src": "https://onx.huntinfool.com/arizona-antelope-hunting"
+   }
+  }
+ },
+ "NM": {
+  "E": {
+   "16A": {
+    "verdict": "change",
+    "s": 4,
+    "evidence": "HF: 300-340in+ bulls; Eastmans rates all hunts excellent. Typical well under 360in",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting"
+   },
+   "17": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 290-320in+ bulls with occasional giants; Eastmans excellent early, good on rifle",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting"
+   },
+   "15": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 300-330in+ bulls (youth hunt 300-340in+); Eastmans excellent early, good later. High 3",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting"
+   },
+   "34": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 290-320in+ potential; high elk numbers, rifle hunts miss the rut; Eastmans excellent/good",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting"
+   },
+   "16B": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "HF: 16B/22 300-340in+ in wilderness; Eastmans excellent early, good late. Low end of 4",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting"
+   },
+   "16C": {
+    "verdict": "change",
+    "s": 2,
+    "evidence": "HF: 260-300in bulls, potential rising; Eastmans only good on most hunts. Could be 3",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting"
+   },
+   "16D": {
+    "verdict": "keep",
+    "s": 4,
+    "evidence": "HF: 300-340in+ with some giants, slight recent decline; Eastmans excellent on all hunts",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting"
+   },
+   "16E": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 260-300in+ with rising potential, but Eastmans rates most hunts excellent. Low 3",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting"
+   },
+   "13": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 280-320in+ bulls, a few giants yearly, access issues; Eastmans excellent, 44% public",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting"
+   },
+   "55A": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: Valle Vidal 300-330in+, some 350in+ yearly; Eastmans excellent. Rest of unit private. High 3",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting"
+   }
+  },
+  "D": {
+   "2B": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 150-170in+ with numbers and quality down from many tags; Eastmans excellent on late hunts only",
+    "src": "https://onx.huntinfool.com/new-mexico-deer-hunting"
+   },
+   "4": {
+    "verdict": "unverified",
+    "s": 4,
+    "evidence": "No inch data found; Eastmans rates the small WMA draw hunts excellent; only 12-15% public land",
+    "src": "https://eastmans.com/2026-nm-deer_table/"
+   }
+  },
+  "C": {
+   "27": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "HF: 90-100in+ bucks on first rifle, backpack hunt; Eastmans excellent on rifle. High 3",
+    "src": "https://onx.huntinfool.com/new-mexico-deer-hunting"
+   },
+   "26": {
+    "verdict": "change",
+    "s": 3,
+    "evidence": "No inch data; Eastmans rates the lone draw hunt marginal vs excellent in adjacent 27 (HF 90-100in+)",
+    "src": "https://eastmans.com/2026-nm-coues-deer_th-table/"
+   }
+  }
+ }
+}

@@ -1127,7 +1127,7 @@ function huntCard(st,h){
 }
 function huntsSheet(f,Lc){
   const hs=huntsOf(f,Lc.st);const d=DRAW[Lc.st];const tr=trophyOf(Lc.st,sp,f._id);
-  const trophy=tr?`<p class="trophyline"><b>Trophy ${tr.est?"~":""}${tr.s}/5${tr.est?" (estimated)":tr.basis==="region"?" (area-level)":""}: mature ${TROPHY_ANIMAL[sp]} typically ${trophyInches(sp,tr.s)}</b> (gross B&amp;C). ${escH(tr.why||"")}${tr.conf==="low"?" Thin evidence.":""}${tr.src?` <a href="${tr.src}" target="_blank" rel="noopener">source</a>`:""}</p>`
+  const trophy=tr?`<p class="trophyline"><b>Trophy ${tr.est?"~":""}${tr.s}/5${tr.est?" (estimated)":tr.basis==="region"?" (area-level)":tr.rep?" (reputation, sizes not verified)":""}: mature ${TROPHY_ANIMAL[sp]} typically ${trophyInches(sp,tr.s)}</b> (gross B&amp;C). ${escH(tr.why||"")}${tr.conf==="low"?" Thin evidence.":""}${tr.src?` <a href="${tr.src}" target="_blank" rel="noopener">source</a>`:""}</p>`
     :`<p class="trophyline note"><b>Trophy: not rated for this unit yet.</b> No researched rating, and draw demand doesn't predict trophy quality well enough in ${SN[Lc.st]} to estimate one.</p>`;
   if(!d)return trophy?`<div class="sheet">${trophy}<p class="note">${SN[Lc.st]} draw results are still being added.</p></div>`:"";
   if(!hs.length)return `<div class="sheet"><h3>${SN[Lc.st]} · ${f._id} draw results</h3>${trophy}<p class="note">No ${sexF==="antlered"?(sp==="E"?"bull ":"buck "):sexF==="antlerless"?(sp==="E"?"cow ":"doe "):sexF==="either"?"either-sex ":""}${wpn==="any"?"":WPN[wpn].toLowerCase()+" "}${SPECIES[sp].toLowerCase()} draw hunts found for this unit in ${SN[Lc.st]}'s reports.</p></div>`;

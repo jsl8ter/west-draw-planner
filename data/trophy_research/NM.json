@@ -1,0 +1,634 @@
+{
+ "state": "NM",
+ "ratings": {
+  "E": {
+   "2": {
+    "s": 2,
+    "why": "280-300in, limited trophy potential per Huntin' Fool; Eastmans forecast marginal; mostly public",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "5B": {
+    "s": 2,
+    "why": "Eastmans forecast good/marginal mix; north-central NM run for opportunity, NMDGF cites 300in+ as trophy",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "6B": {
+    "s": 4,
+    "why": "Valles Caldera: 300-340in+; Eastmans excellent on all hunts; few tags, very low hunter density",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "9": {
+    "s": 3,
+    "why": "Mt. Taylor herd, reduced population; Eastmans mixed good/marginal; private-land licences are the majority",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "12": {
+    "s": 3,
+    "why": "290-320in+ with giant potential; Eastmans excellent/good; mostly private land, limited public ground",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "14": {
+    "s": 2,
+    "why": "Eastmans forecast marginal; rifle-only hunt, about 21% public land; no score data found",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "18": {
+    "s": 3,
+    "why": "Sources split: Huntin' Fool 300-330in+ at low densities, Eastmans marginal; mixed land ownership",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "21B": {
+    "s": 2,
+    "why": "Eastmans forecast good on all hunts but no score data; outside the quality-managed Gila core. Could be 3",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "22": {
+    "s": 4,
+    "why": "Hunted with 16B: 300-340in+ in roughest Gila wilderness; Eastmans excellent/good; horse/backpack access",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+    "basis": "region",
+    "conf": "med"
+   },
+   "24": {
+    "s": 2,
+    "why": "Eastmans forecast good on all hunts but no score data; southern Gila fringe. Could be 3",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "28": {
+    "s": 2,
+    "why": "McGregor Range military hunts; Eastmans forecast good, 50%+ success, but no score data. Could be 3",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "29": {
+    "s": 3,
+    "why": "Hunted with 30: 300-330in+ older bulls at low density per Huntin' Fool; Eastmans marginal; private issues",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+    "basis": "region",
+    "conf": "low"
+   },
+   "30": {
+    "s": 3,
+    "why": "29/30: 300-330in+ older bulls at low density per Huntin' Fool; Eastmans marginal; private land issues",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "38": {
+    "s": 2,
+    "why": "Low elk densities, two rifle hunts; Eastmans marginal; about 32% public land",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "39": {
+    "s": 2,
+    "why": "NE NM public-draw hunts forecast marginal by Eastmans; ~27% public; big bulls are on private ranches",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "42": {
+    "s": 2,
+    "why": "NE NM public-draw hunts forecast marginal by Eastmans; private-land dominated; big bulls are on private ranches",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "43": {
+    "s": 2,
+    "why": "NE NM public-draw hunts forecast marginal by Eastmans; hunted on 39/42 tags, ~27% public; big bulls are on private ranches",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "47": {
+    "s": 2,
+    "why": "NE NM public-draw hunts forecast marginal by Eastmans; hunted on 42 tags, mostly private; big bulls are on private ranches",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "56": {
+    "s": 2,
+    "why": "NE NM public-draw hunts forecast marginal by Eastmans; ~22% public; big bulls are on private ranches",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "57": {
+    "s": 2,
+    "why": "NE NM public-draw hunts forecast marginal by Eastmans; ~18% public, Sugarite hunts; big bulls are on private ranches",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "58": {
+    "s": 2,
+    "why": "NE NM public-draw hunts forecast marginal by Eastmans; ~18% public; big bulls are on private ranches",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "59": {
+    "s": 2,
+    "why": "NE NM public-draw hunts forecast marginal by Eastmans; hunted on 42 tags, mostly private; big bulls are on private ranches",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "51": {
+    "s": 2,
+    "why": "260-300in+ per Huntin' Fool; Eastmans good; best bulls need horse or backpack effort",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "53": {
+    "s": 2,
+    "why": "260-300in+ per Huntin' Fool; Eastmans marginal; rough high country, below-average success (NMDGF)",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "54": {
+    "s": 2,
+    "why": "Public draw is Colin Neblett WMA only; Eastmans marginal; rest of unit private. No score data",
+    "src": "https://eastmans.com/2026-nm-elk-table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "55": {
+    "s": 4,
+    "why": "Valle Vidal: 300-330in+, some 350+; Eastmans excellent; rest of unit is private or small WMAs",
+    "src": "https://onx.huntinfool.com/new-mexico-elk-hunting",
+    "basis": "unit",
+    "conf": "med"
+   }
+  },
+  "D": {
+   "8": {
+    "s": 3,
+    "why": "NMDGF groups 8 with high-density NW units where large bucks are often taken; no unit score data",
+    "src": "https://magazine.wildlife.state.nm.us/?p=6210",
+    "basis": "region",
+    "conf": "low"
+   },
+   "14": {
+    "s": 3,
+    "why": "150-160in+ with good densities per Huntin' Fool; Eastmans excellent; only ~21% public land",
+    "src": "https://onx.huntinfool.com/new-mexico-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "15": {
+    "s": 2,
+    "why": "Eastmans forecast good on all hunts; ~78% public; no score data. Southern NM bucks run small",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "16": {
+    "s": 2,
+    "why": "Eastmans mostly good; outfitter calls southern-zone bucks mediocre with the odd big one in elk country",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "18": {
+    "s": 3,
+    "why": "150-170in+ rut hunt; taxidermist: low numbers but large bucks; Eastmans marginal; scattered private",
+    "src": "https://onx.huntinfool.com/new-mexico-deer-hunting",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "19": {
+    "s": 2,
+    "why": "Eastmans forecast good (incl. White Sands hunts); no score data; desert mule deer country",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "20": {
+    "s": 2,
+    "why": "Eastmans good/marginal mix; NMDGF lists higher deer density; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "21": {
+    "s": 3,
+    "why": "Huntin' Fool cites 170in+ mule deer in 21A/B, called a sleeper; Eastmans marginal. Conflicting",
+    "src": "https://onx.huntinfool.com/new-mexico-deer-hunting",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "22": {
+    "s": 2,
+    "why": "Eastmans marginal on all hunts; rugged wilderness better known for Coues; no mule deer score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "23": {
+    "s": 3,
+    "why": "Burro Mtns rifle hunt 160in+; NMDGF names Burros among best SW big-buck chances; rest of unit lower",
+    "src": "https://onx.huntinfool.com/new-mexico-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "24": {
+    "s": 2,
+    "why": "Eastmans mostly good; no mule deer score data; southern NM where 160in is a notable buck",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "25": {
+    "s": 2,
+    "why": "Eastmans marginal on all hunts; NMDGF lists higher deer density; no score data. May be a 1",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "28": {
+    "s": 2,
+    "why": "McGregor Range; Eastmans forecast good on both hunts; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "29": {
+    "s": 1,
+    "why": "Outfitter: 120-140in deer is the realistic expectation; Eastmans marginal on all hunts; high density",
+    "src": "https://www.gameandfishmag.com/editorial/the-best-southwest-mule-deer-hunting/190631",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "30": {
+    "s": 1,
+    "why": "Outfitter: 120-140in deer is the realistic expectation; Eastmans mostly marginal; high density",
+    "src": "https://www.gameandfishmag.com/editorial/the-best-southwest-mule-deer-hunting/190631",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "31": {
+    "s": 2,
+    "why": "Outfitter cites 120-140in deer, yet Eastmans mostly good and Realtree lists higher-quality bucks",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "32": {
+    "s": 2,
+    "why": "Eastmans marginal on all hunts, though a Ruidoso taxidermist rates it for big bucks; 34% public",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "33": {
+    "s": 3,
+    "why": "NMDGF: best SE unit for a large-antlered buck; Eastmans mostly good; in south NM 160in is notable",
+    "src": "https://magazine.wildlife.state.nm.us/?p=6210",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "38": {
+    "s": 2,
+    "why": "Eastmans marginal on all hunts; ~32% public land; no score data. May be a 1",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "39": {
+    "s": 2,
+    "why": "NE NM, private-land dominated (~18% public); Eastmans public-hunt forecast marginal; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "40": {
+    "s": 2,
+    "why": "NE NM, private-land dominated (~10% public); Eastmans public-hunt forecast good/marginal; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "41": {
+    "s": 2,
+    "why": "NE NM, private-land dominated (~20% public); Eastmans public-hunt forecast mostly good; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "42": {
+    "s": 2,
+    "why": "NE NM, private-land dominated (~10% public); Eastmans public-hunt forecast marginal; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "43": {
+    "s": 2,
+    "why": "NE NM, private-land dominated (~27% public); Eastmans public-hunt forecast mostly marginal; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "47": {
+    "s": 2,
+    "why": "NE NM, private-land dominated (~24% public); Eastmans public-hunt forecast marginal; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "48": {
+    "s": 2,
+    "why": "NE NM, private-land dominated (~29% public); Eastmans public-hunt forecast good; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "56": {
+    "s": 2,
+    "why": "NE NM, private-land dominated (~22% public); Eastmans public-hunt forecast mostly marginal; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "57": {
+    "s": 2,
+    "why": "NE NM, private-land dominated (~15% public); Eastmans public-hunt forecast marginal; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "58": {
+    "s": 2,
+    "why": "NE NM, private-land dominated (~21% public); Eastmans public-hunt forecast mostly marginal; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "59": {
+    "s": 2,
+    "why": "NE NM, private-land dominated (~25% public); Eastmans public-hunt forecast marginal; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "45": {
+    "s": 3,
+    "why": "NMDGF: stable herd with potential for a large-antlered buck; Eastmans excellent; ~75% public",
+    "src": "https://magazine.wildlife.state.nm.us/?p=6210",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "49": {
+    "s": 2,
+    "why": "Eastmans forecast good on all hunts; ~78% public; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "50": {
+    "s": 2,
+    "why": "Eastmans marginal on all hunts; ~68% public; no score data. May be a 1",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "51A": {
+    "s": 2,
+    "why": "Eastmans good/marginal mix; ~86% public; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "51B": {
+    "s": 2,
+    "why": "Eastmans mostly good; ~66% public; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "53": {
+    "s": 2,
+    "why": "Eastmans forecast good on all hunts; ~47% public; no score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "54": {
+    "s": 2,
+    "why": "Public draw is Colin Neblett WMA only; Eastmans marginal; rest of unit private. May be a 1",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "55": {
+    "s": 2,
+    "why": "Public draw limited to small WMAs; Eastmans mostly marginal; rest private. No score data",
+    "src": "https://eastmans.com/2026-nm-deer_table/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "55A": {
+    "s": 2,
+    "why": "Valle Vidal archery hunt rated 140-170in+ by Huntin' Fool; great public access, horse/backpack",
+    "src": "https://onx.huntinfool.com/new-mexico-deer-hunting",
+    "basis": "unit",
+    "conf": "med"
+   }
+  },
+  "C": {
+   "21": {
+    "s": 3,
+    "why": "90in+ Coues in 21A/B per Huntin' Fool; Eastmans good; taxidermist tips it for a record. Tough hunt",
+    "src": "https://onx.huntinfool.com/new-mexico-deer-hunting",
+    "basis": "unit",
+    "conf": "low"
+   }
+  },
+  "P": {
+   "16": {
+    "s": 3,
+    "why": "75in+; numbers and quality down, animals spread out; plenty of public land",
+    "src": "https://onx.huntinfool.com/new-mexico-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "18": {
+    "s": 3,
+    "why": "76in+; few antelope over a lot of ground; possible military closures",
+    "src": "https://onx.huntinfool.com/new-mexico-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "21": {
+    "s": 3,
+    "why": "76in+ (21/24); good population but quality slipping; NMDGF: high trophy potential, variable success",
+    "src": "https://onx.huntinfool.com/new-mexico-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "24": {
+    "s": 3,
+    "why": "76in+ (21/24); good population but quality slipping; some private land holds the good bucks",
+    "src": "https://onx.huntinfool.com/new-mexico-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "22": {
+    "s": 3,
+    "why": "75in+ (22/23); small population, big bucks mostly on large private ranches",
+    "src": "https://onx.huntinfool.com/new-mexico-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "23": {
+    "s": 3,
+    "why": "75in+ (22/23); small population, big bucks mostly on large private ranches",
+    "src": "https://onx.huntinfool.com/new-mexico-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "25": {
+    "s": 3,
+    "why": "75in+ (25/26/27); smaller population with some good bucks spread out; plenty of public land",
+    "src": "https://onx.huntinfool.com/new-mexico-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "26": {
+    "s": 3,
+    "why": "75in+ (25/26/27); smaller population with some good bucks spread out; plenty of public land",
+    "src": "https://onx.huntinfool.com/new-mexico-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "27": {
+    "s": 3,
+    "why": "75in+ (25/26/27); smaller population with some good bucks spread out; plenty of public land",
+    "src": "https://onx.huntinfool.com/new-mexico-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "29": {
+    "s": 3,
+    "why": "76in+; muzzleloader-only, lots of public land; NMDGF says SE herds here are decreasing",
+    "src": "https://onx.huntinfool.com/new-mexico-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "38": {
+    "s": 3,
+    "why": "74-78in+; good population on rolling grass hills; NMDGF lists herd as decreasing",
+    "src": "https://onx.huntinfool.com/new-mexico-antelope-hunting",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "28": {
+    "s": 3,
+    "why": "NMDGF SE region: herd decreasing but 80in+ bucks still possible; no unit-specific size data",
+    "src": "https://magazine.wildlife.state.nm.us/?p=6224",
+    "basis": "region",
+    "conf": "low"
+   },
+   "30": {
+    "s": 3,
+    "why": "NMDGF SE region: herd decreasing but 80in+ bucks still possible; no unit-specific size data",
+    "src": "https://magazine.wildlife.state.nm.us/?p=6224",
+    "basis": "region",
+    "conf": "low"
+   },
+   "37": {
+    "s": 3,
+    "why": "NMDGF SE region: herd decreasing but 80in+ bucks still possible; no unit-specific size data",
+    "src": "https://magazine.wildlife.state.nm.us/?p=6224",
+    "basis": "region",
+    "conf": "low"
+   },
+   "40": {
+    "s": 3,
+    "why": "NMDGF NE region: 80in+ chances are mainly on private-land hunts; little public land; no unit size data",
+    "src": "https://magazine.wildlife.state.nm.us/?p=6224",
+    "basis": "region",
+    "conf": "low"
+   },
+   "42": {
+    "s": 3,
+    "why": "NMDGF NE region: 80in+ chances are mainly on private-land hunts; little public land; no unit size data",
+    "src": "https://magazine.wildlife.state.nm.us/?p=6224",
+    "basis": "region",
+    "conf": "low"
+   },
+   "56": {
+    "s": 3,
+    "why": "NMDGF NE region: 80in+ chances are mainly on private-land hunts; little public land; no unit size data",
+    "src": "https://magazine.wildlife.state.nm.us/?p=6224",
+    "basis": "region",
+    "conf": "low"
+   },
+   "50": {
+    "s": 2,
+    "why": "NMDGF north-central (Taos Plateau herd): few trophy bucks taken, below-average success",
+    "src": "https://magazine.wildlife.state.nm.us/?p=6224",
+    "basis": "region",
+    "conf": "low"
+   },
+   "52": {
+    "s": 2,
+    "why": "NMDGF north-central (Taos Plateau herd): few trophy bucks taken, below-average success",
+    "src": "https://magazine.wildlife.state.nm.us/?p=6224",
+    "basis": "region",
+    "conf": "low"
+   }
+  }
+ },
+ "no_evidence": {
+  "E": [
+   "statewide"
+  ],
+  "D": [
+   "statewide"
+  ],
+  "C": [
+   "41",
+   "42",
+   "57",
+   "58",
+   "59"
+  ],
+  "P": [
+   "2",
+   "7",
+   "8",
+   "9",
+   "10",
+   "20",
+   "36",
+   "43"
+  ]
+ },
+ "notes": "NMDGF harvest-report PDFs could not be opened (download landing page only), and they report success, not antler size. Evidence used: NMDGF 2023-24 hunting forecasts (regional), Huntin' Fool public unit tables (onx.huntinfool.com) and Eastmans 2026 TagHub tables (trophy forecast excellent/good/marginal per hunt plus public-land %). The Eastmans tables opened without login but may be member-intended research; ratings marked low that cite them rest on a 3-step label, not inches, so treat as provisional. HF and Eastmans conflict on elk 18, 29/30 and deer 18, 21. NE NM units are private-land dominated; scores describe public-draw hunts, private ranches are far better. Coues 41/42/57/58/59 are plains (Texas-type) whitetail hunts, not Coues, so the Coues scale does not apply; Eastmans rates them good (41) to marginal. 'statewide' is not a unit. Pronghorn NW units (2,7,8,9,10): NMDGF only says herds are small, localized and possibly decreasing. CALIBRATION DISAGREEMENTS: elk 17 rated 5 but HF lists 290-320in+ (suggest 3-4); elk 16C rated 4 but HF 260-300in+ (2-3); elk 34 rated 4 but HF 290-320in+ (3); elk 16A rated 5 with HF 300-340in+ (4). Deer 2B rated 4 but HF says 150-170in+ and declining while 2C (180in+) and 5B (to 180in+) are rated 3; suggest 2C=4, 5B=4, 2B=3; 5A (Eastmans mostly marginal) may be 2. Coues 21A rated 2 conflicts with my 21=3 (same evidence tier as 23/24). I scored to the brief's inch scale; if examples are the standard, add one to my NM elk scores of 3."
+}

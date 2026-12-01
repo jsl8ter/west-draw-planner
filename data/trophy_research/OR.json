@@ -1,0 +1,501 @@
+{
+ "state": "OR",
+ "ratings": {
+  "E": {
+   "Cascade": {
+    "s": 1,
+    "why": "W Cascades general/muzzleloader elk; Eastmans forecast Marginal; ODFW 10-18 bulls:100 cows; mostly spikes/raghorns",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Chetco": {
+    "s": 2,
+    "why": "Roosevelt elk; Eastmans Good; ODFW 22-41 bulls:100 cows 2021-25, best on coast; Roosevelts rarely top 300",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Roosevelt%20Elk%20Population%20Estimate%20and%20Herd%20Composition%202021-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Columbia Plateau": {
+    "s": 2,
+    "why": "Hunt 244: Eastmans Marginal; elk de-emphasis area, small herds, mostly private wheat/range land",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "E Cascade": {
+    "s": 2,
+    "why": "Hunt 234M (Upper Deschutes/Metolius): Eastmans Marginal; ODFW 6-13 bulls:100 cows; low elk density",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "E Central Cascades": {
+    "s": 2,
+    "why": "Hunt 234X (Upper Deschutes/Metolius): Eastmans Marginal; ODFW 6-13 bulls:100 cows; low elk density",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "E Grant": {
+    "s": 2,
+    "why": "Hunt 265M muzzleloader: Eastmans forecast Marginal; no hunt-specific bull data found",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Eagle Cap": {
+    "s": 3,
+    "why": "Hunt 260M: Eastmans Good; wilderness bulls, but ODFW Minam/Imnaha only 6-16 bulls:100 cows - may be a 2",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Eagle Cap Zone": {
+    "s": 3,
+    "why": "Hunt 253R1/R2 bow: Eastmans Good; wilderness; ODFW Minam/Imnaha/Snake R 6-16 bulls:100 cows - may be a 2",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Fort Rock": {
+    "s": 2,
+    "why": "Paulina-E Fort Rock hunts 235X/Y: Eastmans Marginal; ODFW 8-11 bulls:100 cows 2021-24 (32 in 2025)",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Rocky%20Mountain%20Elk%20Population%20Estimates%20and%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "High Desert": {
+    "s": 3,
+    "why": "Hunts 278A1/A2/M: Eastmans Good; ODFW High Desert 11-17 bulls:100 cows; scattered herds, some big bulls",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Hood": {
+    "s": 2,
+    "why": "White River-Hood hunts 241X/Y: Eastmans Marginal; ODFW White River 7-13 bulls:100 cows, Hood unsurveyed",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Melrose": {
+    "s": 2,
+    "why": "Roosevelt elk; hunt 223A Eastmans Good; elk de-emphasis area on mostly private land; few elk surveyed",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Mill Cr Watershed": {
+    "s": 3,
+    "why": "Hunt 255A in Walla Walla unit: Eastmans Good (unit's late hunt is Excellent); ODFW 8-17 bulls:100 cows",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "N Fork": {
+    "s": 2,
+    "why": "Hunt 250R2 trad bow: Eastmans Good, but ODFW Desolation 3-13 and Ukiah 7-16 bulls:100 cows; could be a 3",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Rocky%20Mountain%20Elk%20Population%20Estimates%20and%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Paulina": {
+    "s": 2,
+    "why": "Paulina-E Fort Rock hunts 235X/Y/M: Eastmans Marginal; ODFW 8-11 bulls:100 cows 2021-24 (32 in 2025)",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Rocky%20Mountain%20Elk%20Population%20Estimates%20and%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Pole Cr": {
+    "s": 2,
+    "why": "Hunt 248M muzzleloader (Heppner): Eastmans Good, but ODFW Heppner only 7-10 bulls:100 cows; could be a 3",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Rocky%20Mountain%20Elk%20Population%20Estimates%20and%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Powers": {
+    "s": 1,
+    "why": "Roosevelt elk; Eastmans Marginal for bull hunt 226Y; ODFW 6-13 bulls:100 cows; spike hunts dominate",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Roosevelt%20Elk%20Population%20Estimate%20and%20Herd%20Composition%202021-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Ritter": {
+    "s": 2,
+    "why": "Hunts 248B1/B2 (Heppner unit): Eastmans Marginal; ODFW Heppner 7-10 bulls:100 cows",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "SE Cascades": {
+    "s": 2,
+    "why": "Hunt 231X (Keno/W Sprague): Eastmans Marginal; ODFW 12-24 bulls:100 cows; low elk numbers",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Sixes": {
+    "s": 2,
+    "why": "Roosevelt elk; hunts 225X/Y Eastmans Good; ODFW 17-20 bulls:100 cows; Roosevelts rarely top 300",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Roosevelt%20Elk%20Population%20Estimate%20and%20Herd%20Composition%202021-2025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "The Dalles Watershed": {
+    "s": 2,
+    "why": "Hunt 241A in White River unit: Eastmans Marginal; ODFW White River 7-13 bulls:100 cows",
+    "src": "https://eastmans.com/2026-oregon-elk/",
+    "basis": "unit",
+    "conf": "low"
+   }
+  },
+  "D": {
+   "Aldrich": {
+    "s": 2,
+    "why": "New area over Ochoco/Murderers Cr/Beulah/Silvies WMUs: ODFW 15-22 bucks:100 does 2023-25; Eastmans Marginal",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Crooked River": {
+    "s": 2,
+    "why": "New area over Maury/Ochoco/Silvies WMUs: ODFW 16-21 bucks:100 does 2023-25; Eastmans Good/Marginal",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "DeGarmo": {
+    "s": 3,
+    "why": "New area over Beatys Butte/Warner WMUs: ODFW 12-43 and 25-26 bucks:100 does 2023-25; Eastmans DO-01 Excellent",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Deschutes": {
+    "s": 3,
+    "why": "New area over Upper Deschutes/Metolius WMUs: ODFW 31-34 and 25-35 bucks:100 does 2023-25; Eastmans Good",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Devils Garden": {
+    "s": 2,
+    "why": "Over Wagontire/Paulina/Fort Rock/Silver Lake WMUs: ODFW 19-36 bucks:100 does (Fort Rock 33+); mostly Marginal",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Elkhorn": {
+    "s": 2,
+    "why": "New area over Sumpter/Starkey/Desolation WMUs: ODFW 11-20 bucks:100 does 2023-25; Eastmans Marginal",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Fox": {
+    "s": 2,
+    "why": "Over Ukiah/Northside/Heppner/Sumpter/Fossil WMUs: ODFW 14-26 bucks:100 does 2023-25; Eastmans Good/Marginal",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "HMNAR": {
+    "s": 3,
+    "why": "Hart Mtn refuge inside Beatys Butte WMU (ODFW 12-43 bucks:100 does); Eastmans bow Excellent/Good; 2024 fire",
+    "src": "https://eastmans.com/2026-oregon-deer/",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Helix": {
+    "s": 2,
+    "why": "Columbia Basin WMU: ODFW 20-36 bucks:100 does 2023-25; Eastmans Good; about 9% public, private-land hunt",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Jackknife": {
+    "s": 2,
+    "why": "Over Maupin/Biggs WMUs: ODFW 18-34 bucks:100 does 2023-25; Eastmans Good; about 12% public, mostly private",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Juntura": {
+    "s": 2,
+    "why": "Over Beulah/Malheur River/Owyhee WMUs: ODFW 15-22 bucks:100 does (Owyhee 25-33); Eastmans Good/Marginal",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Klamath Basin": {
+    "s": 2,
+    "why": "Over Interstate/Klamath Falls/Sprague WMUs: ODFW 17-26 bucks:100 does 2023-25; Eastmans Marginal",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Mid-Columbia": {
+    "s": 2,
+    "why": "Over White River/Hood WMUs: ODFW White River 17-26 bucks:100 does (Hood 51-62, few deer); Eastmans Marginal",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "North Blues": {
+    "s": 2,
+    "why": "Over Ukiah/Columbia Basin/Fossil/Heppner WMUs: ODFW 17-26 bucks:100 does; Eastmans Marginal; mostly private",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Northeast": {
+    "s": 2,
+    "why": "Wallowa/N Blue Mtn WMUs: ODFW mostly 15-30 bucks:100 does 2023-25; Eastmans Marginal for most NE hunts",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Painted Hills": {
+    "s": 2,
+    "why": "Over Ochoco/Grizzly/Fossil WMUs: ODFW 17-26 bucks:100 does 2023-25; Eastmans Good/Marginal; ~35% public",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Poverty Basin": {
+    "s": 2,
+    "why": "Over Beatys Butte/Juniper/Wagontire WMUs: ODFW 19-21 bucks:100 does 2025 (Beatys 43); Eastmans Good/Marginal",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Sage Hen": {
+    "s": 2,
+    "why": "New area over Juniper/Silvies WMUs: ODFW 16-26 bucks:100 does 2023-25; Eastmans Marginal",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "South Wallowas": {
+    "s": 2,
+    "why": "Over Lookout Mtn/Pine Cr/Keating/Catherine Cr WMUs: ODFW 13-33 bucks:100 does; SW-01 Eastmans Excellent",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "Southeast": {
+    "s": 3,
+    "why": "Over Owyhee/E Whitehorse WMUs: ODFW 30 and 33 bucks:100 does 2025 (17-33 in 2023-24); Eastmans Good",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Steens": {
+    "s": 3,
+    "why": "Steens Mtn WMU: ODFW 32, 38, 18 bucks:100 does 2023-25 (objective 25); Eastmans Excellent for ST-01 rifle",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Trout Creek": {
+    "s": 4,
+    "why": "Trout Creek Mtns: ODFW 34-50 bucks:100 does 2021-25, highest in state; Eastmans TC-01 Excellent; few tags",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Mule%20Deer%20Population%20Estimates,%20Composition,%20and%20Over-Winter%20Fawn%20Survival%202021%20-%202025.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Applegate": {
+    "s": 1,
+    "why": "Columbian blacktail unit; mature bucks rarely reach 145 on mule deer scale; ODFW 19-47 bucks:100 does",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Black-tailed%20Deer%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Chetco": {
+    "s": 1,
+    "why": "Columbian blacktail unit; mature bucks rarely reach 145 on mule deer scale; ODFW 11-35 bucks:100 does",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Black-tailed%20Deer%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Dixon": {
+    "s": 1,
+    "why": "Columbian blacktail unit; mature bucks rarely reach 145 on mule deer scale; ODFW 16-33 bucks:100 does; some mule deer influence",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Black-tailed%20Deer%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Indigo": {
+    "s": 1,
+    "why": "Columbian blacktail unit; mature bucks rarely reach 145 on mule deer scale; ODFW 8-38 bucks:100 does",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Black-tailed%20Deer%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "McKenzie": {
+    "s": 1,
+    "why": "Columbian blacktail unit; mature bucks rarely reach 145 on mule deer scale; ODFW 22-51 bucks:100 does",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Black-tailed%20Deer%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Melrose": {
+    "s": 1,
+    "why": "Columbian blacktail unit; mature bucks rarely reach 145 on mule deer scale; ODFW 21-35 bucks:100 does; mostly private",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Black-tailed%20Deer%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Rogue": {
+    "s": 1,
+    "why": "Columbian blacktail unit; mature bucks rarely reach 145 on mule deer scale; ODFW 11-29 bucks:100 does; some mule deer influence",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Black-tailed%20Deer%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Sixes": {
+    "s": 1,
+    "why": "Columbian blacktail unit; mature bucks rarely reach 145 on mule deer scale; ODFW 22-35 bucks:100 does",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Black-tailed%20Deer%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Trask": {
+    "s": 1,
+    "why": "Columbian blacktail unit; mature bucks rarely reach 145 on mule deer scale; ODFW 18-31 bucks:100 does",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Black-tailed%20Deer%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Wilson": {
+    "s": 1,
+    "why": "Columbian blacktail unit; mature bucks rarely reach 145 on mule deer scale; ODFW 20-36 bucks:100 does",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Black-tailed%20Deer%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Willamette": {
+    "s": 1,
+    "why": "Columbian blacktail unit, mostly private valley floor; mature bucks rarely reach 145 on mule deer scale",
+    "src": "https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/25/Black-tailed%20Deer%20Herd%20Composition%202021%20-%202025%20.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "W High Cascade": {
+    "s": 1,
+    "why": "Early high-Cascade blacktail hunt 119A; Eastmans forecast Marginal; blacktails rarely reach 145 on mule scale",
+    "src": "https://eastmans.com/2026-oregon-deer/",
+    "basis": "unit",
+    "conf": "med"
+   }
+  },
+  "C": {},
+  "P": {
+   "Hart Mtn": {
+    "s": 3,
+    "why": "Hunt 470C on Hart Mtn refuge: Eastmans Excellent, 93-97% success; same tier as Beatys Butte example; maybe 4",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Murderers Creek": {
+    "s": 3,
+    "why": "Hunt 446: Eastmans forecast Excellent, same tier as rated SE Oregon units; 64-72% success; 65% public",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Maury": {
+    "s": 2,
+    "why": "Hunt 436: Eastmans forecast Good, a tier below SE Oregon desert units; 56% public; no horn data published",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Grizzly": {
+    "s": 2,
+    "why": "Hunt 438: Eastmans forecast Good; only 4 tags and about 28% public land - private-land hunt",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Fossil": {
+    "s": 2,
+    "why": "Hunts 445A/B: Eastmans forecast Good; about 16% public land - private-land hunt; few tags",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Sumpter": {
+    "s": 2,
+    "why": "Hunt 451: Eastmans forecast Good; 5 tags, 100% success; 45% public; no horn data published",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Lookout Mtn": {
+    "s": 2,
+    "why": "Hunt 464: Eastmans forecast Good; 7 tags, 100% success; about 38% public; no horn data published",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Northside": {
+    "s": 2,
+    "why": "Hunt 447 Northside-Ritter: Eastmans forecast Good; 5 tags; about 40% public; no horn data published",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Pine Creek": {
+    "s": 2,
+    "why": "Hunt 462 Pine Cr-Keating: Eastmans forecast Good; 5 tags, 100% success; no horn data published",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Keating": {
+    "s": 2,
+    "why": "Hunt 462 Pine Cr-Keating: Eastmans forecast Good; 5 tags, 100% success; no horn data published",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Columbia Plateau": {
+    "s": 2,
+    "why": "Hunts 440A1/A2: Eastmans forecast Good; about 38% public, mostly private wheat/range land",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Ochoco": {
+    "s": 1,
+    "why": "Hunt 437: Eastmans forecast Marginal (lowest tier); 40-55% success; timber-fringe pronghorn range",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Gerber Reservoir": {
+    "s": 1,
+    "why": "Hunts 475M/R2/T: Eastmans forecast Marginal (lowest tier); 21-29% success on bow/muzzleloader",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "E Slope": {
+    "s": 1,
+    "why": "Hunt 477R bow: Eastmans forecast Marginal (lowest tier); 5 tags and no harvest reported",
+    "src": "https://eastmans.com/or-pronghorn-2025",
+    "basis": "unit",
+    "conf": "low"
+   }
+  }
+ },
+ "no_evidence": {
+  "D": [
+   "Umatilla NWR"
+  ]
+ },
+ "notes": "Elk: followed the examples' Eastmans 'Trophy Forecast' mapping (Excellent=4, Good=3, Marginal=2), cross-checked with ODFW bull ratios; N Fork and Pole Cr were cut to 2 despite 'Good' because host-unit bull ratios are at or under 10:100. Roosevelt elk hunts (Chetco, Sixes, Melrose, Powers, Cascade) are scored on the Rocky Mtn scale, so they sit at 1-2 even where good for the subspecies. Deer: the 2026 hunt areas are new, ODFW buck ratios exist only for the old WMUs, so those are basis=region using the ODFW hunt-area-to-WMU crosswalk (myodfw.com 2026 Deer Hunt Areas vs WMUs); same standard as examples (about 20 bucks:100 does=2, about 30=3). Buck ratio is not antler size, so all deer scores are a proxy. All blacktail units are 1 on the mule deer scale by species, not because they are poor blacktail units. Umatilla NWR deer: nothing credible found. Pronghorn: ODFW publishes no horn data; scores rest on Eastmans 2025 forecast only, all low/med confidence. The examples rate Owyhee (Eastmans 'Good') the same 3 as the 'Excellent' units; I put 'Good' units outside the SE desert at 2 and 'Marginal' at 1, which is stricter than the Owyhee example. Eastmans 2026 elk page lists Mill Cr Watershed only as 'Good' though the calibration Walla Walla Y1 hunt is 'Excellent'."
+}

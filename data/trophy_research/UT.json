@@ -1,0 +1,297 @@
+{
+ "state": "UT",
+ "ratings": {
+  "E": {
+   "Barney Top/kaiparowits": {
+    "s": 4,
+    "why": "DWR 3-yr avg harvested bull age 7.6 (obj 3.5-4.5) but swings 5.7-9.4 on few permits; treat as a soft 4",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Book Cliffs, Bitter Creek/east": {
+    "s": 3,
+    "why": "DWR 3-yr avg harvested bull age 6.8 (objective 6.0-6.5); same unit as rated 'Bitter Creek East'",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "Fishlake/thousand Lakes": {
+    "s": 3,
+    "why": "DWR 3-yr avg harvested bull age 7.0 (objective 5.5-6.0)",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "La Sal, Dolores Triangle": {
+    "s": 3,
+    "why": "Only one year of DWR age data (9.0 in 2024) from a handful of bulls; too thin to support a 4",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "La Sal, La Sal Mtns": {
+    "s": 3,
+    "why": "DWR 3-yr avg harvested bull age 6.0 (objective 5.5-6.0)",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf",
+    "basis": "unit",
+    "conf": "high"
+   },
+   "Nebo/san Pitch Mtns": {
+    "s": 3,
+    "why": "DWR 3-yr avg harvested bull age 6.9 (objective 5.5-6.0)",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-bull-elk-tables.pdf",
+    "basis": "unit",
+    "conf": "high"
+   }
+  },
+  "D": {
+   "Book Cliffs, North": {
+    "s": 3,
+    "why": "Book Cliffs LE herd: 37 bucks:100 does 3-yr, 56% of bucks >3pt, 91% rifle success; no age/size data showing a 4",
+    "src": "https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Book Cliffs, South": {
+    "s": 3,
+    "why": "Book Cliffs LE herd: 37 bucks:100 does 3-yr, 56% of bucks >3pt, 85% rifle success; no age/size data showing a 4",
+    "src": "https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Book Cliffs, Floy Canyon": {
+    "s": 3,
+    "why": "Nov HAMSS hunt in Book Cliffs LE herd (56% bucks >3pt); 5 of 5 filled in 2024; no hunt-specific size data",
+    "src": "https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "Boulder/kaiparowits": {
+    "s": 2,
+    "why": "General unit: 27 bucks:100 does 3-yr, only 36% of classified bucks >3pt, 53% rifle success",
+    "src": "https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Cache, Crawford Mtn": {
+    "s": 3,
+    "why": "Late muzzleloader LE; 22 bucks:100 does (below 25-35 objective), 49% >3pt, 8 of 9 filled; quality down lately",
+    "src": "https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Cedar/stansbury": {
+    "s": 2,
+    "why": "New general unit (2025 West Desert/Oquirrh split): 18 bucks:100 does vs 15-17 objective; opportunity unit",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-buck-deer-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Deer Extended Archery Only": {
+    "s": 2,
+    "why": "Extended-archery areas are general-unit herds near towns; 8-27% success, statewide 15%; no trophy data",
+    "src": "https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "Fillmore, Oak Creek Le": {
+    "s": 4,
+    "why": "Same hunt as rated 'Fillmore, Oak Creek LE': 38 bucks:100 does 3-yr, 59% >3pt, 94% rifle success",
+    "src": "https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Kaiparowits Hamss": {
+    "s": 3,
+    "why": "Nov rut HAMSS, 4-5 tags, 4 of 4 filled in 2024 (14.7 days each); herd-level data only (36% bucks >3pt)",
+    "src": "https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "La Sal, Dolores Triangle": {
+    "s": 3,
+    "why": "LE late-season hunt: 28 bucks:100 does 3-yr, 64% of bucks >3pt, 90% rifle success; no age/size data for a 4",
+    "src": "https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "La Sal, La Sal Mtns": {
+    "s": 2,
+    "why": "General unit: 23-24 bucks:100 does 3-yr, 42% of classified bucks >3pt, 60% rifle success",
+    "src": "https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Manti/san Rafael": {
+    "s": 2,
+    "why": "General unit, heavy pressure (3,800 rifle hunters): 20 bucks:100 does, 46% >3pt, 40% rifle success",
+    "src": "https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Morgan-south Rich": {
+    "s": 2,
+    "why": "Private-land-dominated general unit: 26 bucks:100 does but only 32% >3pt; 20% rifle success on public access",
+    "src": "https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Oquirrh/tintic": {
+    "s": 2,
+    "why": "New general unit (2025 reorganisation): 26 bucks:100 does vs 18-20 objective; no antler-class data",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-buck-deer-tables.pdf",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "Vernal/bonanza": {
+    "s": 2,
+    "why": "General unit: 17-18 bucks:100 does, 33% of classified bucks >3pt (lowest tier), 75% rifle success",
+    "src": "https://wildlife.utah.gov/pdf/annual_reports/big_game/24_bg_report.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "West Desert, Swasey": {
+    "s": 2,
+    "why": "New low-density general unit (15-17 buck objective); DWR has no classification data yet; general-unit default",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-buck-deer-tables.pdf",
+    "basis": "region",
+    "conf": "low"
+   }
+  },
+  "C": {},
+  "P": {
+   "Beaver": {
+    "s": 3,
+    "why": "DWR avg age of harvested bucks 4.3 (3-yr; statewide ~3.6); older than most UT units, 95% success",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Book Cliffs, Bitter Creek": {
+    "s": 3,
+    "why": "DWR avg age of harvested bucks 4.0 (3-yr; statewide ~3.6); 91% success, 95% public",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Book Cliffs, South": {
+    "s": 3,
+    "why": "DWR avg age of harvested bucks 3.8 (3-yr; statewide ~3.6); 97% success",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Box Elder, Promontory": {
+    "s": 2,
+    "why": "DWR avg age of harvested bucks 2.9 (3-yr; statewide ~3.6); young bucks, 57% success, mostly private land",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Box Elder, West": {
+    "s": 2,
+    "why": "DWR avg age of harvested bucks 3.1 (3-yr; statewide ~3.6); young age class, 80% success, mixed private",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Diamond Mtn/bonanza": {
+    "s": 2,
+    "why": "DWR avg age of harvested bucks 3.5 (3-yr; statewide ~3.6); slightly below state avg, high permit numbers",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Fillmore, Oak Creek South": {
+    "s": 3,
+    "why": "DWR avg age of harvested bucks 4.5 (3-yr; statewide ~3.6); among oldest in state but 2025 fell to 3.7",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "La Sal, Potash/south Cisco": {
+    "s": 2,
+    "why": "DWR avg age of harvested bucks 3.3 (3-yr; statewide ~3.6); trending younger, 2.8 in 2025",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Mt Dutton/paunsaugunt": {
+    "s": 2,
+    "why": "DWR avg age of harvested bucks 3.1 (3-yr; statewide ~3.6); 2.3 in 2025, only 63% success",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Nine Mile, Anthro-myton Bench": {
+    "s": 2,
+    "why": "DWR avg age of harvested bucks 3.5 (3-yr; statewide ~3.6); 165 permits, opportunity-style unit",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Nine Mile, Range Creek": {
+    "s": 3,
+    "why": "DWR avg age of harvested bucks 4.6 (3-yr; statewide ~3.6); small sample (15-18 permits)",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "North Slope, Summit": {
+    "s": 3,
+    "why": "DWR avg age of harvested bucks 4.6 (3-yr; statewide ~3.6); small sample (17 permits), 2025 fell to 3.4",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "North Slope, Three Corners/west Daggett": {
+    "s": 2,
+    "why": "DWR avg age of harvested bucks 3.3 (3-yr; statewide ~3.6); 2.6 in 2025",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Panguitch Lake/zion, North": {
+    "s": 2,
+    "why": "DWR avg age of harvested bucks 2.3 (3-yr; statewide ~3.6); youngest age class in the state",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Pine Valley": {
+    "s": 2,
+    "why": "DWR avg age of harvested bucks 3.2 (3-yr; statewide ~3.6); 82% success",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "Vernal": {
+    "s": 3,
+    "why": "DWR avg age of harvested bucks 3.8 (3-yr; statewide ~3.6); but dropped to 2.9 in 2025 - borderline 2/3",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "West Desert, Rush Valley": {
+    "s": 2,
+    "why": "DWR avg age of harvested bucks 3.2 (3-yr; statewide ~3.6); under half the unit is public land",
+    "src": "https://wildlife.utah.gov/pdf/meetings/rac/table-2026-04-01-pronghorn-tables.pdf",
+    "basis": "unit",
+    "conf": "med"
+   }
+  }
+ },
+ "no_evidence": {
+  "E": [
+   "Morgan-south Rich"
+  ],
+  "D": [
+   "Henry Mtns, Little Rockies",
+   "La Sal, Castle Valley",
+   "La Sal, Moab Valley",
+   "San Juan, Mancos Mesa"
+  ]
+ },
+ "notes": "Elk: scored from DWR average age of harvested bulls (2023-25 3-yr avg), using the examples' standard (~9+ =5, ~7.5-8.9 =4, 5.5-7.4 =3). Age is a proxy for antler size, not a measurement. Morgan-South Rich elk: private-land any-bull area with only a 10-permit late LE hunt and no DWR age data - left unrated. Deer: DWR publishes buck:doe ratios and % of classified bucks >3 points, not antler size; general units given 2. Four new (2025-26) late-season LE deer hunts (Little Rockies, Mancos Mesa, Castle Valley, Moab Valley; 5-15 permits) have no harvest or quality data yet - unrated; Little Rockies sits inside the Henry Mtns unit but I found nothing showing it shares Henry Mtns buck quality. Dolores Triangle deer and Book Cliffs could be argued up to 4 on reputation, but I found no public size/age numbers, so they stay 3. Pronghorn: scored from DWR average age of harvested bucks; the already-rated 3s sit at 3.8-4.4, so units at >=3.8 got 3 and <=3.5 got 2. Age is a weak proxy for horn length; no Utah horn data found. Duplicates: 'Fillmore, Oak Creek Le' and 'Book Cliffs, Bitter Creek/east' are the same hunts as rated examples 'Fillmore, Oak Creek LE' and 'Book Cliffs, Bitter Creek East'. Sources I could not read: gohunt strategy articles (body not public) and Eastmans gave only letter grades with unlabeled columns, so neither was used for scores."
+}

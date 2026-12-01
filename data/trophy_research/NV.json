@@ -1,0 +1,1197 @@
+{
+ "state": "NV",
+ "ratings": {
+  "E": {
+   "064": {
+    "s": 3,
+    "why": "NDOW grp 062/064/066-068: 25-39% of bulls 50\"+ main beam 2013-17 (state ~30%), avg beam 45\"",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "066": {
+    "s": 3,
+    "why": "NDOW grp 062/064/066-068: 25-39% of bulls 50\"+ main beam 2013-17 (state ~30%), avg beam 45\"",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "067": {
+    "s": 3,
+    "why": "NDOW grp 062/064/066-068: 25-39% of bulls 50\"+ main beam 2013-17 (state ~30%), avg beam 45\"",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "068": {
+    "s": 3,
+    "why": "NDOW grp 062/064/066-068: 25-39% of bulls 50\"+ main beam 2013-17 (state ~30%), avg beam 45\"",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "071": {
+    "s": 3,
+    "why": "NDOW grp 061/071: 10-22% of bulls 50\"+ beam 2013-17 (below state ~30%), avg beam 42\"; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "073": {
+    "s": 3,
+    "why": "NDOW grp 072-074: 20-30% of bulls 50\"+ main beam 2013-17, avg beam 42\"; many bulls, average size",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "074": {
+    "s": 3,
+    "why": "NDOW grp 072-074: 20-30% of bulls 50\"+ main beam 2013-17, avg beam 42\"; many bulls, average size",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "075": {
+    "s": 2,
+    "why": "NDOW unit 075: 10-28% of bulls 50\"+ main beam 2013-17, avg beam 39\" (lowest in state)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "076": {
+    "s": 3,
+    "why": "NDOW grp 076/077/079/081: 17-33% of bulls 50\"+ main beam 2013-17, avg beam 42\"",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "077": {
+    "s": 3,
+    "why": "NDOW grp 076/077/079/081: 17-33% of bulls 50\"+ main beam 2013-17, avg beam 42\"",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "079": {
+    "s": 3,
+    "why": "NDOW grp 076/077/079/081: 17-33% of bulls 50\"+ main beam 2013-17, avg beam 42\"",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "078": {
+    "s": 4,
+    "why": "NDOW grp 078/104-109: 35-45% of bulls 50\"+ beam 2013-17, avg beam 48\" (top in NV); ~20 bulls/yr",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "105": {
+    "s": 4,
+    "why": "NDOW grp 078/104-109: 35-45% of bulls 50\"+ beam 2013-17, avg beam 48\" (top in NV); ~20 bulls/yr",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "106": {
+    "s": 4,
+    "why": "NDOW grp 078/104-109: 35-45% of bulls 50\"+ beam 2013-17, avg beam 48\" (top in NV); ~20 bulls/yr",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "107": {
+    "s": 4,
+    "why": "NDOW grp 078/104-109: 35-45% of bulls 50\"+ beam 2013-17, avg beam 48\" (top in NV); ~20 bulls/yr",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "109": {
+    "s": 4,
+    "why": "NDOW grp 078/104-109: 35-45% of bulls 50\"+ beam 2013-17, avg beam 48\" (top in NV); ~20 bulls/yr",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "North portion of 108": {
+    "s": 4,
+    "why": "NDOW grp 104/108/121: 29-42% of bulls 50\"+ main beam 2013-17, avg beam 46\", 74% 6pt+",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "South portion of 108": {
+    "s": 4,
+    "why": "NDOW grp 108/131/132: 16-70% of bulls 50\"+ beam 2013-17 (volatile, ~28 bulls/yr), avg beam 46\"",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "163": {
+    "s": 4,
+    "why": "NDOW grp 161-164/171-173: 32-44% of bulls 50\"+ beam in 4 of 5 yrs 2013-17, but 25% and 43\" avg in 2017",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "164": {
+    "s": 4,
+    "why": "NDOW grp 161-164/171-173: 32-44% of bulls 50\"+ beam in 4 of 5 yrs 2013-17, but 25% and 43\" avg in 2017",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "171": {
+    "s": 4,
+    "why": "NDOW grp 161-164/171-173: 32-44% of bulls 50\"+ beam in 4 of 5 yrs 2013-17, but 25% and 43\" avg in 2017",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "172": {
+    "s": 4,
+    "why": "NDOW grp 161-164/171-173: 32-44% of bulls 50\"+ beam in 4 of 5 yrs 2013-17, but 25% and 43\" avg in 2017",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "173": {
+    "s": 4,
+    "why": "NDOW grp 161-164/171-173: 32-44% of bulls 50\"+ beam in 4 of 5 yrs 2013-17, but 25% and 43\" avg in 2017",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   }
+  },
+  "D": {
+   "011": {
+    "s": 3,
+    "why": "NDOW grp 011-013: 38-47% of harvested bucks 4pt+ 2013-17 (state ~40%); matches rated 012/013",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "015": {
+    "s": 3,
+    "why": "NDOW unit 015: 33-58% of harvested bucks 4pt+ 2013-17 (state ~40%); small harvest",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "021": {
+    "s": 3,
+    "why": "NDOW unit 021: 43-65% of harvested bucks 4pt+ 2013-17 (above state ~40%); CA-line migratory herd",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "022": {
+    "s": 3,
+    "why": "NDOW unit 022: 42-57% of harvested bucks 4pt+ 2013-17 (above state ~40%)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "041": {
+    "s": 3,
+    "why": "NDOW grp 041/042: 27-55% of harvested bucks 4pt+ 2013-17 (avg ~44%, state ~40%); low-density desert",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "042": {
+    "s": 3,
+    "why": "NDOW grp 041/042: 27-55% of harvested bucks 4pt+ 2013-17 (avg ~44%, state ~40%); low-density desert",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "043": {
+    "s": 2,
+    "why": "NDOW grp 043-046: 31-35% of harvested bucks 4pt+ every year 2013-17, below state ~40%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "044": {
+    "s": 2,
+    "why": "NDOW grp 043-046: 31-35% of harvested bucks 4pt+ every year 2013-17, below state ~40%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "045": {
+    "s": 2,
+    "why": "NDOW grp 043-046: 31-35% of harvested bucks 4pt+ every year 2013-17, below state ~40%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "046": {
+    "s": 2,
+    "why": "NDOW grp 043-046: 31-35% of harvested bucks 4pt+ every year 2013-17, below state ~40%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "075": {
+    "s": 3,
+    "why": "NDOW grp 071-079/091: 33-54% of harvested bucks 4pt+ 2013-17, rising; late season runs higher",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "076": {
+    "s": 3,
+    "why": "NDOW grp 071-079/091: 33-54% of harvested bucks 4pt+ 2013-17, rising; late season runs higher",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "077": {
+    "s": 3,
+    "why": "NDOW grp 071-079/091: 33-54% of harvested bucks 4pt+ 2013-17, rising; late season runs higher",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "078": {
+    "s": 3,
+    "why": "NDOW grp 071-079/091: 33-54% of harvested bucks 4pt+ 2013-17, rising; late season runs higher",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "079": {
+    "s": 3,
+    "why": "NDOW grp 071-079/091: 33-54% of harvested bucks 4pt+ 2013-17, rising; late season runs higher",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "091": {
+    "s": 3,
+    "why": "NDOW grp 071-079/091: 33-54% of harvested bucks 4pt+ 2013-17, rising; late season runs higher",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "081": {
+    "s": 4,
+    "why": "NDOW unit 081: 71-88% of harvested bucks 4pt+ every year 2013-17, highest in NV; late migration hunt, few tags",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "103": {
+    "s": 2,
+    "why": "NDOW grp 101-108 (Rubies area): 27-37% of harvested bucks 4pt+ 2013-17; high-quota opportunity herd",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "104": {
+    "s": 2,
+    "why": "NDOW grp 101-108 (Rubies area): 27-37% of harvested bucks 4pt+ 2013-17; high-quota opportunity herd",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "105": {
+    "s": 2,
+    "why": "NDOW grp 101-108 (Rubies area): 27-37% of harvested bucks 4pt+ 2013-17; high-quota opportunity herd",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "106": {
+    "s": 2,
+    "why": "NDOW grp 101-108 (Rubies area): 27-37% of harvested bucks 4pt+ 2013-17; high-quota opportunity herd",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "107": {
+    "s": 2,
+    "why": "NDOW grp 101-108 (Rubies area): 27-37% of harvested bucks 4pt+ 2013-17; high-quota opportunity herd",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "108": {
+    "s": 2,
+    "why": "NDOW grp 101-108 (Rubies area): 27-37% of harvested bucks 4pt+ 2013-17; high-quota opportunity herd",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "109": {
+    "s": 2,
+    "why": "Applied NDOW 101-108/109 area figure: 27-37% of harvested bucks 4pt+ 2013-17; 109 not listed separately",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "112": {
+    "s": 2,
+    "why": "NDOW grp 111-113: 25-34% of harvested bucks 4pt+ 2013-17, below state ~40%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "113": {
+    "s": 2,
+    "why": "NDOW grp 111-113: 25-34% of harvested bucks 4pt+ 2013-17, below state ~40%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "115": {
+    "s": 3,
+    "why": "NDOW grp 114/115: 41-55% of harvested bucks 4pt+ 2013-17 and rising (state ~40%)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "121": {
+    "s": 2,
+    "why": "NDOW unit 121: 31-36% of harvested bucks 4pt+ every year 2013-17, below state ~40%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "132": {
+    "s": 3,
+    "why": "NDOW grp 131-134: 42-51% of harvested bucks 4pt+ 2013-17 (at/above state ~40%)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "133": {
+    "s": 3,
+    "why": "NDOW grp 131-134: 42-51% of harvested bucks 4pt+ 2013-17 (at/above state ~40%)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "134": {
+    "s": 3,
+    "why": "NDOW grp 131-134: 42-51% of harvested bucks 4pt+ 2013-17 (at/above state ~40%)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "142": {
+    "s": 2,
+    "why": "NDOW grp 141-145: 23-33% of harvested bucks 4pt+ 2013-17, well below state ~40%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "143": {
+    "s": 2,
+    "why": "NDOW grp 141-145: 23-33% of harvested bucks 4pt+ 2013-17, well below state ~40%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "144": {
+    "s": 2,
+    "why": "NDOW grp 141-145: 23-33% of harvested bucks 4pt+ 2013-17, well below state ~40%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "145": {
+    "s": 2,
+    "why": "NDOW grp 141-145: 23-33% of harvested bucks 4pt+ 2013-17, well below state ~40%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "151": {
+    "s": 2,
+    "why": "NDOW grp 151/152/154/155: 28-41% of harvested bucks 4pt+ 2013-17 (avg ~35%); 33 bucks:100 does",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "152": {
+    "s": 2,
+    "why": "NDOW grp 151/152/154/155: 28-41% of harvested bucks 4pt+ 2013-17 (avg ~35%); 33 bucks:100 does",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "154": {
+    "s": 2,
+    "why": "NDOW grp 151/152/154/155: 28-41% of harvested bucks 4pt+ 2013-17 (avg ~35%); 33 bucks:100 does",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "155": {
+    "s": 2,
+    "why": "NDOW grp 151/152/154/155: 28-41% of harvested bucks 4pt+ 2013-17 (avg ~35%); 33 bucks:100 does",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "153": {
+    "s": 2,
+    "why": "Not in NDOW 2017 deer group; applied adjacent 151-155 figure (28-41% 4pt+). Thin",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "156": {
+    "s": 2,
+    "why": "Not in NDOW 2017 deer group; applied adjacent 151-155 figure (28-41% 4pt+). Thin",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "173": {
+    "s": 2,
+    "why": "NDOW grp 171-173: 25-33% of harvested bucks 4pt+ 2013-17, below state ~40%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "182": {
+    "s": 3,
+    "why": "NDOW grp 181-184: 32-41% of harvested bucks 4pt+ 2013-17 (avg ~37%); borderline 2/3, sparse herd",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "183": {
+    "s": 3,
+    "why": "NDOW grp 181-184: 32-41% of harvested bucks 4pt+ 2013-17 (avg ~37%); borderline 2/3, sparse herd",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "184": {
+    "s": 3,
+    "why": "NDOW grp 181-184: 32-41% of harvested bucks 4pt+ 2013-17 (avg ~37%); borderline 2/3, sparse herd",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "194": {
+    "s": 4,
+    "why": "NDOW grp 194/196 (Carson Range): 60-74% of harvested bucks 4pt+ every year 2013-17; much private/urban edge",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "196": {
+    "s": 4,
+    "why": "NDOW grp 194/196 (Carson Range): 60-74% of harvested bucks 4pt+ every year 2013-17; much private/urban edge",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "195": {
+    "s": 3,
+    "why": "NDOW unit 195: 25-74% of harvested bucks 4pt+ 2013-17, very erratic on a tiny harvest",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "unit",
+    "conf": "low"
+   },
+   "202": {
+    "s": 2,
+    "why": "NDOW grp 202/205-208: 4pt+ share fell from 46-49% to 28-29% in 2015-17; no surveys flown",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "205": {
+    "s": 2,
+    "why": "NDOW grp 202/205-208: 4pt+ share fell from 46-49% to 28-29% in 2015-17; no surveys flown",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "206": {
+    "s": 2,
+    "why": "NDOW grp 202/205-208: 4pt+ share fell from 46-49% to 28-29% in 2015-17; no surveys flown",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "207": {
+    "s": 2,
+    "why": "NDOW grp 202/205-208: 4pt+ share fell from 46-49% to 28-29% in 2015-17; no surveys flown",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "208": {
+    "s": 2,
+    "why": "NDOW grp 202/205-208: 4pt+ share fell from 46-49% to 28-29% in 2015-17; no surveys flown",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "204": {
+    "s": 2,
+    "why": "NDOW grp 201/204: 19-33% of harvested bucks 4pt+ 2013-17, lowest tier in NV",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "203": {
+    "s": 2,
+    "why": "NDOW unit 203: 4pt+ share slid 42% to 29-33% over 2013-17; valley-farm deer, 45% success",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "211": {
+    "s": 3,
+    "why": "NDOW grp 211/212: 28-55% of harvested bucks 4pt+ 2013-17, erratic on a very small harvest",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "212": {
+    "s": 3,
+    "why": "NDOW grp 211/212: 28-55% of harvested bucks 4pt+ 2013-17, erratic on a very small harvest",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "213": {
+    "s": 3,
+    "why": "Not in NDOW 2017 deer group; applied adjacent 211/212 figure (28-55% 4pt+, tiny harvest). Thin",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "243": {
+    "s": 4,
+    "why": "NDOW grp 241-245: 62-75% of harvested bucks 4pt+ every year 2013-17 (state ~40%); 47 bucks:100 does",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "244": {
+    "s": 4,
+    "why": "NDOW grp 241-245: 62-75% of harvested bucks 4pt+ every year 2013-17 (state ~40%); 47 bucks:100 does",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "245": {
+    "s": 4,
+    "why": "NDOW grp 241-245: 62-75% of harvested bucks 4pt+ every year 2013-17 (state ~40%); 47 bucks:100 does",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "251": {
+    "s": 3,
+    "why": "NDOW grp 251-253: 41-81% 4pt+ 2013-17 but a handful of tags; could be 4, numbers too small to trust",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "252": {
+    "s": 3,
+    "why": "NDOW grp 251-253: 41-81% 4pt+ 2013-17 but a handful of tags; could be 4, numbers too small to trust",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "253": {
+    "s": 3,
+    "why": "NDOW grp 251-253: 41-81% 4pt+ 2013-17 but a handful of tags; could be 4, numbers too small to trust",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "254": {
+    "s": 3,
+    "why": "Not in NDOW 2017 deer group; applied adjacent 251-253 figure (41-81% 4pt+, handful of tags). Thin",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "262": {
+    "s": 2,
+    "why": "NDOW grp 261-268: 27-57% 4pt+ 2013-17 on a tiny harvest; sparse southern desert herd, no surveys; conservative",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "263": {
+    "s": 2,
+    "why": "NDOW grp 261-268: 27-57% 4pt+ 2013-17 on a tiny harvest; sparse southern desert herd, no surveys; conservative",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "264": {
+    "s": 2,
+    "why": "NDOW grp 261-268: 27-57% 4pt+ 2013-17 on a tiny harvest; sparse southern desert herd, no surveys; conservative",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "265": {
+    "s": 2,
+    "why": "NDOW grp 261-268: 27-57% 4pt+ 2013-17 on a tiny harvest; sparse southern desert herd, no surveys; conservative",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "266": {
+    "s": 2,
+    "why": "NDOW grp 261-268: 27-57% 4pt+ 2013-17 on a tiny harvest; sparse southern desert herd, no surveys; conservative",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "267": {
+    "s": 2,
+    "why": "NDOW grp 261-268: 27-57% 4pt+ 2013-17 on a tiny harvest; sparse southern desert herd, no surveys; conservative",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "268": {
+    "s": 2,
+    "why": "NDOW grp 261-268: 27-57% 4pt+ 2013-17 on a tiny harvest; sparse southern desert herd, no surveys; conservative",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "271": {
+    "s": 3,
+    "why": "NDOW grp 271/272: 45-65% of harvested bucks 4pt+ 2013-17 but a tiny harvest; no surveys",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "272": {
+    "s": 3,
+    "why": "NDOW grp 271/272: 45-65% of harvested bucks 4pt+ 2013-17 but a tiny harvest; no surveys",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   }
+  },
+  "C": {},
+  "P": {
+   "011": {
+    "s": 3,
+    "why": "NDOW unit 011: 22-31% of bucks 15\"+ horns 2013-17, right at state avg (~28%)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "013": {
+    "s": 3,
+    "why": "NDOW grp 012-014: 15-36% of bucks 15\"+ horns 2013-17 (state ~28%); matches rated 012",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "015": {
+    "s": 3,
+    "why": "NDOW unit 015: 10-28% of bucks 15\"+ horns 2013-17, a bit under state avg (~28%); low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "021": {
+    "s": 4,
+    "why": "NDOW grp 021/022: 32-55% of bucks 15\"+ horns 2013-17 (52% in 2017, state 28%); second best in NV",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "022": {
+    "s": 4,
+    "why": "NDOW grp 021/022: 32-55% of bucks 15\"+ horns 2013-17 (52% in 2017, state 28%); second best in NV",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "041": {
+    "s": 3,
+    "why": "NDOW grp 041/042: 26-41% of bucks 15\"+ horns 2013-17 (state ~28%)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "042": {
+    "s": 3,
+    "why": "NDOW grp 041/042: 26-41% of bucks 15\"+ horns 2013-17 (state ~28%)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "043": {
+    "s": 3,
+    "why": "NDOW grp 043-046: 25-28% of bucks 15\"+ horns in 2017, at state avg; earlier years unreadable",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "044": {
+    "s": 3,
+    "why": "NDOW grp 043-046: 25-28% of bucks 15\"+ horns in 2017, at state avg; earlier years unreadable",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "045": {
+    "s": 3,
+    "why": "NDOW grp 043-046: 25-28% of bucks 15\"+ horns in 2017, at state avg; earlier years unreadable",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "046": {
+    "s": 3,
+    "why": "NDOW grp 043-046: 25-28% of bucks 15\"+ horns in 2017, at state avg; earlier years unreadable",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "064": {
+    "s": 3,
+    "why": "NDOW grp 061/062/064/071/073: 23-39% of bucks 15\"+ horns 2013-17 (state ~28%)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "073": {
+    "s": 3,
+    "why": "NDOW grp 061/062/064/071/073: 23-39% of bucks 15\"+ horns 2013-17 (state ~28%)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "065": {
+    "s": 3,
+    "why": "NDOW grp 065/142/144: 32-42% of bucks 15\"+ horns 2013-17, steadily above state ~28%; high-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "142": {
+    "s": 3,
+    "why": "NDOW grp 065/142/144: 32-42% of bucks 15\"+ horns 2013-17, steadily above state ~28%; high-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Portion of 144 in Eureka Co.": {
+    "s": 3,
+    "why": "NDOW grp 065/142/144: 32-42% of bucks 15\"+ horns 2013-17, steadily above state ~28%; high-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "066": {
+    "s": 3,
+    "why": "NDOW unit 066: 28-58% of bucks 15\"+ horns 2013-17 (avg ~43%) but fell to 28% in 2017; high-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "unit",
+    "conf": "med"
+   },
+   "067": {
+    "s": 3,
+    "why": "NDOW grp 067/068: 24-44% of bucks 15\"+ horns 2013-17, 40%+ in 2016-17 (state ~28%); high-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "068": {
+    "s": 3,
+    "why": "NDOW grp 067/068: 24-44% of bucks 15\"+ horns 2013-17, 40%+ in 2016-17 (state ~28%); high-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "074": {
+    "s": 3,
+    "why": "NDOW grp 072/074/075: 26-37% of bucks 15\"+ horns 2013-17 (state ~28%)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "075": {
+    "s": 3,
+    "why": "NDOW grp 072/074/075: 26-37% of bucks 15\"+ horns 2013-17 (state ~28%)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "076": {
+    "s": 4,
+    "why": "NDOW grp 076/077/079/081/091: 50-60% of bucks 15\"+ horns every year 2013-17 (state ~28%); best in NV",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "077": {
+    "s": 4,
+    "why": "NDOW grp 076/077/079/081/091: 50-60% of bucks 15\"+ horns every year 2013-17 (state ~28%); best in NV",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "079": {
+    "s": 4,
+    "why": "NDOW grp 076/077/079/081/091: 50-60% of bucks 15\"+ horns every year 2013-17 (state ~28%); best in NV",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "091": {
+    "s": 4,
+    "why": "NDOW grp 076/077/079/081/091: 50-60% of bucks 15\"+ horns every year 2013-17 (state ~28%); best in NV",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "078": {
+    "s": 3,
+    "why": "NDOW grp 078/105-107/121: 8-27% of bucks 15\"+ horns 2013-17, below state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "105": {
+    "s": 3,
+    "why": "NDOW grp 078/105-107/121: 8-27% of bucks 15\"+ horns 2013-17, below state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "106": {
+    "s": 3,
+    "why": "NDOW grp 078/105-107/121: 8-27% of bucks 15\"+ horns 2013-17, below state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "107": {
+    "s": 3,
+    "why": "NDOW grp 078/105-107/121: 8-27% of bucks 15\"+ horns 2013-17, below state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "121": {
+    "s": 3,
+    "why": "NDOW grp 078/105-107/121: 8-27% of bucks 15\"+ horns 2013-17, below state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "102": {
+    "s": 3,
+    "why": "NDOW grp 101-104/108/109/144: 25-45% of bucks 15\"+ horns 2013-17 (42% in 2017); high-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "103": {
+    "s": 3,
+    "why": "NDOW grp 101-104/108/109/144: 25-45% of bucks 15\"+ horns 2013-17 (42% in 2017); high-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "104": {
+    "s": 3,
+    "why": "NDOW grp 101-104/108/109/144: 25-45% of bucks 15\"+ horns 2013-17 (42% in 2017); high-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "108": {
+    "s": 3,
+    "why": "NDOW grp 101-104/108/109/144: 25-45% of bucks 15\"+ horns 2013-17 (42% in 2017); high-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "109": {
+    "s": 3,
+    "why": "NDOW grp 101-104/108/109/144: 25-45% of bucks 15\"+ horns 2013-17 (42% in 2017); high-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "Portion of 144 in White Pine Co.": {
+    "s": 3,
+    "why": "NDOW grp 101-104/108/109/144: 25-45% of bucks 15\"+ horns 2013-17 (42% in 2017); high-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "112": {
+    "s": 2,
+    "why": "NDOW grp 111-114: only 8-17% of bucks 15\"+ horns 2013-17, about half the state avg",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "113": {
+    "s": 2,
+    "why": "NDOW grp 111-114: only 8-17% of bucks 15\"+ horns 2013-17, about half the state avg",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "114": {
+    "s": 2,
+    "why": "NDOW grp 111-114: only 8-17% of bucks 15\"+ horns 2013-17, about half the state avg",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "115": {
+    "s": 3,
+    "why": "NDOW grp 115/231/242: 20-30% of bucks 15\"+ horns 2013-17, near state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "231": {
+    "s": 3,
+    "why": "NDOW grp 115/231/242: 20-30% of bucks 15\"+ horns 2013-17, near state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "242": {
+    "s": 3,
+    "why": "NDOW grp 115/231/242: 20-30% of bucks 15\"+ horns 2013-17, near state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "132": {
+    "s": 3,
+    "why": "NDOW grp 132-134/245: 36-40% of bucks 15\"+ horns 2013-16, dropped to 24% in 2017",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "133": {
+    "s": 3,
+    "why": "NDOW grp 132-134/245: 36-40% of bucks 15\"+ horns 2013-16, dropped to 24% in 2017",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "134": {
+    "s": 3,
+    "why": "NDOW grp 132-134/245: 36-40% of bucks 15\"+ horns 2013-16, dropped to 24% in 2017",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "245": {
+    "s": 3,
+    "why": "NDOW grp 132-134/245: 36-40% of bucks 15\"+ horns 2013-16, dropped to 24% in 2017",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "143": {
+    "s": 3,
+    "why": "NDOW grp 141/143/151-156: 17-28% of bucks 15\"+ horns 2013-17, at/below state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "152": {
+    "s": 3,
+    "why": "NDOW grp 141/143/151-156: 17-28% of bucks 15\"+ horns 2013-17, at/below state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "153": {
+    "s": 3,
+    "why": "NDOW grp 141/143/151-156: 17-28% of bucks 15\"+ horns 2013-17, at/below state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "154": {
+    "s": 3,
+    "why": "NDOW grp 141/143/151-156: 17-28% of bucks 15\"+ horns 2013-17, at/below state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "155": {
+    "s": 3,
+    "why": "NDOW grp 141/143/151-156: 17-28% of bucks 15\"+ horns 2013-17, at/below state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "156": {
+    "s": 3,
+    "why": "NDOW grp 141/143/151-156: 17-28% of bucks 15\"+ horns 2013-17, at/below state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "145": {
+    "s": 3,
+    "why": "NDOW grp 131/145/163/164: 27-38% of bucks 15\"+ horns 2013-17, slightly above state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "163": {
+    "s": 3,
+    "why": "NDOW grp 131/145/163/164: 27-38% of bucks 15\"+ horns 2013-17, slightly above state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "164": {
+    "s": 3,
+    "why": "NDOW grp 131/145/163/164: 27-38% of bucks 15\"+ horns 2013-17, slightly above state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "162": {
+    "s": 3,
+    "why": "NDOW grp 161/162: 20-41% of bucks 15\"+ horns 2013-17 (state ~28%)",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "171": {
+    "s": 2,
+    "why": "NDOW grp 171-173: 12-27% of bucks 15\"+ horns 2013-17, 12-14% in 2017; 19 bucks:100 does",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "172": {
+    "s": 2,
+    "why": "NDOW grp 171-173: 12-27% of bucks 15\"+ horns 2013-17, 12-14% in 2017; 19 bucks:100 does",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "173": {
+    "s": 2,
+    "why": "NDOW grp 171-173: 12-27% of bucks 15\"+ horns 2013-17, 12-14% in 2017; 19 bucks:100 does",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "182": {
+    "s": 3,
+    "why": "NDOW grp 181-184: 19-27% of bucks 15\"+ horns 2013-17, just under state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "183": {
+    "s": 3,
+    "why": "NDOW grp 181-184: 19-27% of bucks 15\"+ horns 2013-17, just under state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "184": {
+    "s": 3,
+    "why": "NDOW grp 181-184: 19-27% of bucks 15\"+ horns 2013-17, just under state ~28%; low-end 3",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "204": {
+    "s": 3,
+    "why": "NDOW grp 202/204: 0-40% of bucks 15\"+ horns 2013-17 on a handful of tags; numbers too small to trust",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "low"
+   },
+   "205": {
+    "s": 2,
+    "why": "NDOW grp 205-208: 8-25% of bucks 15\"+ horns 2013-17 (avg ~18%), below state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "206": {
+    "s": 2,
+    "why": "NDOW grp 205-208: 8-25% of bucks 15\"+ horns 2013-17 (avg ~18%), below state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "207": {
+    "s": 2,
+    "why": "NDOW grp 205-208: 8-25% of bucks 15\"+ horns 2013-17 (avg ~18%), below state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "208": {
+    "s": 2,
+    "why": "NDOW grp 205-208: 8-25% of bucks 15\"+ horns 2013-17 (avg ~18%), below state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "221": {
+    "s": 3,
+    "why": "NDOW grp 221-223/241: 14-33% of bucks 15\"+ horns 2013-17, near state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "222": {
+    "s": 3,
+    "why": "NDOW grp 221-223/241: 14-33% of bucks 15\"+ horns 2013-17, near state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "223": {
+    "s": 3,
+    "why": "NDOW grp 221-223/241: 14-33% of bucks 15\"+ horns 2013-17, near state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "241": {
+    "s": 3,
+    "why": "NDOW grp 221-223/241: 14-33% of bucks 15\"+ horns 2013-17, near state ~28%",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "region",
+    "conf": "med"
+   },
+   "251": {
+    "s": 4,
+    "why": "NDOW unit 251: 33-74% of bucks 15\"+ horns 2013-17 (avg ~51%) on few tags; fell to 33% in 2017",
+    "src": "https://www.washoecounty.gov/csd/all_boards_committees/nv_wildlife_commissioners/2018/Files/04-26-2018/2018%20Big%20Game%20Status%20Book.pdf",
+    "basis": "unit",
+    "conf": "low"
+   }
+  }
+ },
+ "no_evidence": {},
+ "notes": "All NV scores come from NDOW's 2018 Big Game Status book (2017 harvest plus 2013-17 trend tables) - the newest edition I could open; NDOW's 2024 hunt-statistics PDFs for elk/deer/pronghorn were not reachable. The data are 8+ years old: herds changed after the 2018-23 drought and winters, and NDOW has since regrouped some units, so recheck before spending points. NDOW reports by unit group, so nearly all ratings are basis=region. Metrics are proxies, not B&C scores: elk = % of bulls with 50in+ main beam and avg beam; deer = % of harvested bucks 4pt+; pronghorn = % of bucks with 15in+ horns. Rules used - elk: avg beam 46in+ and ~35%+ 50in beams =4, state-average groups =3, unit 075 =2. Deer: <36% 4pt+ =2, 36-59% =3, 60%+ sustained =4. Pronghorn: <20% 15in+ =2, 20-44% =3, 45%+ =4. Deer units 109, 153, 156, 213, 254 were not in NDOW's 2017 deer groups; they carry the adjacent group's figure at low confidence. Small-quota groups (195, 211-212, 251-254, 261-272, pronghorn 204/251) swing wildly year to year. Calibration disagreements with examples: elk 231 and 221-223 are rated 5, but NDOW shows them (30-47% 50in+, avg beam 45-46in) level with 111-115 and 104-109, which I rated 4 - so either those 5s are a tier high or my 4s are a tier low on your standard. Pronghorn 031 is rated 4, but NDOW shows only 18-27% 15in+ there, below the state average (a 3 by the data, like 032/034/035). Deer 033 at 4 has a 33-63% 4pt+ share (avg ~44%), which is a 3 by the rule that puts 065 (51-66%) at 3."
+}

@@ -1,0 +1,140 @@
+URL: https://wgfd.wyo.gov/media/34074/download
+FINAL: https://wgfd.wyo.gov/media/34074/download
+TYPE: application/pdf
+DISPOSITION: attachment; filename=Jackson_2025_JCR_FINAL.pdf
+BYTES: 6126061
+
+PDF PAGES: 70
+
+
+----- PAGE 1 TEXT -----
+TABLE OF CONTENTS
+Herd Name Herd Number Hunt Areas Page
+Deer
+Targhee MD101 149 1
+Wyoming Range MD131 134-135, 143-145 4
+Elk
+Targhee EL101 73 19
+Jackson EL102 70-72, 75, 77-83 22
+Fall Creek EL103 84-85 32
+Afton EL105 88-91 38
+Moose
+Targhee MO101 16, 37 45
+Jackson MO103 7, 14-15, 17-19, 28, 32 48
+Bighorn Sheep
+Targhee BS106 6 52
+Jackson BS107 7 55
+Mountain Goat
+Palisades MG101 2 60
+Wild Bison
+Jackson BI101 2 63
+Appendix A- Bighorn Sheep Nutrition-Disease Project 66
+Acknowledgement
+The data contained in these reports were collected by the combined efforts of Pinedale, Jackson, and
+Green River Region Wildlife Division Personnel, including Wildlife Biologists, Disease Biologists, Game
+Wardens, Wildlife Management Coordinators, Regional Supervisors, Terrestrial Habitat Biologists,
+Wildlife Technicians, Science Research and Analytical Support team Biologists, and other Department
+personnel and volunteers. The authors express their sincere appreciation to all those who assisted with
+data collection, analysis, and reporting of this data.
+
+----- PAGE 2 TEXT -----
+2025 - JCR Evaluation Form
+SPECIES: Mule Deer PERIOD: 6/1/2025 - 5/31/2026
+HERD: MD101 - TARGHEE
+HUNT AREAS: 149 PREPARED BY: ALYSON COURTEMANCH
+2020 - 2024 Average 2025 2026 Proposed
+Hunter Satisfaction Percent 61% 64% 65%
+Landowner Satisfaction Percent n/a n/a n/a
+Harvest: 21 13 20
+Hunters: 86 61 80
+Hunter Success: 24% 21% 25 %
+Active Licenses: 86 61 80
+Active License Success: 24% 21% 25 %
+Recreation Days: 365 375 350
+Days Per Animal: 17.4 28.8 17.5
+Males per 100 Females: 0 0
+Juveniles per 100 Females 0 0
+Satisfaction Based Objective 60%
+Management Strategy: Recreational
+Percent population is above (+) or (-) objective: N/A%
+Number of years population has been + or - objective in recent trend: 1
+1
+
+----- PAGE 3 TEXT -----
+2026 Hunting Seasons
+Targhee Mule Deer (MD101)
+Hunt Archery Dates Season Dates
+Area Type Opens Closes Opens Closes Quota Limitations
+149 Gen Sep. 1 Sep. 14 Sep. 15 Oct. 2 Antlered mule deer four (4)
+points or more on either
+antler or any white-tailed
+deer
+149 3 Sep. 1 Sep. 14 Sep. 15 Nov. 30 25 Any white-tailed deer
+149 8 Sep. 1 Sep. 14 Sep. 15 Nov. 30 25 Doe or fawn white-tailed
+deer
+2026 Regional H Non-Resident Quota: 350 licenses
+2025 Hunter Satisfaction: 64% Satisfied, 27% Neutral, 9% Dissatisfied
+2026 Management Summary
+Hunting Season Evaluation
+This herd is managed with a hunter satisfaction objective (60%) instead of a trend count or
+population model because the majority of deer migrate to winter ranges in Idaho. Hunter
+satisfaction was 64% in 2025. Hunter satisfaction was below objective in 2023 and 2024, which is
+likely due to the severe winter conditions in 2022/2023 and associated population decline. The
+deer population has started to recover, which explains the higher satisfaction in 2025. Hunting
+opportunity in this herd unit is limited due to few access points to public lands, steep terrain, and
+fall migration of mule deer to Idaho. A total of 61 active hunters harvested 13 mule deer in the
+herd unit in 2025.
+This mule deer herd is recovering from the severe winter in 2022/2023, similar to other herds in
+Region H. In 2026, the season length was extended by 2 days to close October 2. There are no
+other changes to the antler point restriction or the non-resident license quota for 2026. These will
+be evaluated again for the 2027 season.
+Ten white-tailed deer were harvested in 2025. Hunter satisfaction for Type 3 and Type 8 white-
+tailed deer licenses was 74%. Keeping white-tailed deer numbers low in this area is a priority for
+managers. There are no changes to white-tailed deer licenses in 2026.
+Management Objective Review
+The objective and management strategy for the Targhee Mule Deer Herd was last evaluated in and
+approved in 2024, and will be reviewed again in 2029.
+Chronic Wasting Disease Monitoring and Management
+The Targhee Mule Deer Herd has limited CWD prevalence data available, and no CWD
+management actions have occurred. The annual and five-year average CWD prevalence estimates,
+sample sizes, confidence intervals, and percent of harvest sampled for CWD are presented below
+2
+
+----- PAGE 70 TEXT -----
+Upcoming work.
+Bighorn sheep undergo seasonal shifts in fat we aim to reveal how winter environments
+reserves driven by changing food resources and influence disease vulnerability, overall health,
+environmental conditions. Building on our and resilience of both individual bighorn sheep
+previous work examining how summer-range and their populations.
+habitat influences fat reserves, we now turn to
+the winter period, where far less is known about
+how forage, varying environmental conditions,
+and differences in winter ranges affect pathogen
+prevalence, fat reserves, and ultimately survival
+during this harsh time of year. To tackle this gap
+in knowledge, we are studying what food
+resources are available to sheep and how sheep
+use those resources over winter, coupled with
+how bighorn sheep navigate fine-scale habitat
+features such as snow depth. By examining fine-
+scale habitat features,
+Project leads
+This project is led by master’s
+student Jack Gavin (left) and
+master’s student Ty Hults (right).
+Partners and collaborators
+The Bighorn Sheep Nutrition Disease Project benefits from being highly collaborative in development,
+operations, and funding. We are fortunate to partner with the Wyoming Game and Fish Department, the
+Wyoming State Veterinary Laboratory, the US Fish and Wildlife Service, and the Shoshone and Arapaho
+Fish and Games, collaborations through which we can pull expertise from managers, disease specialists,
+and ecologists. Funds have been provided by the Wyoming Game and Fish Department, Wyoming Game
+and Fish Commission, Wyoming Wildlife and Natural Resource Trust, National Wild Sheep Foundation,
+Wyoming Wild Sheep Foundation, Wyoming Governor’s Big Game License Coalition, Bureau of Land
+Management, Wyoming Animal Damage Management Board, Wyoming Wildlife Livestock Disease
+Research Partnership, Teton Conservation District, and Bowhunters of Wyoming Inc. Special thanks to
+the Wyoming Game and Fish Department, United States Forest Service, Wyoming State Veterinary Lab,
+Bureau of Land Management, National Elk Refuge, Pinto Ranch, Steve Kilpatrick, Sara Bridge, Steve
+and Kara Losik, and Des Brunette for assistance with logistics, lab analyses, field housing, and fieldwork.
+25
+Wagler
+69

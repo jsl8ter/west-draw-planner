@@ -1,0 +1,96 @@
+URL: https://wgfd.wyo.gov/media/34075/download
+FINAL: https://wgfd.wyo.gov/media/34075/download
+TYPE: application/pdf
+DISPOSITION: attachment; filename=Lander_Region_2025_JCR_FINAL.pdf
+BYTES: 4016091
+
+PDF PAGES: 126
+
+
+----- PAGE 1 TEXT -----
+TABLE OF CONTENTS…………………………………………… i
+PRONGHORN
+Red Desert (PR615) - Areas 60, 61, & 64……………………………. 1
+Iron Springs (PR630) - Areas 52, 56, & 108…………………………. 6
+Wind River (PR631) - Area 84……………………………………….. 13
+Beaver Rim (PR632) - Areas 65, 66, 67, 68, 69, 74, & 106………….. 17
+Badwater (PR634) - Area 75………………………………………….. 22
+Project (PR635) - Areas 97 & 117……………………………………. 26
+North Ferris (PR636) - Area 63………………………………………. 30
+South Ferris (PR637) - Area 62………………………………………. 34
+MULE DEER
+Dubois (MD642) - Areas 128 & 156……………………….………... 38
+Project (MD643) - Areas 157, 170, & 171…………………………… 44
+South Wind River (MD644) - Areas 92, 94, & 160………………….. 50
+Sweetwater (MD646) - Areas 96 & 97………………………………. 60
+Ferris (MD647) - Area 87……………………………………………. 70
+Beaver Rim (MD648) - Area 90……………………………………... 76
+Chain Lakes (MD650) - Area 98…………………………………….. 80
+ELK
+Wiggins Fork (EL635) - Areas 67, 68, & 69………………………… 83
+South Wind River (EL637) - Areas 25, 27, 28, & 99…....................... 87
+Green Mountain (EL638) - Areas 24 & 128…………………………. 93
+Ferris (EL639) - Areas 22 & 111…………………………………….. 97
+Shamrock (EL643) - Area 118……………………………………….. 103
+MOOSE
+Lander (MO620) - Areas 2, 30, & 39………………………………… 107
+Dubois (MO621) - Area 6……………………………………………. 111
+BIGHORN SHEEP
+Whiskey Mountain (BS609) - Areas 8, 9, 10, & 23………………….. 114
+Ferris/Seminoe (BS615) – Area 17…………………………………… 119
+i
+
+----- PAGE 2 TEXT -----
+2025 - JCR Evaluation Form
+SPECIES: Pronghorn PERIOD: 6/1/2025 - 5/31/2026
+HERD: PR615 - RED DESERT
+HUNT AREAS: 60-61, 64 PREPARED BY: ASHLEY UMPHLETT
+2020 - 2024 2025 2026 Proposed
+Average
+Population: 8,176 8,502 8,411
+Harvest: 242 229 307
+Hunters: 302 260 370
+Hunter Success: 80% 88% 83%
+Active Licenses: 302 260 370
+Active License Success: 80% 88% 83%
+Recreation Days: 1,039 1,025 1,350
+Days Per Animal: 4.3 4.5 4.4
+Males per 100 Females 58 64
+Juveniles per 100 Females 54 58
+Population Objective (± 20%): 15000 (12000 - 18000)
+Management Strategy: Special
+Percent population is above (+) or below (-) objective: -43.3%
+Number of years population has been + or - objective in recent trend: 8
+Model Date: 02/20/2026
+Proposed harvest rates (percent of pre-season estimate for each sex/age group):
+JCR Year Proposed
+Females ≥ 1 year old: 0% 0%
+Males ≥ 1 year old: 9% 12%
+Proposed change in post-season population: 7% -1%
+1
+
+----- PAGE 3 TEXT -----
+2
+
+----- PAGE 126 TEXT -----
+dependent on weather and helicopter / crew availability. GPS data will be used to monitor movements
+to ensure that sheep do not wander outside of the herd unit and risk contraction and transmission of
+pathogens known to cause diseases, as well as to evaluate distribution and habitat utilization of bighorn
+sheep across the herd. Managers hope to continue monitoring efforts into the future, with funding
+requests submitted to maintain current monitoring levels into 2027 and beyond.
+Additionally, managers are in the process of securing funding to accomplish a focused aerial survey
+effort using established sightability-correction methods to assess current population size, herd
+composition, and potential changes in sub-herd distribution. Sightability models offer managers the
+ability to utilize statistical models to correct for animals missed during aerial counts, allowing for more
+accurate wildlife population estimates. Following the 2025-26 capture season, approximately 20% of
+the Ferris-Seminoe population will be monitored using GPS transmitters. As a result of these ongoing
+monitoring efforts, WGFD wildlife managers and members of the Science, Research, and Analytical
+Support Unit have recognized the unique opportunity to develop a sightability model specific to
+Wyoming bighorn sheep and their habitats. Conducting sightability trials utilizing the collars deployed
+in the Ferris-Seminoe herd would either confirm the validity of using existing models in Wyoming
+herds, or provide a more applicable alternative to assess population abundance and density. This project
+will provide updated and more reliable population estimates for the Ferris-Seminoe bighorn sheep herd,
+ensuring that management decisions (such as those related to license allocation strategies or wandering
+movements) are based on the best available data. Managers will attempt to conduct the sightability
+survey and trials in summer 2026.
+125

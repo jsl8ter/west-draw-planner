@@ -1,0 +1,74 @@
+URL: https://wgfd.wyo.gov/media/34076/download
+FINAL: https://wgfd.wyo.gov/media/34076/download
+TYPE: application/pdf
+DISPOSITION: attachment; filename=Laramie_2025_JCR_FINAL.pdf
+BYTES: 6612208
+
+PDF PAGES: 176
+
+
+----- PAGE 1 TEXT -----
+2025 Job Completion Reports
+Laramie Region
+Wyoming Game and Fish Department
+
+----- PAGE 2 TEXT -----
+Table of Contents
+Pronghorn
+1) Chalk Bluffs Pronghorn (PR520)… ................................................ Pages 1-4
+2) Hawk Springs Pronghorn (PR521)… ............................................... Pages 5-9
+3) Meadowdale Pronghorn (PR522)… ................................................. Pages 10-14
+4) Iron Mountain Pronghorn (PR523)… .............................................. Pages 15-26
+5) Dwyer Pronghorn (PR524)… ........................................................... Pages 27-30
+6) Medicine Bow Pronghorn (PR525)… ............................................... Pages 31-42
+7) Cooper Lake Pronghorn (PR526)… .................................................. Pages 43-53
+8) Centennial Pronghorn (PR527)… .................................................... Pages 54-66
+9) Elk Mountain Pronghorn (PR528)… ............................................... Pages 67-71
+10) Big Creek Pronghorn (PR529)… ..................................................... Pages 72-75
+Deer
+11) Goshen Rim Mule Deer (MD534)… ................................................. Pages 76-81
+12) Laramie Mountains Mule Deer (MD537)… ..................................... Pages 82-92
+13) Sheep Mountain Mule Deer (MD539)… .......................................... Pages 93-102
+14) Shirley Mountain Mule Deer (MD540)… ......................................... Pages 103-107
+15) Platte Valley Mule Deer (MD541)… ................................................ Pages 108-115
+16) Southeast WY White-tailed Deer (WD504)… .................................. Pages 116-121
+Elk
+17) Rawhide Elk (EL530) ....................................................................... Pages 122-127
+18) Iron Mountain Elk (EL531)… ............................................................ Pages 128-137
+19) Snowy Range Elk (EL533)… ............................................................. Pages 138-144
+20) Shirley Mountain Elk (EL534)… ....................................................... Pages 145-149
+Bighorn Sheep
+21) Douglas Creek Bighorn Sheep (BS516)… ......................................... Pages 150-154
+22) Laramie Peak Bighorn Sheep (BS517)… ........................................... Pages 155-161
+23) Encampment River Bighorn Sheep (BS519)… .................................. Pages 162-166
+Moose
+24) Snowy Range Moose(MO545)… ....................................................... Pages 167-174
+
+----- PAGE 3 TEXT -----
+2025 - JCR Evaluation Form
+SPECIES: Pronghorn PERIOD: 6/1/2025 - 5/31/2026
+HERD: PR520 - CHALK BLUFFS
+HUNT AREAS: 111 PREPARED BY: MARINA MCCAMPBELL
+2020 - 2024 Average 2025 2026 Proposed
+Hunter Satisfaction Percent 88% 78% 80%
+Landowner Satisfaction Percent 67% 22% 60%
+Harvest: 146 140 140
+Hunters: 163 153 155
+Hunter Success: 90% 92% 90%
+Active Licenses: 182 180 180
+Active License Success: 80% 78% 78%
+Recreation Days: 678 787 750
+Days Per Animal: 4.6 5.6 5.4
+Males per 100 Females: 45 25
+Juveniles per 100 Females 42 39
+Satisfaction Based Objective 60%
+Management Strategy: Private Land
+Percent population is above (+) or (-) objective: -10%
+Number of years population has been + or - objective in recent trend: 1
+
+----- PAGE 176 TEXT -----
+track animals' survival and juvenile recruitment rates. This research addresses five primary
+objectives. These objectives include 1) quantifying movement and distribution of female moose; 2)
+evaluating the effects of the Mullen Creek fire on habitat selection; 3) assessing changes in habitat
+quality post-burn; 4) measuring female moose survival; and 5) opportunistically assessing the
+health of captured moose.

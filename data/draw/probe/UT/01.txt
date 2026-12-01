@@ -1,2 +1,2 @@
-URL: https://wildlife.utah.gov/pdf/bg/2026/26_bg-odds.pdf
+URL: https://wildlife.utah.gov/hunting/main-hunting-page/big-game/big-game-harvest-data.html
 ERROR: HTTP Error 404: Not Found

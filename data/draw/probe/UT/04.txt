@@ -1,162 +1,410 @@
-URL: https://wildlife.utah.gov/pdf/bg/2022/22_bg-odds.pdf
-FINAL: https://wildlife.utah.gov/pdf/bg/2022/22_bg-odds.pdf
-TYPE: application/pdf
+URL: https://wildlife.utah.gov/biggame/reports
+FINAL: https://wildlife.utah.gov/biggame/reports
+TYPE: text/html; charset=utf-8
 DISPOSITION: 
-BYTES: 2858441
+BYTES: 132633
 
-PDF PAGES: 575
+HTML TEXT:
+ Harvest &amp; survey data - Big game - Utah Division of Wildlife Resources An official website of the state of Utah. Here is how you know Official website of the state of Utah Official Utah websites use utah.gov in the browser's address bar. A Utah.gov website belongs to an official government organization in the state of Utah. Be careful when sharing sensitive information. Share sensitive information only on secure official Utah.gov websites. An official website of the state of Utah &copy; State of Utah An official website How do I know it's official? Learn more. Division&nbsp;of Wildlife&nbsp;Resources Wildlife&nbsp;Resources What would you like to do? Some items need attention. Select one: Report your harvest Buy a hunting or fishing license Download a guidebook UtahID sign in Close An official website of the state of Utah. Here's how you know: Official Utah websites use utah.gov in the browser's address bar. A Utah.gov website belongs to an official government organization in the state of Utah. Be careful when sharing sensitive information. Share sensitive information only on secure official Utah.gov websites. An official website &copy; State of Utah Home Hunting Hunting in Utah Species Big game Black bear Cougar Coyote Furbearers Upland game &amp; turkey Waterfowl &amp; migratory birds Report your harvest Buy a hunting license Hunting permits &amp; drawings Hunting regulations &amp; guidebooks Guidebooks Administrative rules Utah wildlife statutes Hunter education Utah Hunt Planner: maps, season dates &amp; more Dedicated Hunters volunteer program Walk-in Access properties Fishing Fishing in Utah Buy a fishing license Fishing regulations &amp; guidebook Guidebooks Administrative rules Utah wildlife statutes Find a fishing spot Fish Utah: interactive maps &amp; more Blue Ribbon fisheries Community ponds Fish stocking reports Walk-in Access properties Fish hatcheries Utah Cutthroat Slam Aquatic invasive species: quagga mussels, milfoil &amp; more Discover Learn more about Utah's wildlife Conservation programs Utah Natural Heritage Program Utah Species Field Guide Utah Species Protection Account: native species protection Greater sage-grouse conservation Great Salt Lake Ecosystem Program Wildlife Action Plan DWR lands Information about DWR lands Wildlife/Waterfowl Management Areas Cooperative Wildlife Management Units Habitat Council Walk-in Access properties Education centers Eccles Wildlife Education Center Hardware Wildlife Education Center Shooting ranges Cache Valley Public Shooting Range Lee Kay Public Shooting Range Shooting sports National Archery in the Schools Program Utah Hunting Skills Challenge Wildlife events calendar Wildlife viewing Licenses &amp; permits Licenses &amp; permits home Buy a hunting or fishing license Hunt drawings: access your drawing history, points &amp; results Licenses &amp; permits FAQ Certificates of Registration Apply to be a guide or outfitter Additional permits Falconry Fish, mollusks &amp; crustaceans (collection, importation &amp; possession) Reptiles &amp; amphibians WMA digital access permit Remaining and over-the-counter permits Fees News Utah Wildlife News Wildlife blog &quot;Wild&quot; podcast Wildlife recipes Subscribe to updates Contact us Contact DWR offices Report a wildlife crime About the DWR Who we are Careers Funding &amp; expenditures Submit a GRAMA request: records, violations, background checks, etc. Public meetings Buy a wildlife license plate Share your feedback Search again Search now --> Search UtahID sign in Big game Big game Hunting big game in Utah Baiting big game FAQ Annual reports Harvest &amp; survey data Drawing odds &amp; points reports Main Menu Profile Main menu Home Hunting Hunting in Utah Species Big game Black bear Cougar Coyote (Predator Control Program) Furbearer Upland game &amp; turkey Waterfowl &amp; migratory game birds Report your harvest Buy a hunting license Hunting regulations &amp; guidebooks Guidebooks Administrative rules Utah wildlife statutes Hunter education Utah Hunt Planner: maps, season dates &amp; more Dedicated Hunters volunteer program Walk-in Access properties Fishing Fishing in Utah Buy a fishing license Fishing regulations &amp; guidebook Guidebooks Administrative rules Utah wildlife statutes Find a fishing spot Fish Utah: interactive maps &amp; more Blue Ribbon fisheries Community ponds &amp; fisheries Fish stocking reports Walk-in Access properties Fish hatcheries Utah Cutthroat Slam Aquatic invasive species: mussels, milfoil &amp; more --> Aquatic invasive species: mussels, milfoil &amp; more Discover Learn more about Utah's wildlife Conservation programs Utah Natural Heritage Program Utah Species Field Guide Utah Species Protection Account: native species protection Greater sage-grouse conservation Great Salt Lake Ecosystem Program Wildlife Action Plan DWR lands Information about DWR lands Wildlife/Waterfowl Management Areas Cooperative Wildlife Management Units Habitat Council Walk-in Access properties Education centers Eccles Wildlife Education Center Hardware Wildlife Education Center Shooting ranges Cache Valley Public Shooting Range Lee Kay Public Shooting Range Shooting sports National Archery in the Schools Program Utah Hunting Skills Challenge Wildlife events calendar Wildlife viewing Licenses &amp; permits Licenses &amp; permits home Buy a hunting or fishing license Hunt drawings: access your drawing history, points &amp; results Licenses &amp; permits FAQ Certificates of Registration Apply to be a guide or outfitter Additional permits Falconry Fish, mollusks &amp; crustaceans: collection, importation &amp; possession Reptiles &amp; amphibians WMA digital access permit Remaining and over-the-counter permits Fees News Utah Wildlife News Wildlife blog Blog de vida silvestre (en español) --> "Wild" podcast Wildlife recipes Subscribe to updates Contact us Contact DWR offices Report a wildlife crime Donate --> About the DWR Who we are Careers Funding &amp; expenditures Submit a GRAMA request: records, violations, background checks, etc. --> Public meetings Buy a wildlife license plate Share your feedback Utah ID menu UtahID Profile Big game harvest and survey data Harvest data for bucks, bulls &amp; once-in-a-lifetime species The Utah Division of Wildlife Resources has collected the following information from hunter harvest reports and surveys. See our harvest reporting page for information on reporting your own big game harvest data. 2025 Deer, elk and once-in-a-lifetime species harvests &ndash; PDF (646.84 KB) Bighorn sheep &ndash; PDF (329.26 KB) Bighorn sheep surveys View dashboard Expand submenu 2024 Deer, elk and once-in-a-lifetime species harvests General-season buck deer &ndash; PDF (130.87 KB) Limited-entry and once-in-a-lifetime species &ndash; PDF (375.47 KB) Antlerless big game &ndash; PDF (182.49 KB) Bighorn sheep &ndash; PDF (141.73 KB) Bighorn sheep surveys View dashboard Expand submenu 2023 Deer, elk and once-in-a-lifetime species harvests General-season buck deer &ndash; PDF (150.66 KB) Limited-entry and once-in-a-lifetime species &ndash; PDF (407.18 KB) Antlerless big game &ndash; PDF (202.97 KB) Bighorn sheep &ndash; PDF (163.55 KB) Bighorn sheep surveys View dashboard Expand submenu Antelope Island &ndash; PDF (38.82 KB) Book Cliffs, South &ndash; PDF (44.65 KB) Central Mountains, Nebo &ndash; PDF (40.79 KB) Kaiparowits, Escalante &ndash; PDF (42.87 KB) La Sal, Potash &ndash; PDF (71.26 KB) Nine Mile, Jack Creek &ndash; PDF (49.66 KB) San Juan, Lockhart &ndash; PDF (58.92 KB) San Juan, North &ndash; PDF (65.24 KB) San Juan, River &ndash; PDF (63.07 KB) San Juan, South &ndash; PDF (67.13 KB) Wasatch Mountains, West &ndash; PDF (44.33 KB) 2022 Deer, elk and once-in-a-lifetime species harvests General-season buck deer &ndash; PDF (128.83 KB) Limited-entry and once-in-a-lifetime species &ndash; PDF (963.17 KB) Antlerless big game &ndash; PDF (210.67 KB) Bighorn sheep &ndash; PDF (188.64 KB) Bighorn sheep surveys View dashboard Expand submenu Henry Mountains &ndash; PDF (87.48 KB) Beaver, West (Mineral Mountains) &ndash; PDF (175.83 KB) Nine Mile, Gray Canyon &ndash; PDF (95.63 KB) Fillmore, Oak Creek &ndash; PDF (176.59 KB) San Rafael, Dirty Devil &ndash; PDF (73.25 KB) 2021 Deer, elk and once-in-a-lifetime species harvests General-season buck deer &ndash; PDF (272.76 KB) Limited-entry and once-in-a-lifetime species &ndash; PDF (355.79 KB) Antlerless big game &ndash; PDF (540.43 KB) Bighorn sheep &ndash; PDF (187.85 KB) Bighorn sheep surveys View dashboard Expand submenu Box Elder, Newfoundland Mountain &ndash; PDF (182.64 KB) Box Elder, Pilot Mountain &ndash; PDF (180.07 KB) Kaiparowits, East/West combined &ndash; PDF (191.12 KB) North Slope, Bare Top &ndash; PDF (86.42 KB) North Slope, Goslin Mountain &ndash; PDF (56.7 KB) North Slope, Red Canyon &ndash; PDF (82.62 KB) North Slope, Sheep Creek &ndash; PDF (82.87 KB) San Rafael, North &ndash; PDF (185.89 KB) San Rafael, South &ndash; PDF (185.88 KB) Stansbury &ndash; PDF (183.25 KB) Zion &ndash; PDF (189.55 KB) 2020 Deer, elk and once-in-a-lifetime species harvests General-season buck deer &ndash; PDF (139.1 KB) Limited-entry and once-in-a-lifetime species &ndash; PDF (349.32 KB) Antlerless big game &ndash; PDF (167.81 KB) Bighorn sheep &ndash; PDF (160.31 KB) Bighorn sheep surveys View dashboard Expand submenu Central Mountains, Nebo &ndash; PDF (67.57 KB) Kaiparowits, Escalante &ndash; PDF (76.28 KB) La Sal, Potash &ndash; PDF (75.06 KB) North Slope, Bare Top &ndash; PDF (66.74 KB) North Slope, Goslin Mountain &ndash; PDF (61.92 KB) North Slope, Red Canyon &ndash; PDF (65.24 KB) North Slope, Sheep Creek &ndash; PDF (61.33 KB) San Juan, Lockhart &ndash; PDF (71.42 KB) San Juan, North &ndash; PDF (72.28 KB) San Juan, River &ndash; PDF (72.37 KB) San Juan, South &ndash; PDF (72.93 KB) Wasatch Mountains, West &ndash; PDF (68.95 KB) 2019 Deer, elk and once-in-a-lifetime species harvests General-season buck deer &ndash; PDF (153.45 KB) Limited-entry and once-in-a-lifetime species &ndash; PDF (371.8 KB) Antlerless big game &ndash; PDF (188.6 KB) Bighorn sheep &ndash; PDF (138.16 KB) Bighorn sheep surveys View dashboard Expand submenu Book Cliffs, Rattlesnake &ndash; PDF (71.15 KB) Box Elder, Newfoundland &ndash; PDF (67.11 KB) Fillmore, Oak Creek &ndash; PDF (69.16 KB) Henry Mountains &ndash; PDF (69.68 KB) Nine Mile, Range Creek &ndash; PDF (68.21 KB) Oquirrh, Stansbury &ndash; PDF (57.26 KB) Pine Valley &ndash; PDF (186.45 KB) San Juan, North &ndash; PDF (67.77 KB) San Rafael, Dirty Devil &ndash; PDF (377 KB) 2018 Deer, elk and once-in-a-lifetime species harvests &ndash; PDF (421.2 KB) &ndash; PDF (1.3 MB) &ndash; PDF (611.44 KB) Bighorn sheep &ndash; PDF (114.56 KB) Bighorn sheep surveys View dashboard Expand submenu &ndash; PDF (121.13 KB) Kaiparowits East/West Combined &ndash; PDF (69.16 KB) &ndash; PDF (120.06 KB) &ndash; PDF (114.42 KB) &ndash; PDF (112.43 KB) &ndash; PDF (119.11 KB) &ndash; PDF (69.66 KB) &ndash; PDF (152.06 KB) &ndash; PDF (216.19 KB) &ndash; PDF (113.82 KB) &ndash; PDF (254.51 KB) 2017 Deer, elk and once-in-a-lifetime species harvests General-season buck deer &ndash; PDF (68.96 KB) Limited-entry and once-in-a-lifetime species &ndash; PDF (280.55 KB) Antlerless big game &ndash; PDF (103.78 KB) &ndash; PDF (416.81 KB) Bighorn sheep surveys View dashboard Expand submenu &ndash; PDF (211.71 KB) &ndash; PDF (103.58 KB) &ndash; PDF (68.86 KB) &ndash; PDF (40.1 KB) &ndash; PDF (38 KB) &ndash; PDF (47.67 KB) &ndash; PDF (49.61 KB) 2016 Deer, elk and once-in-a-lifetime species harvests &ndash; PDF (14.29 KB) &ndash; PDF (53.05 KB) &ndash; PDF (24.23 KB) &ndash; PDF (468.13 KB) Bighorn sheep surveys View dashboard Expand submenu &ndash; PDF (23.42 KB) &ndash; PDF (6.86 KB) &ndash; PDF (7.02 KB) &ndash; PDF (6.7 KB) &ndash; PDF (6.62 KB) &ndash; PDF (7.48 KB) &ndash; PDF (7.3 KB) &ndash; PDF (26.32 KB) &ndash; PDF (23.48 KB) &ndash; PDF (7.01 KB) 2016 General season deer All limited-entry &amp; once-in-a-lifetime big game All antlerless big game Bighorn sheep Expand submenu Bighorn sheep harvest data Book Cliffs, Rattlesnake Box Elder, Newfoundlands Henry Mtns, Little Rockies North Slope, Three Corners North Slope, Three Corners, Goslin North Slope, West Daggett, Red Canyon North Slope, West Dagget, Sheep Creek Nine Mile, Range Creek Pine Valley San Rafael, Dirty Devil 2015 General season deer All limited-entry &amp; once-in-a-lifetime big games All antlerless big game species Bighorn sheep Expand submenu Bighorn sheep harvest data Box Elder, Newfoundlands Central Mountain, Nebo Kaiparowits East and West North San Rafael North Slope, Baretop North Slope, Goslin Mountain North Slope, West Daggett, Red Canyon North Slope, Sheep Creek Oquirrh, Stansbury South San Rafael Wasatch Mountains, West Zion 2014 All big game All antlerless big game General season deer Bighorn sheep Expand submenu Bighorn sheep harvest records Avintaquin bighorn sheep survey Baretop bighorn sheep survey Dirty Devil bighorn sheep survey Escalante bighorn sheep survey Goslin Mountain bighorn sheep survey Henry Mountains, Little Rockies bighorn sheep survey La Sal, Potash bighorn sheep survey Lockhart bighorn sheep survey Newfoundland Mountains bighorn sheep survey North San Juan bighorn sheep survey Pilot Mountain bighorn sheep survey Pine Valley bighorn sheep survey San Juan River bighorn sheep survey Sheep Creek bighorn sheep survey South San Juan bighorn sheep survey West Daggett, Red Canyon bighorn sheep survey 2013 All big game Bison Desert bighorn sheep General season deer Limited-entry deer Limited-entry elk Limited-entry pronghorn Moose data Mountain goat Rocky Mountain bighorn sheep 2012 Bison Desert bighorn sheep Limited-entry deer Limited-entry elk Limited-entry pronghorn Moose data Mountain goat Rocky Mountain bighorn sheep 2011 Bison Desert bighorn sheep Limited-entry deer Limited-entry elk Limited-entry pronghorn Moose Mountain goat Rocky Mountain bighorn sheep 2010 Bison Desert bighorn sheep Limited-entry deer Limited-entry elk Limited-entry pronghorn Moose Mountain goat Rocky Mountain bighorn sheep --> Deer, elk and moose Use the dropdown boxes in the dashboard below to display harvest data by species, hunting unit, and more. Select the chart options to download to a file. Bison, goats, pronghorn and sheep Use the dropdown boxes below. Select the chart options to download to a file. Bighorn sheep Use the dropdown boxes below to display aerial survey data. Select the chart options to download to a file. On this page Back to top Follow us: Utah Department of Natural Resources Division of Wildlife Resources --> 1594 W. North Temple Box 146301 Salt Lake City, UT 84114-6301 801-538-4700 dwr@utah.gov --> Helpful links Report your harvest Buy a hunting/fishing license Apply for a hunt permit drawing Guidebooks Hunting Antlerless --> Big game Black bear Cougar Coyote Furbearer Upland game &amp; turkey Waterfowl &amp; migratory game birds Fishing F
 
-
------ PAGE 1 TEXT -----
-2022 Draw 5, Big Game Bonus Point Purchase Results 06/02/2022
-Species: DEER Page 1
-Bonus Resident Nonresident
-Points Applicants Applicants
-29
-28 1 4
-27 3
-26 6 4
-25 4 15
-24 17 29
-23 29 21
-22 43 32
-21 50 58
-20 72 85
-19 75 100
-18 101 96
-17 122 124
-16 133 130
-15 158 148
-14 171 191
-13 207 1,034
-12 275 638
-11 268 591
-10 291 554
-9 298 551
-8 316 609
-7 350 708
-6 386 765
-5 552 1,089
-4 533 1,097
-3 477 1,387
-2 579 1,472
-1 663 1,784
-0 733 2,236
-Totals 6,910 15,555
-
------ PAGE 2 TEXT -----
-2022 Draw 5, Big Game Draw Results 06/01/2022
-Species: LIMITED ENTRY DEER Page 1
-Resident Applicants Nonresident Applicants
-Total Total
-Bonus Eligible Bonus Regular Total Success Bonus Eligible Bonus Regular Total Success
-Points Applicants # Permits # Permits # Permits Ratio Points Applicants # Permits # Permits # Permits Ratio
-29 0 0 0 0 N/A 29 0 0 0 0 N/A
-28 0 0 0 0 N/A 28 0 0 0 0 N/A
-27 0 0 0 0 N/A 27 1 1 0 1 1 in 1.0
-26 4 2 0 2 1 in 2.0 26 10 2 0 2 1 in 5.0
-25 15 3 0 3 1 in 5.0 25 27 7 0 7 1 in 3.9
-24 30 13 0 13 1 in 2.3 24 35 1 0 1 1 in 35.0
-23 78 22 2 24 1 in 3.3 23 73 1 0 1 1 in 73.0
-22 121 5 0 5 1 in 24.2 22 93 1 0 1 1 in 93.0
-21 211 23 0 23 1 in 9.2 21 132 5 0 5 1 in 26.4
-20 327 37 7 44 1 in 7.4 20 149 4 1 5 1 in 29.8
-19 405 20 6 26 1 in 15.6 19 181 6 0 6 1 in 30.2
-18 486 29 3 32 1 in 15.2 18 224 4 0 4 1 in 56.0
-17 585 26 6 32 1 in 18.3 17 222 2 1 3 1 in 74.0
-16 656 37 5 42 1 in 15.6 16 299 1 3 4 1 in 74.8
-15 822 58 12 70 1 in 11.7 15 292 1 3 4 1 in 73.0
-14 964 79 14 93 1 in 10.4 14 363 1 1 2 1 in 181.5
-13 1292 66 29 95 1 in 13.6 13 1748 1 7 8 1 in 218.5
-12 1411 56 25 81 1 in 17.4 12 881 0 5 5 1 in 176.2
-11 1564 41 39 80 1 in 19.6 11 756 3 5 8 1 in 94.5
-10 1772 35 36 71 1 in 25.0 10 724 0 8 8 1 in 90.5
-9 1751 17 42 59 1 in 29.7 9 686 0 4 4 1 in 171.5
-8 1917 24 59 83 1 in 23.1 8 785 0 5 5 1 in 157.0
-7 2076 23 40 63 1 in 33.0 7 859 1 2 3 1 in 286.3
-6 2236 14 60 74 1 in 30.2 6 847 2 6 8 1 in 105.9
-5 2680 13 64 77 1 in 34.8 5 1130 0 3 3 1 in 376.7
-4 2852 6 49 55 1 in 51.9 4 1179 2 3 5 1 in 235.8
-3 2860 6 50 56 1 in 51.1 3 1372 0 8 8 1 in 171.5
-2 3155 0 55 55 1 in 57.4 2 1247 1 6 7 1 in 178.1
-1 3493 1 48 49 1 in 71.3 1 1453 0 3 3 1 in 484.3
-0 3791 0 26 26 1 in 145.8 0 1620 0 2 2 1 in 810.0
-Totals 37554 656 677 1333 1 in 28.2 Totals 17388 47 76 123 1 in 141.4
-
------ PAGE 3 TEXT -----
-2022 Draw 5, Big Game Bonus Point Draw Results 05/19/2022
-Hunt: DB1000 Premium Le Archery Buck Deer - Henry Mtns - Archery Page 17
-Resident Applicants Nonresident Applicants
-Total Total
-Bonus Eligible Bonus Regular Total Success Bonus Eligible Bonus Regular Total Success
-Points Applicants # Permits # Permits # Permits Ratio Points Applicants # Permits # Permits # Permits Ratio
-29 0 0 0 0 N/A 29 0 0 0 0 N/A
-28 0 0 0 0 N/A 28 0 0 0 0 N/A
-27 0 0 0 0 N/A 27 0 0 0 0 N/A
-26 0 0 0 0 N/A 26 0 0 0 0 N/A
-25 0 0 0 0 N/A 25 0 0 0 0 N/A
-24 0 0 0 0 N/A 24 0 0 0 0 N/A
-23 0 0 0 0 N/A 23 2 0 0 0 N/A
-22 0 0 0 0 N/A 22 2 0 0 0 N/A
-21 5 5 0 5 1 in 1.0 21 4 0 0 0 N/A
-20 9 0 0 0 N/A 20 6 0 0 0 N/A
-19 10 0 0 0 N/A 19 3 0 0 0 N/A
-18 8 0 0 0 N/A 18 3 0 0 0 N/A
-17 9 0 0 0 N/A 17 5 0 0 0 N/A
-16 7 0 0 0 N/A 16 9 0 0 0 N/A
-15 18 0 0 0 N/A 15 11 0 0 0 N/A
-14 12 0 0 0 N/A 14 14 0 0 0 N/A
-13 23 0 0 0 N/A 13 88 0 1 1 1 in 88.0
-12 21 0 0 0 N/A 12 48 0 0 0 N/A
-11 20 0 0 0 N/A 11 41 0 0 0 N/A
-10 27 0 0 0 N/A 10 31 0 0 0 N/A
-9 27 0 0 0 N/A 9 37 0 0 0 N/A
-8 20 0 1 1 1 in 20.0 8 34 0 0 0 N/A
-7 30 0 1 1 1 in 30.0 7 31 0 0 0 N/A
-6 29 0 0 0 N/A 6 45 0 0 0 N/A
-5 30 0 2 2 1 in 15.0 5 64 0 0 0 N/A
-4 42 0 0 0 N/A 4 64 0 0 0 N/A
-3 21 0 0 0 N/A 3 58 0 0 0 N/A
-2 42 0 0 0 N/A 2 49 0 0 0 N/A
-1 22 0 0 0 N/A 1 54 0 0 0 N/A
-0 34 0 0 0 N/A 0 65 0 0 0 N/A
-Totals 466 5 4 9 1 in 51.8 Totals 768 0 1 1 1 in 768.0
-
------ PAGE 575 TEXT -----
-2022 Draw 5, Big Game Bonus Point Draw Results 05/19/2022
-Hunt: GO6821 Mountain Goat Archery - Central Mtns, Nebo - Archery Page 425
-Resident Applicants Nonresident Applicants
-Total Total
-Bonus Eligible Bonus Regular Total Success Bonus Eligible Bonus Regular Total Success
-Points Applicants # Permits # Permits # Permits Ratio Points Applicants # Permits # Permits # Permits Ratio
-29 0 0 0 0 N/A 29 0 0 0 0 N/A
-28 0 0 0 0 N/A 28 0 0 0 0 N/A
-27 0 0 0 0 N/A 27 0 0 0 0 N/A
-26 0 0 0 0 N/A 26 0 0 0 0 N/A
-25 0 0 0 0 N/A 25 0 0 0 0 N/A
-24 0 0 0 0 N/A 24 0 0 0 0 N/A
-23 0 0 0 0 N/A 23 1 0 0 0 N/A
-22 0 0 0 0 N/A 22 0 0 0 0 N/A
-21 0 0 0 0 N/A 21 0 0 0 0 N/A
-20 0 0 0 0 N/A 20 4 0 0 0 N/A
-19 0 0 0 0 N/A 19 1 0 0 0 N/A
-18 0 0 0 0 N/A 18 0 0 0 0 N/A
-17 1 1 0 1 1 in 1.0 17 2 0 0 0 N/A
-16 5 3 0 3 1 in 1.7 16 3 0 0 0 N/A
-15 5 0 0 0 N/A 15 9 0 0 0 N/A
-14 8 0 0 0 N/A 14 8 0 0 0 N/A
-13 6 0 0 0 N/A 13 75 0 0 0 N/A
-12 8 0 1 1 1 in 8.0 12 48 0 0 0 N/A
-11 11 0 0 0 N/A 11 32 0 0 0 N/A
-10 6 0 0 0 N/A 10 40 0 0 0 N/A
-9 13 0 0 0 N/A 9 34 0 0 0 N/A
-8 17 0 1 1 1 in 17.0 8 52 0 1 1 1 in 52.0
-7 12 0 1 1 1 in 12.0 7 41 0 0 0 N/A
-6 18 0 0 0 N/A 6 56 0 0 0 N/A
-5 19 0 0 0 N/A 5 58 0 0 0 N/A
-4 19 0 1 1 1 in 19.0 4 55 0 0 0 N/A
-3 30 0 0 0 N/A 3 83 0 0 0 N/A
-2 20 0 0 0 N/A 2 71 0 0 0 N/A
-1 39 0 0 0 N/A 1 60 0 0 0 N/A
-0 37 0 0 0 N/A 0 78 0 0 0 N/A
-Totals 274 4 4 8 1 in 34.3 Totals 811 0 1 1 1 in 811.0
+LINKS:
+ | /media/templates/site/cassiopeia/images/favicon.svg
+ | /media/system/images/favicon-dwr.ico
+ | /media/templates/site/cassiopeia/images/favicon-32.png
+ | /media/templates/site/cassiopeia/images/favicon-192.png
+ | /media/templates/site/cassiopeia/images/apple-touch-icon.png
+ | /media/templates/site/cassiopeia/images/pinned-icon.svg
+ | https://wildlife.utah.gov/search?format=opensearch
+ | /media/system/css/joomla-fontawesome.min.css?8a27bb
+ | /media/system/css/joomla-fontawesome.min.css?8a27bb
+ | https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&amp;display=swap
+ | /media/templates/site/cassiopeia/css/utds-icons.css?8a27bb
+ | /media/templates/site/cassiopeia/css/template.min.css?8a27bb
+ | /media/templates/site/cassiopeia/css/global/colors_standard.min.css?8a27bb
+ | /media/vendor/awesomplete/css/awesomplete.css?1.1.7
+ | /media/templates/site/cassiopeia/css/vendor/joomla-custom-elements/joomla-alert.min.css?0.4.1
+ | /media/templates/site/cassiopeia/css/user.css?8a27bb
+ | /plugins/system/mediabox_ck/assets/mediaboxck.css?ver=2.11.2
+Here is how you know | #subInfoPanel
+Official website of the state of Utah | #subInfoPanel
+ | /
+Report your harvest | /harvest
+Buy a hunting or fishing license | https://wildlifelicense.utah.gov/hflo
+Download a guidebook | /guidebooks
+UtahID sign in | https://id.utah.gov/
+Home | /
+Hunting in Utah | /hunting
+Big game | /biggame
+Black bear | /bear
+Cougar | /cougar
+Coyote | /coyote
+Furbearers | /furbearer
+Upland game &amp; turkey | /uplandgame
+Waterfowl &amp; migratory birds | /waterfowl
+Report your harvest | /harvest
+Buy a hunting license | https://wildlifelicense.utah.gov/hflo
+Hunting permits &amp; drawings | https://utahdraws.com/
+Guidebooks | /guidebooks
+Administrative rules | /rules
+Utah wildlife statutes | https://le.utah.gov/documents/code_const.htm
+Hunter education | /huntereducation
+Utah Hunt Planner: maps, season dates &amp; more | https://hunt.utah.gov/
+Dedicated Hunters volunteer program | /dedicatedhunters
+Walk-in Access properties | /walkinaccess
+Fishing in Utah | /fishing
+Buy a fishing license | https://wildlifelicense.utah.gov/hflo
+Guidebooks | /guidebooks
+Administrative rules | /rules
+Utah wildlife statutes | https://le.utah.gov/documents/code_const.htm
+Fish Utah: interactive maps &amp; more | https://fish.utah.gov/
+Blue Ribbon fisheries | /blueribbon
+Community ponds | /fishing/communityponds
+Fish stocking reports | https://dwrapps.utah.gov/fishstocking/Fish
+Walk-in Access properties | /walkinaccess
+Fish hatcheries | /hatcheries
+Utah Cutthroat Slam | https://www.utahcutthroatslam.org/
+Aquatic invasive species: quagga mussels, milfoil &amp; more | /mussels
+Learn more about Utah's wildlife | /discover
+Utah Natural Heritage Program | /naturalheritage
+Utah Species Field Guide | /fieldguide
+Utah Species Protection Account: native species protection | /speciesprotection
+Greater sage-grouse conservation | /sage-grouse
+Great Salt Lake Ecosystem Program | /gslep
+Wildlife Action Plan | /uwap
+Information about DWR lands | /lands
+Wildlife/Waterfowl Management Areas | /wmas
+Cooperative Wildlife Management Units | /cwmu
+Habitat Council | /habitatcouncil
+Walk-in Access properties | /walkinaccess
+Eccles Wildlife Education Center | /ewec
+Hardware Wildlife Education Center | /hardware
+Cache Valley Public Shooting Range | /cachevalley
+Lee Kay Public Shooting Range | /leekay
+National Archery in the Schools Program | /nasp
+Utah Hunting Skills Challenge | /uhsc
+Wildlife events calendar | /calendar
+Wildlife viewing | /viewing
+Licenses &amp; permits home | /licenses
+Buy a hunting or fishing license | https://wildlifelicense.utah.gov/hflo
+Hunt drawings: access your drawing history, points &amp; results | https://utahdraws.com/
+Licenses &amp; permits FAQ | /licenses/faq
+Certificates of Registration | /cor
+Apply to be a guide or outfitter | /guides
+Falconry | /falconry
+Fish, mollusks &amp; crustaceans (collection, importation &amp; possession) | /cip
+Reptiles &amp; amphibians | /reptiles-amphibians
+WMA digital access permit | https://ut.accessgov.com/dwrdonations/Forms/Page/dwrdonations/008b2762-ef20-47e8-9ae4-a69eceefc1d7/a98a6b44-ded9-4c28-91b5-6c1b9871742e/1
+Remaining and over-the-counter permits | /remainingpermits
+Fees | /fees
+Utah Wildlife News | /news
+Wildlife blog | /blog
+&quot;Wild&quot; podcast | /podcast
+Wildlife recipes | /recipes
+Subscribe to updates | /subscribe
+Contact DWR offices | /contact
+Report a wildlife crime | /reportwildlifecrimes
+Who we are | /about
+Careers | /careers
+Funding &amp; expenditures | /funding
+Submit a GRAMA request: records, violations, background checks, etc. | /grama
+Public meetings | /meetings
+Buy a wildlife license plate | /licenseplates
+Share your feedback | /feedback
+UtahID sign in | https://id.utah.gov/
+ | /biggame
+ | /biggame/baiting
+ | /hunting/reports
+ | /biggame/reports
+ | /biggame/odds
+ | /
+ | #menuMobileHunting
+ | /hunting
+ | #menuMobileHuntingSpecies
+ | /biggame
+ | /bear
+ | /cougar
+ | /coyote
+ | /furbearer
+ | /uplandgame
+ | /waterfowl
+ | /harvest
+ | https://wildlifelicense.utah.gov/hflo
+ | #menuMobileHuntingRegulations
+ | /guidebooks
+ | /rules
+ | https://le.utah.gov/documents/code_const.htm
+ | /huntereducation
+ | https://hunt.utah.gov/
+ | /dedicatedhunters
+ | /walkinaccess
+ | #menuMobileFishing
+ | /fishing
+ | https://wildlifelicense.utah.gov/hflo
+ | #menuMobileFishingRegulations
+ | /guidebooks
+ | /rules
+ | https://le.utah.gov/documents/code_const.htm
+ | #menuMobileFindFishingSpot
+ | https://fish.utah.gov/
+ | /blueribbon
+ | /fishing/communityponds
+ | https://dwrapps.utah.gov/fishstocking/Fish
+ | /walkinaccess
+ | /hatcheries
+ | https://www.utahcutthroatslam.org/
+ | https://stdofthesea.utah.gov/
+ | /mussels
+ | #menuMobileDiscover
+ | /discover
+ | #menuMobilePrograms
+ | /naturalheritage
+ | /fieldguide
+ | /speciesprotection
+ | /sage-grouse
+ | /gslep
+ | /uwap
+ | #menuMobileDWRLands
+ | /lands
+ | /wmas
+ | /cwmu
+ | /habitatcouncil
+ | /walkinaccess
+ | #menuMobileEducationCenters
+ | /ewec
+ | /hardware
+ | #menuMobileShootingRanges
+ | /cachevalley
+ | /leekay
+ | #menuMobileShootingSports
+ | /nasp
+ | /uhsc
+ | /calendar
+ | /viewing
+ | #menuMobileLicensesPermits
+ | /licenses
+ | https://wildlifelicense.utah.gov/hflo
+ | https://utahdraws.com/
+ | /licenses/faq
+ | /cor
+ | /guides/application
+ | #menuMobileAdditionalPermits
+ | /falconry
+ | /cip
+ | /reptiles-amphibians
+ | https://ut.accessgov.com/dwrdonations/Forms/Page/dwrdonations/008b2762-ef20-47e8-9ae4-a69eceefc1d7/a98a6b44-ded9-4c28-91b5-6c1b9871742e/1
+ | /remainingpermits
+ | /fees
+ | #menuMobileNews
+ | /news
+ | /blog
+ | /blog/es/
+ | /podcast
+ | /recipes
+ | /subscribe
+ | #menuMobileContactUs
+ | /contact
+ | /reportwildlifecrimes
+ | /donate/
+ | #menuMobileAboutTheDWR
+ | /about
+ | /careers
+ | /funding
+ | /grama
+--> | /meetings-old
+ | /meetings
+ | /licenseplates
+ | /feedback
+ | https://id.utah.gov/
+ | /images/deer/trophy-buck-mule-deer.jpg
+harvest reporting page | /harvest
+ | /pdf/bg/2025/2025_gs_buck_deer_hr-preliminary.pdf
+Bighorn sheep | /pdf/sheep/2025_sheep/2025-harvest-data.pdf
+General-season buck deer | /pdf/bg/2024/2024_gs_buck_deer_hr.pdf
+Limited-entry and once-in-a-lifetime species | /pdf/bg/2024/2024_le_oial_all.pdf
+Antlerless big game | /pdf/bg/2024/2024_antlerless_hr.pdf
+Bighorn sheep | /pdf/sheep/2024_sheep/2024-harvest-data.pdf
+General-season buck deer | /pdf/bg/2023/2023_gs_buck_deer_hr.pdf
+Limited-entry and once-in-a-lifetime species | /pdf/bg/2023/2023_le_oial_all.pdf
+Antlerless big game | /pdf/bg/2023/2023_antlerless_hr.pdf
+Bighorn sheep | /pdf/sheep/2023_sheep/2023-harvest-data.pdf
+Antelope Island | /pdf/sheep/2023_sheep/2023-antelope-island.pdf
+Book Cliffs, South | /pdf/sheep/2023_sheep/2023-book-cliffs-south.pdf
+Central Mountains, Nebo | /pdf/sheep/2023_sheep/2023-central-mtns-nebo.pdf
+Kaiparowits, Escalante | /pdf/sheep/2023_sheep/2023-kaiparowits-escalante.pdf
+La Sal, Potash | /pdf/sheep/2023_sheep/2023-la-sal-potash.pdf
+Nine Mile, Jack Creek | /pdf/sheep/2023_sheep/2023-nine-mile-jack-creek.pdf
+San Juan, Lockhart | /pdf/sheep/2023_sheep/2023-san-juan-lockhart.pdf
+San Juan, North | /pdf/sheep/2023_sheep/2023-san-juan-north.pdf
+San Juan, River | /pdf/sheep/2023_sheep/2023-san-juan-river.pdf
+San Juan, South | /pdf/sheep/2023_sheep/2023-san-juan-south.pdf
+Wasatch Mountains, West | /pdf/sheep/2023_sheep/2023-wasatch-mtns-west.pdf
+General-season buck deer | /pdf/bg/2022/2022_gs_buck_deer_hr.pdf
+Limited-entry and once-in-a-lifetime species | /pdf/bg/2022/2022_le_oial_all.pdf
+Antlerless big game | /pdf/bg/2022/2022_antlerless_hr.pdf
+Bighorn sheep | /pdf/sheep/2022_sheep/2022-harvest-data.pdf
+Henry Mountains | /pdf/sheep/2022_sheep/2022-henry-mountains.pdf
+Beaver, West (Mineral Mountains) | /pdf/sheep/2022_sheep/2022-mineral-mtns.pdf
+Nine Mile, Gray Canyon | /pdf/sheep/2022_sheep/2022-nine-mile-gray-canyon.pdf
+Fillmore, Oak Creek | /pdf/sheep/2022_sheep/2022-oak-creek.pdf
+San Rafael, Dirty Devil | /pdf/sheep/2022_sheep/2022-san-rafael-dirty-devil.pdf
+General-season buck deer | /pdf/bg/2021/2021_gs_buck_deer_hr.pdf
+Limited-entry and once-in-a-lifetime species | /pdf/bg/2021/2021_le_oial_all.pdf
+Antlerless big game | /pdf/bg/2021/2021_antlerless_hr.pdf
+Bighorn sheep | /pdf/sheep/2021_sheep/2021-harvest-data.pdf
+Box Elder, Newfoundland Mountain | /pdf/sheep/2021_sheep/2021-box-elder-newfoundland-mtn.pdf
+Box Elder, Pilot Mountain | /pdf/sheep/2021_sheep/2021-box-elder-pilot-mtn.pdf
+Kaiparowits, East/West combined | /pdf/sheep/2021_sheep/2021-kaiparowits-east-west.pdf
+North Slope, Bare Top | /pdf/sheep/2021_sheep/2021-north-slope-bare-top.pdf
+North Slope, Goslin Mountain | /pdf/sheep/2021_sheep/2021-north-slope-goslin-mtn.pdf
+North Slope, Red Canyon | /pdf/sheep/2021_sheep/2021-north-slope-red-canyon.pdf
+North Slope, Sheep Creek | /pdf/sheep/2021_sheep/2021-north-slope-sheep-creek.pdf
+San Rafael, North | /pdf/sheep/2021_sheep/2021-san-rafael-north.pdf
+San Rafael, South | /pdf/sheep/2021_sheep/2021-san-rafael-south.pdf
+Stansbury | /pdf/sheep/2021_sheep/2021-stansbury.pdf
+Zion | /pdf/sheep/2021_sheep/2021-zion.pdf
+General-season buck deer | /pdf/bg/2020/2020_gs_buck_deer_hr.pdf
+Limited-entry and once-in-a-lifetime species | /pdf/bg/2020/2020_le_oial_all.pdf
+Antlerless big game | /pdf/bg/2020/2020_antlerless_hr.pdf
+Bighorn sheep | /pdf/sheep/2020_sheep/2020-harvest-data.pdf
+Central Mountains, Nebo | /pdf/sheep/2020_sheep/2020-central-mtns-nebo.pdf
+Kaiparowits, Escalante | /pdf/sheep/2020_sheep/2020-kaiparowits-escalante.pdf
+La Sal, Potash | /pdf/sheep/2020_sheep/2020-la-sal-potash.pdf
+North Slope, Bare Top | /pdf/sheep/2020_sheep/2020-north-slope-bare-top.pdf
+North Slope, Goslin Mountain | /pdf/sheep/2020_sheep/2020-north-slope-goslin-mtn.pdf
+North Slope, Red Canyon | /pdf/sheep/2020_sheep/2020-north-slope-red-canyon.pdf
+North Slope, Sheep Creek | /pdf/sheep/2020_sheep/2020-north-slope-sheep-creek.pdf
+San Juan, Lockhart | /pdf/sheep/2020_sheep/2020-san-juan-lockhart.pdf
+San Juan, North | /pdf/sheep/2020_sheep/2020-san-juan-north.pdf
+San Juan, River | /pdf/sheep/2020_sheep/2020-san-juan-river.pdf
+San Juan, South | /pdf/sheep/2020_sheep/2020-san-juan-south.pdf
+Wasatch Mountains, West | /pdf/sheep/2020_sheep/2020-wasatch-mtns-west.pdf
+General-season buck deer | /pdf/bg/2019/2019_gs_deer_hr.pdf
+Limited-entry and once-in-a-lifetime species | /pdf/bg/2019/2019_le_oial_all.pdf
+Antlerless big game | /pdf/bg/2019/2019_antlerless_hr.pdf
+Bighorn sheep | /pdf/sheep/2019_sheep/2019-harvest-data.pdf
+Book Cliffs, Rattlesnake | /pdf/sheep/2019_sheep/2019-book-cliffs-rattlesnake.pdf
+Box Elder, Newfoundland | /pdf/sheep/2019_sheep/2019-box-elder-newfoundland.pdf
+Fillmore, Oak Creek | /pdf/sheep/2019_sheep/2019-fillmore-oak-creek.pdf
+Henry Mountains | /pdf/sheep/2019_sheep/2019-henry-mountains.pdf
+Nine Mile, Range Creek | /pdf/sheep/2019_sheep/2019-nine-mile-range-creek.pdf
+Oquirrh, Stansbury | /pdf/sheep/2019_sheep/2019-oquirrh-stansbury.pdf
+Pine Valley | /pdf/sheep/2019_sheep/2019-pine-valley.pdf
+San Juan, North | /pdf/sheep/2019_sheep/2019-san-juan-north.pdf
+San Rafael, Dirty Devil | /pdf/sheep/2019_sheep/2019-san-rafael-dirty-devil.pdf
+ | /pdf/bg/2018/2018_gs_deer_hr2.pdf
+ | /pdf/bg/2018/2018_le_oial_hr2.pdf
+ | /pdf/bg/2018/2018_antlerless_hr2.pdf
+Bighorn sheep | /pdf/sheep/2018_sheep/2018-harvest-data.pdf
+ | /pdf/sheep/2018_sheep/2018-central-mtns-nebo.pdf
+Kaiparowits East/West Combined | /pdf/sheep/2018_sheep/2018-kaiparowits.pdf
+ | /pdf/sheep/2018_sheep/2018-north-slope-bare-top.pdf
+ | /pdf/sheep/2018_sheep/2018-north-slope-goslin.pdf
+ | /pdf/sheep/2018_sheep/2018-north-slope-hoop-lake.pdf
+ | /pdf/sheep/2018_sheep/2018-north-slope-red-canyon.pdf
+ | /pdf/sheep/2018_sheep/2018-north-slope-sheep-creek.pdf
+ | /pdf/sheep/2018_sheep/2018-san-rafael-north.pdf
+ | /pdf/sheep/2018_sheep/2018-san-rafael-south.pdf
+ | /pdf/sheep/2018_sheep/2018-wasatch-west.pdf
+ | /pdf/sheep/2018_sheep/2018-zion.pdf
+General-season buck deer | /pdf/bg/2017/2017_gs_deer_hr.pdf
+Limited-entry and once-in-a-lifetime species | /pdf/bg/2017/2017_le_oial_hr.pdf
+Antlerless big game | /pdf/bg/2017/2017_antlerless_hr.pdf
+ | /pdf/sheep/2017_sheep/2017-bighorn_harvest.pdf
+ | /pdf/sheep/2017_sheep/2017-KaiparowitsEscalante_bighorn.pdf
+ | /pdf/sheep/2017_sheep/2017-LaSalPotash_bighorn.pdf
+ | /pdf/sheep/2017_sheep/2017-OakCreek_bighorn.pdf
+ | /pdf/sheep/2017_sheep/2017-SanJuanLockhart_bighorn.pdf
+ | /pdf/sheep/2017_sheep/2017-SanJuanNorth_bighorn.pdf
+ | /pdf/sheep/2017_sheep/2017-SanJuanRiver_bighorn.pdf
+ | /pdf/sheep/2017_sheep/2017-SanJuanSouth_bighorn.pdf
+ | /pdf/bg/2016/2016_gs_deer_hr.pdf
+ | /pdf/bg/2016/2016_le_oial_hr.pdf
+ | /pdf/bg/2016/2016_antlerless_hr.pdf
+ | /pdf/sheep/2016_sheep/2016_bhs_harvest_data.pdf
+ | /pdf/sheep/2016_sheep/2016_book_cliffs_rattlesnake_bh.pdf
+ | /pdf/sheep/2016_sheep/2016_box_elder_newfoundlands_bh.pdf
+ | /pdf/sheep/2016_sheep/2016_henrys_little_rockies_rattlesnake_bh.pdf
+ | /pdf/sheep/2016_sheep/2016_n_slope_three_corners_bh.pdf
+ | /pdf/sheep/2016_sheep/2016_n_slope_three_corners_goslin_bh.pdf
+ | /pdf/sheep/2016_sheep/2016_n_slope_w_daggett_red_canyon_bh.pdf
+ | /pdf/sheep/2016_sheep/2016_n_slope_w_daggett_sheep_creek_bh.pdf
+ | /pdf/sheep/2016_sheep/2016_nine_mile_range_creek_bh.pdf
+ | /pdf/sheep/2016_sheep/2016_pine_valley_bighorn.pdf
+ | /pdf/sheep/2016_sheep/2016_san_rafael_dirty_devil_bg.pdf
+General season deer | /pdf/bg/2016/2016_gs_deer_hr.pdf
+All limited-entry &amp; once-in-a-lifetime big game | /pdf/bg/2016/2016_le_oial_hr.pdf
+All antlerless big game | /pdf/bg/2016/2016_antlerless_hr.pdf
+Bighorn sheep harvest data | /pdf/grama/2016_sheep/2016_bhs_harvest_data.pdf
+Book Cliffs, Rattlesnake | /pdf/grama/2016_sheep/2016_book_cliffs_rattlesnake_bh.pdf
+Box Elder, Newfoundlands | /pdf/grama/2016_sheep/2016_box_elder_newfoundlands_bh.pdf
+Henry Mtns, Little Rockies | /pdf/grama/2016_sheep/2016_henrys_little_rockies_rattlesnake_bh.pdf
+North Slope, Three Corners | /pdf/grama/2016_sheep/2016_n_slope_three_corners_bh.pdf
+North Slope, Three Corners, Goslin | /pdf/grama/2016_sheep/2016_n_slope_three_corners_goslin_bh.pdf
+North Slope, West Daggett, Red Canyon | /pdf/grama/2016_sheep/2016_n_slope_w_daggett_red_canyon_bh.pdf
+North Slope, West Dagget, Sheep Creek | /pdf/grama/2016_sheep/2016_n_slope_w_daggett_sheep_creek_bh.pdf
+Nine Mile, Range Creek | /pdf/grama/2016_sheep/2016_nine_mile_range_creek_bh.pdf
+Pine Valley | /pdf/grama/2016_sheep/2016_pine_valley_bighorn.pdf
+San Rafael, Dirty Devil | /pdf/grama/2016_sheep/2016_san_rafael_dirty_devil_bg.pdf
+General season deer | /pdf/bg/2015/2015_gs_deer_hr.pdf
+All limited-entry &amp; once-in-a-lifetime big games | /pdf/bg/2015/2015_le_oial_hr.pdf
+All antlerless big game species | /pdf/bg/2015/2015_antlerless_hr.pdf
+Bighorn sheep harvest data | /pdf/grama/2015_sheep/2015_BHS_Data.pdf
+Box Elder, Newfoundlands | /pdf/grama/2015_sheep/Box_Elder_Newfoundland_bighorn_2016.pdf
+Central Mountain, Nebo | /pdf/grama/2015_sheep/CentralMtnsNebo_bighorn_2015.pdf
+Kaiparowits East and West | /pdf/grama/2015_sheep/KaiparowitsEastWest_bighorn_2015.pdf
+North San Rafael | /pdf/grama/2015_sheep/NorthSanRafael_bighorn_2015.pdf
+North Slope, Baretop | /pdf/grama/2015_sheep/NorthSlopeBaretop_bighorn_2015.pdf
+North Slope, Goslin Mountain | /pdf/grama/2015_sheep/NorthSlopeGoslinMtn_bighorn_2015.pdf
+North Slope, West Daggett, Red Canyon | /pdf/grama/2015_sheep/NorthSlopeRedCanyon_bighorn_2015.pdf
+North Slope, Sheep Creek | /pdf/grama/2015_sheep/NorthSlopeSheepCreek_bighorn_2015.pdf
+Oquirrh, Stansbury | /pdf/grama/2015_sheep/OquirrhStansburyBighorn_2015.pdf
+South San Rafael | /pdf/grama/2015_sheep/SouthSanRafael_bighorn_2015.pdf
+Wasatch Mountains, West | /pdf/grama/2015_sheep/WasatchMtnsWest_bighorn_2015.pdf
+Zion | /pdf/grama/2015_sheep/Zion_bighorn_2015.pdf
+All big game | /pdf/bg/2014/2014_all_species_hr.pdf
+All antlerless big game | /pdf/bg/2014/2014_antlerless_hr.pdf
+General season deer | /pdf/bg/2014/2014_gs_deer_hr.pdf
+Bighorn sheep harvest records | /pdf/grama/2014/2014_bhs_data.pdf
+Avintaquin bighorn sheep survey | /pdf/grama/2014/avintaquin_bighorn_2014.pdf
+Baretop bighorn sheep survey | /pdf/grama/2014/baretop_bighorn_2014.pdf
+Dirty Devil bighorn sheep survey | /pdf/grama/2014/dirtydevil_bighorn_2014.pdf
+Escalante bighorn sheep survey | /pdf/grama/2014/escalante_bighorn_2014.pdf
+Goslin Mountain bighorn sheep survey | /pdf/grama/2014/goslinmtn_bighorn_2014.pdf
+Henry Mountains, Little Rockies bighorn sheep survey | /pdf/grama/2014/henrys_littlerockies_bighorn_2014.pdf
+La Sal, Potash bighorn sheep survey | /pdf/grama/2014/lasalpotash_bighorn_2014.pdf
+Lockhart bighorn sheep survey | /pdf/grama/2014/lockhart_bighorn_2014.pdf
+Newfoundland Mountains bighorn sheep survey | /pdf/grama/2014/newfoundland_bighorn_2014.pdf
+North San Juan bighorn sheep survey | /pdf/grama/2014/northsanjuan_bighorn_2014.pdf
+Pilot Mountain bighorn sheep survey | /pdf/grama/2014/pilotmtn_bighorn_2014.pdf
+Pine Valley bighorn sheep survey | /pdf/grama/2014/pinevalley_bighorn_2014.pdf
+San Juan River bighorn sheep survey | /pdf/grama/2014/sanjuanriver_bighorn_2014.pdf
+Sheep Creek bighorn sheep survey | /pdf/grama/2014/sheepcreek_bighorn_2014.pdf
+South San Juan bighorn sheep survey | /pdf/grama/2014/southsanjuan_bighorn_2014.pdf
+West Daggett, Red Canyon bighorn sheep survey | /pdf/grama/2014/westdaggett_redcanyon_bighorn_2014.pdf
+All big game | /pdf/bg/2013/2013_all_species_hr.pdf
+Bison | /pdf/bg/2013/2013_bison_hr.pdf
+Desert bighorn sheep | /pdf/bg/2013/2013_dbs_hr.pdf
+General season deer | /pdf/bg/2013/2013_gs_deer_hr.pdf
+Limited-entry deer | /pdf/bg/2013/2013_le_deer_hr.pdf
+Limited-entry elk | /pdf/bg/2013/2013_le_elk_hr.pdf
+Limited-entry pronghorn | /pdf/bg/2013/2013_le_pronghorn_hr.pdf
+Moose data | /pdf/bg/2013/2013_moose_hr.pdf
+Mountain goat | /pdf/bg/2013/2013_mg_hr.pdf
+Rocky Mountain bighorn sheep | /pdf/bg/2013/2013_rmbs_hr.pdf
+Bison | /pdf/bg/2012/bison_hr.pdf
+Desert bighorn sheep | /pdf/bg/2012/dbs_hr.pdf
+Limited-entry deer | /pdf/bg/2012/le_deer_hr.pdf
+Limited-entry elk | /pdf/bg/2012/le_elk_hr.pdf
+Limited-entry pronghorn | /pdf/bg/2012/le_pronghorn_hr.pdf
+Moose data | /pdf/bg/2012/moose_hr.pdf
+Mountain goat | /pdf/bg/2012/rmg_hr.pdf
+Rocky Mountain bighorn sheep | /pdf/bg/2012/rmbs_hr.pdf
+Bison | /pdf/bg/2011/bison_hr.pdf
+Desert bighorn sheep | /pdf/bg/2011/dbs_hr.pdf
+Limited-entry deer | /pdf/bg/2011/le_deer_hr.pdf
+Limited-entry elk | /pdf/bg/2011/le_elk_hr.pdf
+Limited-entry pronghorn | /pdf/bg/2011/le_pronghorn_hr.pdf
+Moose | /pdf/bg/2011/moose_hr.pdf
+Mountain goat | /pdf/bg/2011/rmg_hr.pdf
+Rocky Mountain bighorn sheep | /pdf/bg/2011/rmbs_hr.pdf
+Bison | /pdf/bg/2010/bison_hr.pdf

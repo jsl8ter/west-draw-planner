@@ -85,6 +85,7 @@
         for (const u of h.units || []) {
           let t = (((TROPHY || {})[st] || {})[h.species] || {})[String(u)], e = false;
           if (!t) { t = (((ctx.TROPHY_EST || {})[st] || {})[h.species] || {})[String(u)]; e = !!t; }   // estimate from draw demand
+          if (t && t.conf === "low") e = true;   // thin evidence counts like an estimate
           if (t && (q == null || t.s > q)) { q = t.s; est = e; }
         }
         // an estimate from draw demand is weaker evidence than a researched rating: never plan on it above 3

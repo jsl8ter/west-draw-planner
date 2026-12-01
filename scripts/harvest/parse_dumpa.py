@@ -3,15 +3,7 @@ Run with job=harvest state=DUMPA. Writes data/draw/probe/<dir>/full_<name>.txt. 
 import io, os, re, sys, requests
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64)"}
-JOBS = [
-    ("COH", "elk25", "https://cpw.widencollective.com/assets/share/asset/8uno656mtu"),
-    ("COH", "deer25", "https://cpw.widencollective.com/assets/share/asset/wp8zjwayji"),
-    ("COH", "pron25", "https://cpw.widencollective.com/assets/share/asset/exyzeatjnh"),
-    ("WYH", "elk25", "https://wgfd.wyo.gov/media/33482/download"),
-    ("WYH", "deer25", "https://wgfd.wyo.gov/media/33467/download"),
-    ("WYH", "ante25", "https://wgfd.wyo.gov/media/33375/download"),
-    ("MTH", "page", "https://myfwp.mt.gov/fwpPub/harvestReports"),
-]
+JOBS = [l.split() for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "dumpa_urls.txt")) if l.strip() and not l.startswith("#")]
 
 
 def pdf_text(data, maxpages=400):
@@ -35,7 +27,10 @@ def main():
                 txt += pdf_text(data)
             else:
                 html = r.text
-                txt += "RAW HTML:\n" + html[:150000]
+                if len(html) > 300000:
+                    txt += "STRINGS:\n" + "\n".join(sorted(set(re.findall(r'["\'`]([^"\'`\s]*(?:api|/share|download|content)[^"\'`\s]*)["\'`]', html))))[:100000]
+                else:
+                    txt += "RAW HTML:\n" + html
                 m = re.search(r'(/content/[^"\s]+?download=true)', html) or re.search(r'(https://[^"\s\\]+\.pdf[^"\s\\]*)', html)
                 if m:
                     u = m.group(1).replace("&amp;", "&")

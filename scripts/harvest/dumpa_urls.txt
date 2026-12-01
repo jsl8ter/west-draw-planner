@@ -1,0 +1,8 @@
+MTH js https://myfwp.mt.gov/fwpPub/reports/scripts/harvestReports.js
+MTH div https://myfwp.mt.gov/fwpPub/harvestReportsDiv
+COH w1 https://cpw.widen.net/s/8uno656mtu
+COH w2 https://cpw.widencollective.com/assets/share/main.15ab290e335694aa4a7a.js
+COH w3 https://cpw.widencollective.com/api/rest/asset/share/8uno656mtu
+COH w4 https://cpw.widen.net/view/pdf/8uno656mtu/x.pdf
+COH w5 https://cpw.widen.net/content/8uno656mtu/original/x.pdf?download=true
+COH w6 https://cpw.widencollective.com/assets/share/asset/8uno656mtu/metadata

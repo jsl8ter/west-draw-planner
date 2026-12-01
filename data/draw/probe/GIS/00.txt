@@ -1,0 +1,8 @@
+URL: https://gis.blm.gov/arcgis/rest/services/lands?f=json
+FINAL: https://gis.blm.gov/arcgis/rest/services/lands?f=json
+TYPE: application/json; charset=UTF-8
+DISPOSITION: 
+BYTES: 911
+
+TEXT/CSV:
+{"currentVersion":11.5,"folders":[],"services":[{"name":"lands/BLM_Natl_ACEC","type":"MapServer"},{"name":"lands/BLM_Natl_Land_Water_Conservation_Fund_Acquisitions","type":"MapServer"},{"name":"lands/BLM_Natl_LPAD","type":"MapServer"},{"name":"lands/BLM_Natl_NLCS_Generalized","type":"FeatureServer"},{"name":"lands/BLM_Natl_NLCS_Generalized","type":"MapServer"},{"name":"lands/BLM_Natl_NLCS_NM_NCA_poly","type":"MapServer"},{"name":"lands/BLM_Natl_NLCS_NM_NCA","type":"MapServer"},{"name":"lands/BLM_Natl_NLCS_WLD_WSA","type":"MapServer"},{"name":"lands/BLM_Natl_NLCS_WSR","type":"MapServer"},{"name":"lands/BLM_Natl_PLAD","type":"MapServer"},{"name":"lands/BLM_Natl_SMA_Cached_BLM_Only","type":"MapServer"},{"name":"lands/BLM_Natl_SMA_Cached_with_PriUnk","type":"MapServer"},{"name":"lands/BLM_Natl_SMA_Cached_without_PriUnk","type":"MapServer"},{"name":"lands/BLM_Natl_SMA_LimitedScale","type":"MapServer"}]}

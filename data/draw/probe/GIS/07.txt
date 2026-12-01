@@ -1,0 +1,8 @@
+URL: https://www.arcgis.com/sharing/rest/search?q=PAD-US+owner:esri+type:%22Feature+Service%22&num=20&f=json
+FINAL: https://www.arcgis.com/sharing/rest/search?q=PAD-US+owner:esri+type:%22Feature+Service%22&num=20&f=json
+TYPE: application/json;charset=utf-8
+DISPOSITION: 
+BYTES: 58
+
+TEXT/CSV:
+{"total":0,"start":1,"num":20,"nextStart":-1,"results":[]}

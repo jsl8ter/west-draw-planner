@@ -6,7 +6,8 @@ Runs on GitHub Actions (needs open internet, shapely >= 2 and pyproj).
 Sources
   ownership : BLM National Surface Management Agency (SMA), layer "Surface Management Agency" of
               gis.blm.gov/.../lands/BLM_Natl_SMA_LimitedScale. That layer is dissolved to one multipolygon per
-              state and agency, so we fetch one feature per (state, agency) generalised with maxAllowableOffset.
+              administering state and agency, so we fetch every feature that touches the layer's bounding box, each
+              generalised with maxAllowableOffset (cached, since neighbouring states share features).
   wilderness: National Wilderness Preservation System polygons published by wilderness.net (all four agencies);
               fallback = USFS EDW wilderness + BLM NLCS wilderness (misses NPS / FWS wilderness).
 
@@ -165,9 +166,9 @@ def project(g):
 class Cover:
     """A pile of polygons (EPSG:5070) with a spatial index; share(unit) = area of unit covered / unit area."""
 
-    def __init__(self, polys):
+    def __init__(self, polys, projected=False):
         shapely, G, ops, validation = _sh()
-        self.polys = [q for p in polys for q in polys_of(project(p))]
+        self.polys = list(polys) if projected else [q for p in polys for q in polys_of(project(p))]
         self.tree = shapely.STRtree(self.polys) if self.polys else None
 
     def covered(self, unit):
@@ -224,36 +225,43 @@ def fetch_features(base, ids, offset, chunk):
 
 
 _OWN = {}
+_FEAT = {}     # SMA OBJECTID -> projected polygons (features are shared between neighbouring states)
 
 
-def ownership(st):
-    """Cover of BLM + USFS + state land in one state; raises if any agency could not be loaded."""
+def ownership(st, bbox):
+    """Cover of BLM + USFS + state land intersecting bbox; raises if any feature could not be loaded.
+    Selected by bounding box, not ADMIN_ST: ADMIN_ST is the administering office's state (north-west Nevada BLM
+    land is run from California, the Arizona Strip from Utah-adjacent offices, etc.)."""
     if st in _OWN:
         return _OWN[st]
     polys, notes = [], []
     for ag in AGENCIES:
-        ids = fetch_ids(SMA, f"ADMIN_ST = '{st}' AND ADMIN_AGENCY_CODE = '{ag}'")
-        if not ids:
-            notes.append(f"{ag} 0 features")
-            continue
-        got = None
-        for off in OFFSETS:
-            try:
-                got = fetch_features(SMA, ids, off, 1) + (off,)
-                break
-            except Exception as e:  # noqa: BLE001
-                log(f"src {st}: {ag} failed at offset {off}: {str(e)[:150]}")
-        if not got:
-            raise RuntimeError(f"ownership {st}/{ag} could not be downloaded")
-        plists, nbytes, fmt, off = got
-        n = sum(len(x) for x in plists)
-        for x in plists:
-            polys.extend(x)
-        notes.append(f"{ag} {len(ids)} feature(s)/{n} polygons/{nbytes // 1024} kB {fmt} offset {off}")
+        ids = fetch_ids(SMA, f"ADMIN_AGENCY_CODE = '{ag}'", bbox)
+        n = nbytes = new = 0
+        offs = set()
+        for oid in ids:
+            if oid not in _FEAT:
+                got = None
+                for off in OFFSETS:
+                    try:
+                        got = fetch_features(SMA, [oid], off, 1) + (off,)
+                        break
+                    except Exception as e:  # noqa: BLE001
+                        log(f"src {st}: {ag} object {oid} failed at offset {off}: {str(e)[:150]}")
+                if not got:
+                    raise RuntimeError(f"ownership {st}/{ag} object {oid} could not be downloaded")
+                _FEAT[oid] = [q for x in got[0] for p in x for q in polys_of(project(p))]
+                nbytes += got[1]
+                new += 1
+                offs.add(got[3])
+            n += len(_FEAT[oid])
+            polys.extend(_FEAT[oid])
+        notes.append(f"{ag} {len(ids)} feature(s)/{n} polygons ({new} downloaded, {nbytes // 1024} kB"
+                     + (f", offset {sorted(offs)}" if offs else "") + ")")
     if not polys:
         raise RuntimeError(f"ownership {st}: no polygons at all")
-    log(f"src {st}: ownership " + "; ".join(notes))
-    _OWN[st] = Cover(polys)
+    log(f"src {st}: ownership within unit bbox, " + "; ".join(notes))
+    _OWN[st] = Cover(polys, projected=True)
     return _OWN[st]
 
 
@@ -329,7 +337,7 @@ def do_layer(layer):
     for g in units.values():
         x0, y0, x1, y1 = g.bounds
         b = [x0, y0, x1, y1] if b is None else [min(b[0], x0), min(b[1], y0), max(b[2], x1), max(b[3], y1)]
-    own = ownership(st)
+    own = ownership(st, b)
     wild = wilderness(st, b)
     res, bad = {}, 0
     for u, g in units.items():

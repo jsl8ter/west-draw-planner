@@ -130,8 +130,28 @@ def merge_ut_api(d):
     d.setdefault("notes", {})["ut_api"] = f"{added} hunt-years from utahdraws.com; not matched to a known hunt: {missing[:20]}"
 
 
+def unique_ids(d):
+    """States reuse hunt numbers after retiring a hunt (Idaho especially). The record with the newest year keeps
+    the id; older records with the same id get ' (last year)' appended so every id points at one hunt."""
+    by = {}
+    for h in d["hunts"]: by.setdefault(h["id"], []).append(h)
+    n = 0
+    for hid, hs in by.items():
+        if len(hs) < 2: continue
+        hs.sort(key=lambda h: max(h["years"]) if h.get("years") else "", reverse=True)
+        for h in hs[1:]:
+            h["id"] = f"{hid} ({max(h['years']) if h.get('years') else 'old'})"; n += 1
+    # any still colliding (same id and same last year): number them
+    seen = {}
+    for h in d["hunts"]:
+        k = h["id"]; seen[k] = seen.get(k, 0) + 1
+        if seen[k] > 1: h["id"] = f"{k} #{seen[k]}"
+    return n
+
+
 def annotate(st, d):
     if st == "UT": merge_ut_api(d)
+    unique_ids(d)
     regs = load_regs(st)
     from collections import Counter
     c = Counter()

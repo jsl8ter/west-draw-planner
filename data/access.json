@@ -1,0 +1,10 @@
+{"generated":"2026-12-01","sources":["https://gis.blm.gov/arcgis/rest/services/lands/BLM_Natl_SMA_LimitedScale/MapServer/1", "https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Wilderness_Areas_in_the_United_States/FeatureServer/0"],
+"log":[
+"public: counted BLM + USFS + state-owned surface (BLM SMA agency codes BLM, USFS, ST; state = trust, wildlife and park lands together); NPS, FWS, BOR, DOD, tribal, local and private not counted; wild = designated wilderness of any agency",
+"src WY: ownership BLM 2 feature(s)/11184 polygons/2388 kB geojson offset 0.002; USFS 2 feature(s)/942 polygons/343 kB geojson offset 0.002; ST 7 feature(s)/10392 polygons/1526 kB geojson offset 0.002",
+"src WY: wilderness 15 features/20 polygons from wilderness.net NWPS",
+"WYER: 3 units from 3 features (0 skipped, 0 failed), mean pub 0.49, units with wilderness 2"
+],
+"layers":{
+"WYER":{"Eastern":{"pub":0.22,"wild":0.0},"Southern":{"pub":0.58,"wild":0.01},"Western":{"pub":0.68,"wild":0.1}}
+}}

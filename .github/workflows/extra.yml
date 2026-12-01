@@ -1,0 +1,53 @@
+name: Extra data (harvest success, land access)
+
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "harvest | access | probe"
+        default: "harvest"
+      state:
+        description: "State code (harvest/probe) or layer ids (access; blank = all)"
+        default: ""
+      urls:
+        description: "For probe: space-separated URLs"
+        default: ""
+  schedule:
+    - cron: "17 9 5 2,8 *"   # twice a year: refresh harvest success for every state
+
+permissions:
+  contents: write
+
+concurrency:
+  group: extra-${{ github.event.inputs.job || 'sched' }}-${{ github.event.inputs.state || 'all' }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pdfplumber openpyxl xlrd requests beautifulsoup4 pypdf shapely pyproj
+      - name: Run
+        env:
+          JOB: ${{ github.event.inputs.job || 'harvest' }}
+          STATE: ${{ github.event.inputs.state || '' }}
+          URLS: ${{ github.event.inputs.urls || '' }}
+        run: |
+          case "$JOB" in
+            harvest) for s in ${STATE:-CO WY UT AZ NM NV OR ID MT}; do f=scripts/harvest/parse_$(echo $s | tr A-Z a-z).py; [ -f $f ] && (python $f || echo "FAILED $s"); done ;;
+            access)  python scripts/gis/access.py $STATE ;;
+            probe)   python scripts/draw/probe.py $STATE $URLS ;;
+          esac
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update harvest / access data"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && break; sleep $((RANDOM % 10 + 3)); done

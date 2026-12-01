@@ -1,48 +1,128 @@
-URL: https://myodfw.com/sites/default/files/2025-11/2025_elk_points.xlsx
-FINAL: https://myodfw.com/sites/default/files/2025-11/2025_elk_points.xlsx
-TYPE: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+URL: https://myodfw.com/sites/default/files/2026-04/Pronghorn_Harvest_Summary.pdf
+FINAL: https://myodfw.com/sites/default/files/2026-04/Pronghorn_Harvest_Summary.pdf
+TYPE: application/pdf
 DISPOSITION: 
-BYTES: 186742
+BYTES: 134788
+
+PDF PAGES: 3
 
 
------ SHEET 2025_elk_points (max_row=2325, max_col=18) -----
-Hunt Number | Hunt Name | Tags Authorized | Resident Apps | Resident Drawn | Non-Resident Apps | Non-Resident Drawn | Total Apps | Total Drawn | Total Points-Apps | Total Points Drawn P1 | Total Points Drawn P2 | Points | Applicants | Resident  Apps | Resident  Drawn | Non-Resident  Apps | Non-Resident  Drawn
-200M | Cascade Muzzleloader | 990 | 294 | 294 | 6 | 6 | 300 | 300 | 167 | 167 | 0 | 0 | 192 | 187 | 0 | 5 | 0
-200M | Cascade Muzzleloader | 990 | 294 | 294 | 6 | 6 | 300 | 300 | 167 | 167 | 0 | 1 | 74 | 73 | 73 | 1 | 1
-200M | Cascade Muzzleloader | 990 | 294 | 294 | 6 | 6 | 300 | 300 | 167 | 167 | 0 | 2 | 18 | 18 | 18 | 0 | 0
-200M | Cascade Muzzleloader | 990 | 294 | 294 | 6 | 6 | 300 | 300 | 167 | 167 | 0 | 3 | 10 | 10 | 10 | 0 | 0
-200M | Cascade Muzzleloader | 990 | 294 | 294 | 6 | 6 | 300 | 300 | 167 | 167 | 0 | 4 | 3 | 3 | 3 | 0 | 0
-200M | Cascade Muzzleloader | 990 | 294 | 294 | 6 | 6 | 300 | 300 | 167 | 167 | 0 | 5 | 3 | 3 | 3 | 0 | 0
-200R | Oregon Youth Bow | 329 | 106 | 106 | 18 | 16 | 124 | 122 | 87 | 87 | 0 | 0 | 81 | 71 | 0 | 10 | 0
-200R | Oregon Youth Bow | 329 | 106 | 106 | 18 | 16 | 124 | 122 | 87 | 87 | 0 | 1 | 20 | 16 | 16 | 4 | 4
-200R | Oregon Youth Bow | 329 | 106 | 106 | 18 | 16 | 124 | 122 | 87 | 87 | 0 | 2 | 13 | 11 | 11 | 2 | 2
-200R | Oregon Youth Bow | 329 | 106 | 106 | 18 | 16 | 124 | 122 | 87 | 87 | 0 | 3 | 4 | 4 | 4 | 0 | 0
-200R | Oregon Youth Bow | 329 | 106 | 106 | 18 | 16 | 124 | 122 | 87 | 87 | 0 | 4 | 3 | 3 | 3 | 0 | 0
-200R | Oregon Youth Bow | 329 | 106 | 106 | 18 | 16 | 124 | 122 | 87 | 87 | 0 | 5 | 1 | 1 | 1 | 0 | 0
-200R | Oregon Youth Bow | 329 | 106 | 106 | 18 | 16 | 124 | 122 | 87 | 87 | 0 | 6 | 2 | 0 | 0 | 2 | 2
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 0 | 205 | 196 | 0 | 9 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 1 | 129 | 127 | 0 | 2 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 2 | 115 | 113 | 0 | 2 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 3 | 58 | 55 | 0 | 3 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 4 | 35 | 35 | 0 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 5 | 34 | 33 | 0 | 1 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 6 | 28 | 27 | 0 | 1 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 7 | 23 | 22 | 0 | 1 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 8 | 20 | 20 | 0 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 9 | 15 | 15 | 0 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 10 | 13 | 13 | 0 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 11 | 13 | 13 | 0 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 12 | 9 | 9 | 0 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 13 | 6 | 6 | 4 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 14 | 3 | 3 | 3 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 688 | 10 | 19 | 0 | 707 | 10 | 1983 | 109 | 5 | 15 | 1 | 1 | 1 | 0 | 0
-210A1 | W Saddle Mtn No. 1 | 41 | 295 | 39 | 7 | 1 | 302 | 40 | 681 | 214 | 17 | 0 | 75 | 71 | 0 | 4 | 0
-210A1 | W Saddle Mtn No. 1 | 41 | 295 | 39 | 7 | 1 | 302 | 40 | 681 | 214 | 17 | 1 | 69 | 68 | 0 | 1 | 0
-210A1 | W Saddle Mtn No. 1 | 41 | 295 | 39 | 7 | 1 | 302 | 40 | 681 | 214 | 17 | 2 | 46 | 46 | 0 | 0 | 0
-210A1 | W Saddle Mtn No. 1 | 41 | 295 | 39 | 7 | 1 | 302 | 40 | 681 | 214 | 17 | 3 | 37 | 37 | 0 | 0 | 0
-210A1 | W Saddle Mtn No. 1 | 41 | 295 | 39 | 7 | 1 | 302 | 40 | 681 | 214 | 17 | 4 | 30 | 30 | 0 | 0 | 0
-210A1 | W Saddle Mtn No. 1 | 41 | 295 | 39 | 7 | 1 | 302 | 40 | 681 | 214 | 17 | 5 | 19 | 18 | 4 | 1 | 0
-210A1 | W Saddle Mtn No. 1 | 41 | 295 | 39 | 7 | 1 | 302 | 40 | 681 | 214 | 17 | 6 | 12 | 12 | 12 | 0 | 0
-210A1 | W Saddle Mtn No. 1 | 41 | 295 | 39 | 7 | 1 | 302 | 40 | 681 | 214 | 17 | 7 | 8 | 8 | 8 | 0 | 0
-210A1 | W Saddle Mtn No. 1 | 41 | 295 | 39 | 7 | 1 | 302 | 40 | 681 | 214 | 17 | 9 | 2 | 1 | 1 | 1 | 1
-210A1 | W Saddle Mtn No. 1 | 41 | 295 | 39 | 7 | 1 | 302 | 40 | 681 | 214 | 17 | 10 | 3 | 3 | 3 | 0 | 0
+----- PAGE 1 TEXT -----
+2025 Estimated Pronghorn Harvest by Wildlife Management Unit and Hunt based on Mandatory Harvest
+Survey Reports.
+Table1:
+Unit Season/Tag/Hunt Total Bucks Does DaysHunted HarvestTotal Success%
+Name Hunters
+Controlled
+Central
+Grizzly 438GrizzlyUnit 4 3 0 5 3 75%
+Maury 436MauryUnit 23 16 0 74 16 68%
+436RMauryUnitBow 18 4 0 83 4 21%
+Ochoco 437OchocoUnit 66 20 6 245 26 40%
+Paulina 435PaulinaUnit 10 9 0 21 9 90%
+435MPaulinaUnitMuzzleloader 6 4 1 19 5 80%
+435RPaulinaUnitBow 2 1 0 7 1 50%
+Central Zone Total 129 57 7 454 64 50%
+Columbia
+Biggs 440A1ColumbiaPlateauNo. 1 10 0 3 22 3 29%
+440A2ColumbiaPlateauNo. 2 9 9 0 21 9 100%
+Maupin 440A1ColumbiaPlateauNo. 1 0 0 0 0 0 0%
+440A2ColumbiaPlateauNo. 2 1 0 0 1 0 0%
+Columbia Zone Total 20 9 3 44 12 60%
+Northeast
+Beulah 465BeulahUnit 24 14 0 97 14 56%
+Catherine 453TCatherineCrUnitYouth 3 3 0 6 3 100%
+Creek
+Columbia 440A1ColumbiaPlateauNo. 1 21 0 10 41 10 47%
+Basin
+440A2ColumbiaPlateauNo. 2 10 8 0 22 8 75%
+Fossil 445AFossilUnitNo. 1 11 0 4 19 4 33%
+445BFossilUnitNo. 2 7 2 0 23 2 25%
+Heppner 440A1ColumbiaPlateauNo. 1 3 0 0 3 0 0%
+440A2ColumbiaPlateauNo. 2 2 1 0 5 1 50%
+447Northside-Ritter 0 0 0 0 0 0%
+Keating 462PineCr-Keating 5 5 0 18 5 100%
+1
+
+----- PAGE 2 TEXT -----
+Table1: (continued)
+Season Zone Unit Season/Tag/Hunt Total Bucks Does Days Hunted Harvest Total Success %
+Type Name Hunters
+Lookout 464LookoutMtnUnit 7 7 0 15 7 100%
+Mountain
+464RLookoutMtnUnitBow 6 3 0 24 3 50%
+Murderers 446MurderersCrUnit 48 31 0 159 31 64%
+Creek
+Northside 447Northside-Ritter 5 3 0 12 3 67%
+Pine 462PineCr-Keating 0 0 0 0 0 0%
+Creek
+Sumpter 451SumpterUnit 5 5 0 17 5 100%
+Northeast Zone Total 157 82 14 461 96 61%
+Southeast
+Beatys 470ABeatysButteNo. 1 64 54 0 264 54 84%
+Butte
+470BBeatysButteNo. 2 68 54 0 249 54 80%
+470CHartMtn 31 28 0 80 28 93%
+470RBeatysButteBow 27 9 0 127 9 33%
+470R1HartMtnBow 13 9 0 70 9 71%
+470THartMtnYouth 3 3 0 16 3 100%
+Juniper 466BHarneyBasin 5 0 1 15 1 25%
+470CHartMtn 4 4 0 12 4 100%
+470R1HartMtnBow 2 0 0 14 0 0%
+470THartMtnYouth 0 0 0 0 0 0%
+471AJuniper 56 46 0 210 46 81%
+Malheur 466A1MalheurRvrUnitNo. 1 81 66 4 229 70 86%
+River
+466A2MalheurRvrUnitNo. 2 79 51 1 229 54 68%
+466BHarneyBasin 12 0 10 31 10 80%
+466RMalheurRvrUnitBow 43 12 0 125 12 29%
+Owyhee 467OwyheeUnit 58 33 5 201 38 65%
+467ROwyheeUnitBow 28 7 1 112 9 30%
+Silvies 466BHarneyBasin 4 0 0 25 0 0%
+472A1SilviesUnitNo. 1 45 23 3 142 27 59%
+472A2SilviesUnitNo. 2 42 21 2 154 24 56%
+472BRiley 26 0 4 78 4 18%
+Steens 466BHarneyBasin 4 0 1 15 1 33%
+Mountain
+2
+
+----- PAGE 3 TEXT -----
+Table1: (continued)
+Season Zone Unit Season/Tag/Hunt Total Bucks Does Days Hunted Harvest Total Success %
+Type Name Hunters
+469ASteensMtn 66 55 0 190 55 83%
+469MSteensMtnMuzzleloader 29 15 0 90 15 52%
+Wagontire 473ANWagontire 34 23 0 103 23 68%
+473MWagontireUnitMuzzleloader 13 6 2 40 8 62%
+473RWagontireUnitBow 5 0 0 24 0 0%
+Warner 474AWarnerUnitNo. 1 48 47 0 121 47 98%
+474BWarnerUnitNo. 2 51 47 0 159 47 93%
+474RWarnerUnitBow 32 13 0 128 13 41%
+Whitehorse 468WhitehorseUnit 134 110 8 396 118 88%
+Southeast Zone Total 1107 736 42 3649 783 71%
+SouthCentral
+Fort 476AFortRock-SilverLake 14 12 1 37 13 91%
+Rock
+476MFortRock-SilverLakeMuzzleloader 8 3 0 39 3 43%
+477RESlopeBow 5 0 0 19 0 0%
+Interstate 475AEInterstate 35 22 4 92 25 72%
+475MGerberReservoirMuzzleloader 30 9 0 99 9 29%
+475R1EInterstateBow 28 6 0 88 6 22%
+475R2GerberReservoirBow 57 11 1 240 12 21%
+475TGerberReservoirYouth 23 17 0 80 17 73%
+Klamath 432TSwanLakeYouth 3 3 0 3 3 100%
+Falls
+475MGerberReservoirMuzzleloader 4 3 0 16 3 67%
+475R2GerberReservoirBow 11 3 0 38 3 25%
+475TGerberReservoirYouth 2 0 0 9 0 0%
+Silver 476AFortRock-SilverLake 26 13 4 111 17 65%
+Lake
+476MFortRock-SilverLakeMuzzleloader 25 12 1 92 13 50%
+Sprague 475MGerberReservoirMuzzleloader 0 0 0 0 0 0%
+475R2GerberReservoirBow 1 0 0 7 0 0%
+475TGerberReservoirYouth 0 0 0 0 0 0%
+South Central Zone Total 272 114 11 970 124 46%
+.
+.
+. Grand Total 1685 998 77 5578 1079 64%
+3

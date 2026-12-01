@@ -1,49 +1,143 @@
-URL: https://myodfw.com/sites/default/files/2025-09/2024%20Preference%20Point%20Draw%20Report%20Elk.xlsx
-FINAL: https://myodfw.com/sites/default/files/2025-09/2024%20Preference%20Point%20Draw%20Report%20Elk.xlsx
-TYPE: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+URL: https://myodfw.com/sites/default/files/2026-04/Buck_Deer_Any_Legal_Weapon_Harvest_Summary.pdf
+FINAL: https://myodfw.com/sites/default/files/2026-04/Buck_Deer_Any_Legal_Weapon_Harvest_Summary.pdf
+TYPE: application/pdf
 DISPOSITION: 
-BYTES: 300030
+BYTES: 145385
+
+PDF PAGES: 6
 
 
------ SHEET PreferencePointsDrawReportStati (max_row=2354, max_col=18) -----
- |  |  | Preference Points Draw Report |  |  |  |  |  |  |  |  |  |  |  |  |  | 
- |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
-Processed on:9/25/2024 12:51:36 PM |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
-Total First Choice Applicants: 2024 Elk |  |  |  |  |  |  |  |  |  |  |  | Applicants included in Preference Point Draw Phase(75%) |  |  |  |  | 
-Hunt Number | Hunt Name | Tags Authorized | Resident Apps | Resident Drawn | Non-Resident Apps | Non-Resident Drawn | Total Apps | Total Drawn | Total 
-Points-Apps | Total Points Drawn P1 | Total Points Drawn P2 |  Points | Applicants | Resident Apps  | Resident Drawn  | Non Resident Apps  | Non Resident Drawn 
-200M | Cascade Muzzleloader | 990 | 350 | 350 | 4 | 4 | 354 | 354 | 241 | 225 | 16 | 12 | 1 | 1 | 1 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 6 | 1 | 1 | 1 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 5 | 3 | 3 | 3 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 4 | 4 | 4 | 4 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 3 | 7 | 7 | 7 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 2 | 28 | 28 | 28 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 1 | 98 | 95 | 95 | 3 | 3
- |  |  |  |  |  |  |  |  |  |  |  | 0 | 212 | 211 | 0 | 1 | 0
-200R | Oregon Youth Bow | 315 | 125 | 125 | 14 | 14 | 139 | 139 | 81 | 81 | 0 | 5 | 2 | 2 | 2 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 3 | 6 | 6 | 6 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 2 | 12 | 10 | 10 | 2 | 2
- |  |  |  |  |  |  |  |  |  |  |  | 1 | 29 | 22 | 22 | 7 | 7
- |  |  |  |  |  |  |  |  |  |  |  | 0 | 90 | 85 | 0 | 5 | 0
-210 | Saddle Mtn Unit | 11 | 642 | 10 | 11 | 1 | 653 | 11 | 1962 | 116 | 3 | 19 | 1 | 1 | 1 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 18 | 1 | 1 | 1 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 14 | 1 | 1 | 1 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 13 | 7 | 6 | 4 | 1 | 1
- |  |  |  |  |  |  |  |  |  |  |  | 12 | 9 | 9 | 0 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 11 | 13 | 13 | 0 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 10 | 10 | 10 | 0 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 9 | 23 | 23 | 0 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 8 | 16 | 16 | 0 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 7 | 18 | 18 | 0 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 6 | 19 | 18 | 0 | 1 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 5 | 47 | 47 | 0 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 4 | 47 | 46 | 0 | 1 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 3 | 50 | 50 | 0 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 2 | 80 | 79 | 0 | 1 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 1 | 145 | 139 | 0 | 6 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 0 | 166 | 165 | 0 | 1 | 0
-210A1 | W Saddle Mtn No. 1 | 41 | 287 | 39 | 6 | 1 | 293 | 40 | 621 | 193 | 15 | 12 | 1 | 1 | 1 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 9 | 2 | 2 | 2 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 8 | 1 | 0 | 0 | 1 | 1
- |  |  |  |  |  |  |  |  |  |  |  | 7 | 5 | 5 | 5 | 0 | 0
- |  |  |  |  |  |  |  |  |  |  |  | 6 | 15 | 14 | 14 | 1 | 0
+----- PAGE 1 TEXT -----
+2025 Estimated Any Legal Weapon Buck Deer Harvest by Zone, Wildlife Management Unit and Hunt, based on Mandatory Harvest Survey
+Reports.
+Unit Season/Tag/Hunt Total DaysHunted Antlerless TotalBuck HarvestTotal Spike 2pt 3pt 4+pt Success%
+Name Hunters
+Controlled
+Northwest
+Alsea GeneralAnyLegalWeaponWesternOregonw/119A 69 472 0 29 29 7 16 5 1 42%
+Mckenzie 119AWHighCascade 201 697 1 40 42 3 15 11 11 21%
+GeneralAnyLegalWeaponWesternOregonw/119A 254 1771 3 90 93 13 26 30 21 36%
+Saddle GeneralAnyLegalWeaponWesternOregonw/119A 23 176 0 9 9 3 5 1 0 39%
+Mountain
+Santiam 119AWHighCascade 400 1436 1 41 42 6 14 10 11 10%
+GeneralAnyLegalWeaponWesternOregonw/119A 387 2682 3 133 136 22 55 30 26 35%
+Scappoose GeneralAnyLegalWeaponWesternOregonw/119A 17 111 0 10 9 0 3 4 3 54%
+Siuslaw GeneralAnyLegalWeaponWesternOregonw/119A 44 233 0 19 18 1 8 3 7 41%
+Stott GeneralAnyLegalWeaponWesternOregonw/119A 27 236 0 12 12 1 1 7 3 43%
+Mountain
+Trask GeneralAnyLegalWeaponWesternOregonw/119A 61 456 0 16 16 1 8 4 3 26%
+Willamette GeneralAnyLegalWeaponWesternOregonw/119A 72 472 0 30 30 4 9 10 7 42%
+Wilson 112WilsonUnit 15 149 0 4 4 0 2 2 0 29%
+GeneralAnyLegalWeaponWesternOregonw/119A 22 115 0 8 8 3 1 3 1 35%
+Northwest Zone Total 1592 9006 8 441 448 64 163 120 94 28%
+Southwest
+Applegate GeneralAnyLegalWeaponWesternOregonw/119A 34 233 0 13 13 0 1 5 7 38%
+Chetco GeneralAnyLegalWeaponWesternOregonw/119A 14 78 0 10 10 1 4 4 1 73%
+Dixon 119AWHighCascade 91 272 0 19 18 3 3 6 7 20%
+122DixonUnit 17 135 0 15 15 0 1 2 12 88%
+123AUmpqua 7 34 0 5 5 0 1 0 4 80%
+GeneralAnyLegalWeaponWesternOregonw/119A 111 874 0 60 60 7 9 22 22 54%
+Evans GeneralAnyLegalWeaponWesternOregonw/119A 35 259 0 26 26 5 4 8 9 74%
+Creek
+Indigo 119AWHighCascade 85 333 0 2 3 1 1 0 0 3%
+123AUmpqua 1 3 1 0 1 0 0 0 0 100%
+GeneralAnyLegalWeaponWesternOregonw/119A 107 731 1 48 50 7 10 17 14 46%
+Melrose 123AUmpqua 31 108 0 26 26 0 0 10 16 83%
+1
+
+----- PAGE 2 TEXT -----
+(continued)
+Season Zone Unit Season/Tag/Hunt Total Days Hunted Antlerless Total Buck Harvest Total Spike 2 pt 3 pt 4+ pt Success %
+Type Name Hunters
+123BNBankHabitat 3 16 0 2 2 0 0 0 2 67%
+GeneralAnyLegalWeaponWesternOregonw/119A 56 388 0 33 33 1 4 12 16 58%
+Powers GeneralAnyLegalWeaponWesternOregonw/119A 20 129 0 10 10 1 4 1 4 53%
+Rogue 119AWHighCascade 45 145 0 8 8 0 1 1 6 19%
+GeneralAnyLegalWeaponWesternOregonw/119A 60 426 0 15 14 3 5 3 4 24%
+Sixes GeneralAnyLegalWeaponWesternOregonw/119A 5 23 0 1 1 0 1 0 0 25%
+Tioga GeneralAnyLegalWeaponWesternOregonw/119A 18 93 0 5 5 0 4 0 1 29%
+Southwest Zone Total 740 4280 2 298 300 29 53 91 125 41%
+Central
+Grizzly 138GrizzlyUnit 594 2831 7 229 235 16 48 67 98 40%
+Maury 136MauryUnit 221 974 1 78 79 4 25 17 32 36%
+Metolius 139MetoliusUnit 182 879 1 83 85 6 16 29 32 46%
+Ochoco 137OchocoUnit 1473 7857 9 310 318 26 106 84 94 22%
+Paulina 135PaulinaUnit 696 3761 5 178 183 11 73 44 50 26%
+Upper 134UpperDeschutesUnit 1235 6642 5 256 261 22 100 53 81 21%
+De-
+schutes
+Central Zone Total 4401 22944 28 1134 1161 85 368 294 387 26%
+Columbia
+Biggs 143AEBiggs 494 1858 5 254 259 8 63 63 120 52%
+143BWBiggs 607 2063 6 344 351 16 68 115 145 58%
+143CJohnDayCanyon 15 53 0 12 13 0 0 2 10 85%
+Hood 141AHood-WhiteRiver 4 16 0 1 1 0 0 0 1 33%
+142AHoodUnitNo. 1 277 1281 2 70 73 6 27 16 21 26%
+142BHoodUnitNo. 2 14 88 0 9 8 0 0 3 6 60%
+Maupin 140MaupinUnit 292 999 1 122 123 8 31 37 46 42%
+White 141AHood-WhiteRiver 28 108 0 11 11 3 3 4 1 38%
+River
+141BWhiteRiverUnitNo. 1 788 3489 7 368 376 40 88 114 126 48%
+141CWhiteRiverUnitNo. 2 15 81 1 11 13 0 0 5 6 86%
+141TTheDallesWatershedYouth 5 11 0 5 5 0 0 1 4 100%
+Columbia Zone Total 2539 10047 22 1207 1233 81 280 360 486 49%
+Northeast
+2
+
+----- PAGE 3 TEXT -----
+(continued)
+Season Zone Unit Season/Tag/Hunt Total Days Hunted Antlerless Total Buck Harvest Total Spike 2 pt 3 pt 4+ pt Success %
+Type Name Hunters
+Beulah 165BeulahUnit 1301 6126 8 638 647 20 166 166 286 50%
+165TBeulahUnitYouth 21 76 1 14 16 3 4 3 4 79%
+Catherine 153CatherineCrUnit 292 1250 0 129 129 6 25 32 66 44%
+Creek
+Chesnimnus 158ChesnimnusUnit 316 1416 4 150 153 12 46 35 57 49%
+Columbia 144ColumbiaBasinUnit 1339 4466 22 795 817 17 157 241 380 61%
+Basin
+Desolation 150DesolationUnit 525 2784 2 197 199 19 71 52 55 38%
+Fossil 145FossilUnitNo. 1 1105 4848 5 343 349 22 81 110 130 32%
+145AFossilUnitNo. 2 15 74 0 11 12 0 0 5 6 79%
+Heppner 148HeppnerUnitNo. 1 1658 8274 5 387 392 25 131 96 135 24%
+148AHeppnerUnitNo. 2 11 37 0 10 9 0 1 4 5 89%
+Imnaha 161ImnahaUnit 525 2654 2 189 192 23 55 36 75 37%
+Keating 163KeatingUnit 294 1537 4 174 178 7 32 41 94 60%
+Lookout 164LookoutMtnUnit 211 913 2 116 117 4 26 27 59 55%
+Mountain
+Minam 160MinamUnit 340 1267 6 178 184 10 27 60 81 54%
+Mt. 154AEMtEmily 110 489 0 45 45 4 6 14 21 41%
+Emily
+154BWMtEmily 257 1196 3 93 95 0 17 38 38 37%
+154CMtEmilyUnit 12 56 0 7 7 0 0 0 7 58%
+154TMtEmilyUnitYouth 14 56 0 8 9 0 3 2 3 62%
+Murderers 146MurderersCrUnit 619 3155 1 336 337 16 93 82 145 54%
+Creek
+Northside 147NorthsideUnit 658 3497 2 219 221 8 58 59 94 34%
+Pine 162PineCrUnit 180 910 0 83 83 1 14 32 36 46%
+Creek
+Sled 157SledSpringsUnit 1083 4827 6 477 483 27 146 122 182 45%
+Springs
+157ALowerWallowaValley 58 195 7 35 43 2 1 15 17 74%
+Snake 159SnakeRvrUnit 215 921 3 106 108 3 32 19 52 50%
+River
+Starkey 152AStarkey 280 1426 0 89 88 11 20 27 31 31%
+Sumpter 151SumpterUnit 758 3464 5 353 358 16 107 80 150 47%
+3
+
+----- PAGE 6 TEXT -----
+(continued)
+Season Zone Unit Season/Tag/Hunt Total Days Hunted Antlerless Total Buck Harvest Total Spike 2 pt 3 pt 4+ pt Success %
+Type Name Hunters
+Evans GeneralWesternDeer 2483 16983 8 1285 1293 137 437 414 297 52%
+Creek
+Indigo GeneralWesternDeer 3173 21627 59 1288 1347 192 414 332 350 42%
+Melrose GeneralWesternDeer 3306 21772 33 1732 1765 119 478 626 509 53%
+Powers GeneralWesternDeer 1264 9358 6 565 571 67 195 180 123 45%
+Rogue GeneralWesternDeer 5596 38787 29 1560 1590 225 437 490 408 28%
+Sixes GeneralWesternDeer 1140 7659 3 605 608 46 188 218 153 53%
+Tioga GeneralWesternDeer 3194 23335 18 1050 1067 111 409 371 159 33%
+Southwest Zone Total 29788 206727 217 12299 12514 1375 3900 3867 3157 42%
+.
+.
+. Grand Total 100223 635139 754 36820 37581 4169 12114 10779 9758 37%
+6

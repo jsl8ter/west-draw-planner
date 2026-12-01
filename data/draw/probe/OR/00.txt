@@ -1,48 +1,235 @@
-URL: https://myodfw.com/sites/default/files/2026-07/2026%20Elk%20Preference%20Point%20Draw%20Report.xlsx
-FINAL: https://myodfw.com/sites/default/files/2026-07/2026%20Elk%20Preference%20Point%20Draw%20Report.xlsx
-TYPE: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+URL: https://myodfw.com/articles/big-game-hunting-harvest-statistics
+FINAL: https://myodfw.com/articles/big-game-hunting-harvest-statistics
+TYPE: text/html; charset=utf-8
 DISPOSITION: 
-BYTES: 189335
+BYTES: 85638
 
+HTML TEXT:
+ Big game hunting harvest statistics | Oregon Department of Fish &amp; Wildlife Skip to main content Accessibility Oregon Department of Fish &amp; Wildlife Secondary About ODFW Commission News Volunteer Workshops &amp; Events Regulations Buy a license Buy license Keywords Activity - Any - Big Game Hunting Big Game Hunting Report Crabbing &amp; Clamming Crabbing &amp; Clamming Report Fishing Fishing Report Game Bird Hunting Game Bird Hunting Report Recreation Report Wildlife Viewing Wildlife Viewing Report News Type - Any - Article Educational Moment Educational Segment Education Collection Landing Page News Recreation Report Site Sections Species and Subspecies Workshop and Events Zones or Areas × Main navigation Explore About ODFW Commission News Volunteer Workshops &amp; Events Regulations Crabbing &amp; Clamming Wildlife Viewing Recreation Report Fishing Big Game Hunting Game Bird Hunting Buy license Articles Big game hunting harvest statistics See the latest&nbsp;and historic&nbsp;data about big game hunting statistics for different hunts.&nbsp; 2025 big game statistics 2025 Antlerless Deer Public vs Private Harvest Summary 2025 Buck Deer Public vs Private Harvest Summary 2025 Elk Public vs Private Harvest Summary 2025 General Season Deer and Elk Public vs Private Harvest Summary 2025 Antlerless Deer Harvest 2025 General Season Antlerless Elk Damage Harvest 2025 Archery Buck Deer Harvest 2025 Archery Elk Harvest 2025 Black Bear Harvest 2025 Bighorn Sheep Harvest 2025 Cougar Harvest 2025 Muzzleloader Buck Deer Harvest 2025 Muzzleloader Elk Harvest 2025 Pronghorn Harvest 2025 Any Legal Weapon Buck Deer Harvest 2025 Any Legal Weapon Elk Harvest 2025 Rocky Mountain Goat Harvest 2024 big game statistics 2024 Antlerless Deer Public vs Private Harvest Summary 2024 Buck Deer Public vs Private Harvest Summary 2024 Elk Public vs Private Harvest Summary 2024 General Season Deer and Elk Public vs Private Harvest Summary 2024 Antlerless Deer Harvest 2024 General Season Antlerless Elk Damage Harvest 2024 Archery Buck Deer Harvest 2024 Archery Elk Harvest 2024 Black Bear Harvest 2024 Bighorn Sheep Harvest 2024 Cougar Harvest 2024 Muzzleloader Buck Deer Harvest 2024 Muzzleloader Elk Harvest 2024 Pronghorn Harvest 2024 Any Legal Weapon Buck Deer Harvest 2024 Any Legal Weapon Elk Harvest 2024 Rocky Mountain Goat Harvest 2023 big game statistics 2023 Antlerless Deer Public vs Private Harvest Summary 2023 Buck Deer Public vs Private Harvest Summary 2023 Elk Public vs Private Harvest Summary 2023 General Season Deer and Elk Public vs Private Harvest Summary 2023 Antlerless Deer Harvest 2023 General Season Antlerless Elk Damage Harvest 2023 Archery Buck Deer Harvest 2023 Archery Elk Harvest 2023 Black Bear Harvest 2023 Bighorn Sheep Harvest 2023 Cougar Harvest 2023 Muzzleloader Buck Deer Harvest 2023 Muzzleloader Elk Harvest 2023 Pronghorn Harvest 2023 Any Legal Weapon Buck Deer Harvest 2023 Any Legal Weapon Elk Harvest 2023 Rocky Mountain Goat Harvest 2022 big game statistics 2022 Antlerless Deer Public vs Private Harvest Summary 2022 Buck Deer Public vs Private Harvest Summary 2022 Elk Public vs Private Harvest Summary 2022 General Season Deer and Elk Public vs Private Harvest Summary 2022 Antlerless Deer Harvest 2022 General Season Antlerless Elk Damage Harvest 2022 Archery Buck Deer Harvest 2022 Archery Elk Harvest 2022 Black Bear Harvest 2022 Bighorn Sheep Harvest 2022 Cougar Harvest 2022 Muzzleloader Buck Deer Harvest 2022 Muzzleloader Elk Harvest 2022 Pronghorn Harvest 2022 Any Legal Weapon Buck Deer Harvest 2022 Any Legal Weapon Elk Harvest 2022 Rocky Mountain Goat Harvest 2021 big game statistics 2021 Antlerless Deer Harvest 2021 General Season Antlerless Elk Harvest 2021 Archery Buck Deer Harvest 2021 Archery Elk Harvest 2021 Black Bear Harvest 2021 Bighorn Sheep Harvest 2021 Cougar Harvest 2021 Muzzleloader Buck Deer Harvest 2021 Muzzleloader Elk Harvest 2021 Pronghorn Harvest 2021 Any Legal Weapon Buck Deer Harvest 2021 Any Legal Weapon Elk Harvest 2021 Rocky Mountain Goat Harvest 2020 big game statistics 2020 Antlerless Deer Harvest 2020 General Season Antlerless Elk Harvest 2020 Archery Buck Deer Harvest 2020 Archery Elk Harvest 2020 Black Bear Harvest 2020 Bighorn Sheep Harvest 2020 Cougar Harvest 2020 Muzzleloader Buck Deer Harvest 2020 Muzzleloader Elk Harvest 2020 Pronghorn Harvest 2020 Rifle Buck Deer Harvest 2020 Rifle Elk Harvest 2020 Rocky Mountain Goat Harvest Previous Years 2014 through 2019 2019 big game statistics 2019 Antlerless Deer Harvest 2019 Archery Buck Deer Harvest 2019 Archery Elk Harvest 2019 Black Bear Harvest 2019 Bighorn Sheep Harvest 2019 Cougar Harvest 2019 Muzzleloader Buck Deer Harvest 2019 Muzzleloader Elk Harvest 2019 Pronghorn Harvest 2019 Rifle Buck Deer Harvest 2019 Rifle Elk Harvest 2019 Rocky Mountain Goat Harvest 2018 big game statistics 2018 Black Bear Harvest 2018 Bighorn Sheep Harvest 2018 Cougar Harvest 2018 100 Series Deer Harvest 2018 600 Series Deer Harvest 2018 Archery Deer Harvest 2018 Archery Elk Harvest 2018 Muzzleloader Deer Harvest 2018 Muzzleloader Elk Harvest 2018 Pronghorn Harvest 2018 Rifle Elk Harvest 2018 Rocky Mountain Goat Harvest 2017 big game statistics 2017 Black Bear Harvest 2017 Bighorn Sheep Harvest 2017 Cougar Harvest 2017 100 Series Deer Harvest 2017 600 Series Deer Harvest 2017 Archery Deer Harvest 2017 Archery Elk Harvest 2017 Muzzleloader Deer Harvest 2017 Muzzleloader Elk Harvest 2017 Pronghorn Harvest 2017 Rifle Elk Harvest 2016 big game statistics 2016 Black Bear Harvest 2016 Bighorn Sheep Harvest 2016 Cougar Harvest 2016 100 Series Deer Harvest 2016 600 Series Deer Harvest 2016 Archery Deer Harvest 2016 Archery Elk Harvest 2016 Muzzleloader Deer Harvest 2016 Muzzleloader Elk Harvest 2016 Pronghorn Harvest 2016 Rifle Elk Harvest 2015 big game statistics 2015 Black Bear Harvest 2015 Bighorn Sheep Harvest 2015 Cougar Harvest 2015 100 Series Deer Harvest 2015 600 Series Deer Harvest 2015 Archery Deer Harvest 2015 Archery Elk Harvest 2015 Muzzleloader Deer Harvest 2015 Muzzleloader Elk Harvest 2015 Pronghorn Harvest 2015 Rifle Elk Harvest 2014 big game statistics 2014 Bear Harvest 2014 Bighorn Sheep Harvest 2014 Cougar Harvest 2014 Deer Harvest 2014 Western Oregon General Centerfire Deer statistics 2014 Elk Harvest 2014 Pronghorn Harvest 2014 Rocky Mountain Goat Harvest Request earlier years data at ODFW.Wildlifeinfo@odfw.oregon.gov . Explore Related Articles Hunter&#039;s Plan for big game success Controlled hunt navigation Eastern Oregon mule deer are managed by Deer Hunt Areas. Check here for more details All other big game ... How to hunt big game How to check (and earn) preference points Check your preference points.&nbsp; Hunter&#039;s plan for success Oregon offers some great opportunities for the first-time hunter -- from deer and elk, to geese and ducks, to chukar... Find the latest Recreation Report Current conditions and opportunities to fish, hunt and view wildlife. Updated weekly by fish and wildlife biologists throughout the state. Learn More Sign up for ODFW email updates Social Facebook Flickr Instagram Twitter YouTube 4034 Fairview Industrial Drive SE Salem, OR 97302 Main Phone (503) 947-6000 (800) 720-6339 Contact ODFW Do you have a question? Contact your nearest office or email us at odfw.info@odfw.oregon.gov . Can’t find what you need? Visit the ODFW's agency site . Do you need this information in an alternative format or language? Contact 503-947-6000 or&nbsp;visit our Accessibility page . Poacher Links Turn in Poachers Turn in Poachers © Copyright 2026 Oregon Department of Fish &amp; Wildlife 
 
------ SHEET 2026 Elk Preference Point Draw  (max_row=2364, max_col=18) -----
-Hunt Number | Hunt Name | Tags Authorized | Resident Apps | Resident Drawn | Non-Resident Apps | Non-Resident Drawn | Total Apps | Total Drawn | Total Points-Apps | Total Points Drawn P1 | Total Points Drawn P2 | Points | Applicants | Resident  Apps | Resident  Drawn | Non-Resident  Apps | Non-Resident  Drawn
-200M | Cascade Muzzleloader | 990 | 267 | 267 | 4 | 4 | 271 | 271 | 175 | 175 | 0 | 0 | 159 | 155 | 0 | 4 | 0
-200M | Cascade Muzzleloader | 990 | 267 | 267 | 4 | 4 | 271 | 271 | 175 | 175 | 0 | 1 | 80 | 80 | 80 | 0 | 0
-200M | Cascade Muzzleloader | 990 | 267 | 267 | 4 | 4 | 271 | 271 | 175 | 175 | 0 | 2 | 18 | 18 | 18 | 0 | 0
-200M | Cascade Muzzleloader | 990 | 267 | 267 | 4 | 4 | 271 | 271 | 175 | 175 | 0 | 3 | 4 | 4 | 4 | 0 | 0
-200M | Cascade Muzzleloader | 990 | 267 | 267 | 4 | 4 | 271 | 271 | 175 | 175 | 0 | 4 | 5 | 5 | 5 | 0 | 0
-200M | Cascade Muzzleloader | 990 | 267 | 267 | 4 | 4 | 271 | 271 | 175 | 175 | 0 | 5 | 3 | 3 | 3 | 0 | 0
-200M | Cascade Muzzleloader | 990 | 267 | 267 | 4 | 4 | 271 | 271 | 175 | 175 | 0 | 6 | 2 | 2 | 2 | 0 | 0
-200R | Oregon Youth Bow | 330 | 129 | 129 | 12 | 12 | 141 | 141 | 90 | 90 | 0 | 0 | 100 | 92 | 0 | 8 | 0
-200R | Oregon Youth Bow | 330 | 129 | 129 | 12 | 12 | 141 | 141 | 90 | 90 | 0 | 1 | 21 | 18 | 18 | 3 | 3
-200R | Oregon Youth Bow | 330 | 129 | 129 | 12 | 12 | 141 | 141 | 90 | 90 | 0 | 2 | 10 | 9 | 9 | 1 | 1
-200R | Oregon Youth Bow | 330 | 129 | 129 | 12 | 12 | 141 | 141 | 90 | 90 | 0 | 3 | 3 | 3 | 3 | 0 | 0
-200R | Oregon Youth Bow | 330 | 129 | 129 | 12 | 12 | 141 | 141 | 90 | 90 | 0 | 4 | 2 | 2 | 2 | 0 | 0
-200R | Oregon Youth Bow | 330 | 129 | 129 | 12 | 12 | 141 | 141 | 90 | 90 | 0 | 5 | 3 | 3 | 3 | 0 | 0
-200R | Oregon Youth Bow | 330 | 129 | 129 | 12 | 12 | 141 | 141 | 90 | 90 | 0 | 8 | 1 | 1 | 1 | 0 | 0
-200R | Oregon Youth Bow | 330 | 129 | 129 | 12 | 12 | 141 | 141 | 90 | 90 | 0 | 9 | 1 | 1 | 1 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 0 | 180 | 169 | 0 | 11 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 1 | 128 | 127 | 0 | 1 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 2 | 77 | 76 | 0 | 1 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 3 | 68 | 68 | 0 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 4 | 50 | 49 | 0 | 1 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 5 | 39 | 37 | 0 | 2 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 6 | 22 | 21 | 0 | 1 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 7 | 22 | 22 | 0 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 8 | 12 | 12 | 0 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 9 | 10 | 10 | 0 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 10 | 15 | 14 | 0 | 1 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 11 | 14 | 14 | 0 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 12 | 10 | 10 | 0 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 13 | 7 | 7 | 4 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 14 | 3 | 3 | 3 | 0 | 0
-210 | Saddle Mtn Unit | 11 | 640 | 11 | 18 | 0 | 658 | 11 | 1927 | 111 | 19 | 17 | 1 | 1 | 1 | 0 | 0
-210A1 | W Saddle Mtn No. 1 | 42 | 315 | 40 | 12 | 1 | 327 | 41 | 758 | 197 | 26 | 0 | 79 | 71 | 0 | 8 | 0
-210A1 | W Saddle Mtn No. 1 | 42 | 315 | 40 | 12 | 1 | 327 | 41 | 758 | 197 | 26 | 1 | 61 | 61 | 0 | 0 | 0
-210A1 | W Saddle Mtn No. 1 | 42 | 315 | 40 | 12 | 1 | 327 | 41 | 758 | 197 | 26 | 2 | 53 | 52 | 0 | 1 | 0
-210A1 | W Saddle Mtn No. 1 | 42 | 315 | 40 | 12 | 1 | 327 | 41 | 758 | 197 | 26 | 3 | 48 | 48 | 0 | 0 | 0
-210A1 | W Saddle Mtn No. 1 | 42 | 315 | 40 | 12 | 1 | 327 | 41 | 758 | 197 | 26 | 4 | 28 | 28 | 0 | 0 | 0
-210A1 | W Saddle Mtn No. 1 | 42 | 315 | 40 | 12 | 1 | 327 | 41 | 758 | 197 | 26 | 5 | 26 | 26 | 1 | 0 | 0
-210A1 | W Saddle Mtn No. 1 | 42 | 315 | 40 | 12 | 1 | 327 | 41 | 758 | 197 | 26 | 6 | 23 | 22 | 22 | 1 | 0
-210A1 | W Saddle Mtn No. 1 | 42 | 315 | 40 | 12 | 1 | 327 | 41 | 758 | 197 | 26 | 7 | 8 | 7 | 7 | 1 | 0
+LINKS:
+ | /themes/custom/ts_odfw/fonts/libre-franklin-v2-latin-regular.woff2
+ | /themes/custom/ts_odfw/fonts/libre-franklin-v2-latin-500.woff2
+ | /themes/custom/ts_odfw/fonts/libre-franklin-v2-latin-700.woff2
+ | /themes/custom/ts_odfw/fonts/libre-franklin-v2-latin-900.woff2
+ | /themes/custom/ts_odfw/fonts/merriweather-v19-latin-regular.woff2
+ | /themes/custom/ts_odfw/fonts/merriweather-v19-latin-300.woff2
+ | /themes/custom/ts_odfw/fonts/merriweather-v19-latin-700.woff2
+ | /themes/custom/ts_odfw/fonts/merriweather-v19-latin-900.woff2
+ | https://myodfw.com/sites/default/files/styles/max_1300x1300/public/2018-10/123_mike_hoppis_white-tailed_buck_todd_lum_0.jpg?itok=BrIU7_vw
+ | /themes/custom/ts_odfw/images/svgs/favicon.ico
+ | https://myodfw.com/articles/big-game-hunting-harvest-statistics
+ | https://myodfw.com/node/361
+ | /sites/default/files/css/css_4cRpHKjQbm1oO_4mAA9yZpjU3SQqxz4g1-AEzMCmMxo.css?delta=0&amp;language=en&amp;theme=ts_odfw&amp;include=eJxljlFuw0AIRC-0MkdaYcDOKmtYAVbinr6WnDRV-8WbEZoZZE5DPQBfMC1ummWWTPEqz2EhXJfWTxmwiopjL3QXbmlekcicmyn80JUgyp-vpiyacze6wy8u1DHigBlD3rxJBK4S5UwTUPMNe_uSsp1RCNeOiXDk2VQGOq6O4xbAvg_s08eZdh373FvchEsckbJdRRnVeHnA6_7VtZFp_HPTqKJnoy7fSUh5Zw
+ | /sites/default/files/css/css_vLi63s7bbfQ9qcGwdubfdAurMzh5abSoaehehb6FVQc.css?delta=1&amp;language=en&amp;theme=ts_odfw&amp;include=eJxljlFuw0AIRC-0MkdaYcDOKmtYAVbinr6WnDRV-8WbEZoZZE5DPQBfMC1ummWWTPEqz2EhXJfWTxmwiopjL3QXbmlekcicmyn80JUgyp-vpiyacze6wy8u1DHigBlD3rxJBK4S5UwTUPMNe_uSsp1RCNeOiXDk2VQGOq6O4xbAvg_s08eZdh373FvchEsckbJdRRnVeHnA6_7VtZFp_HPTqKJnoy7fSUh5Zw
+ | /themes/custom/ts_odfw/dist/main.css?tn9t58
+ | /themes/custom/ts_odfw/dist/print.css?tn9t58
+ | /sites/default/files/css/css_83s0AxQpjYilJV-hj9T0zttW6ZEF49FVLzCgyTWR9Q4.css?delta=4&amp;language=en&amp;theme=ts_odfw&amp;include=eJxljlFuw0AIRC-0MkdaYcDOKmtYAVbinr6WnDRV-8WbEZoZZE5DPQBfMC1ummWWTPEqz2EhXJfWTxmwiopjL3QXbmlekcicmyn80JUgyp-vpiyacze6wy8u1DHigBlD3rxJBK4S5UwTUPMNe_uSsp1RCNeOiXDk2VQGOq6O4xbAvg_s08eZdh373FvchEsckbJdRRnVeHnA6_7VtZFp_HPTqKJnoy7fSUh5Zw
+Skip to main content | #main-content
+Accessibility | /accessibility-feedback
+ | /
+About ODFW | /about
+Commission | https://myodfw.com/oregon-fish-and-wildlife-commission
+News | /newsroom
+Volunteer | /volunteer
+Workshops &amp; Events | /workshops-and-events
+Regulations | /articles/oregon-fishing-hunting-regulations-and-updates
+Buy license | https://odfw.huntfishoregon.com/login
+About ODFW | /about
+Commission | https://myodfw.com/oregon-fish-and-wildlife-commission
+News | /newsroom
+Volunteer | /volunteer
+Workshops &amp; Events | /workshops-and-events
+Regulations | /articles/oregon-fishing-hunting-regulations-and-updates
+Crabbing &amp; Clamming | /crabbing-clamming
+Wildlife Viewing | /wildlife-viewing
+Recreation Report | /recreation-report
+Fishing | /fishing
+Big Game Hunting | /big-game-hunting
+Game Bird Hunting | /game-bird-hunting
+Buy license | https://odfw.huntfishoregon.com/login
+Articles | /search?type=1
+2025 Antlerless Deer Public vs Private Harvest Summary | https://myodfw.com/sites/default/files/2026-04/antlerless_public_VS_Private_harvest_summary.pdf
+2025 Buck Deer Public vs Private Harvest Summary | https://myodfw.com/sites/default/files/2026-04/buck_deer_public_VS_Private_harvest_summary.pdf
+2025 Elk Public vs Private Harvest Summary | https://myodfw.com/sites/default/files/2026-04/elk_public_VS_Private_harvest_summary.pdf
+2025 General Season Deer and Elk Public vs Private Harvest Summary | https://myodfw.com/sites/default/files/2026-04/2025_General_Season_Deer_and_Elk_PublicVPrivate_Harvest_Summary.pdf
+2025 Antlerless Deer Harvest | https://myodfw.com/sites/default/files/2026-04/Antlerless_Deer_Harvest_Summary.pdf
+2025 General Season Antlerless Elk Damage Harvest | https://myodfw.com/sites/default/files/2026-04/General_Season_Antlerless_Elk_Damage_Harvest_Summary.pdf
+2025 Archery Buck Deer Harvest | https://myodfw.com/sites/default/files/2026-04/Buck_Deer_Archery_Harvest_Summary.pdf
+2025 Archery Elk Harvest | https://myodfw.com/sites/default/files/2026-04/Elk_Archery_Harvest_Summary.pdf
+2025 Black Bear Harvest | https://myodfw.com/sites/default/files/2026-04/Black_Bear_Harvest_Summary.pdf
+ | https://myodfw.com/sites/default/files/2026-02/Bighorn_Sheep_Harvest_Summary_2025.pdf
+2025 Cougar Harvest | https://myodfw.com/sites/default/files/2026-04/Cougar_Harvest_Summary.pdf
+2025 Muzzleloader Buck Deer Harvest | https://myodfw.com/sites/default/files/2026-04/Buck_Deer_Muzzleloader_Harvest_Summary.pdf
+2025 Muzzleloader Elk Harvest | https://myodfw.com/sites/default/files/2026-04/Elk_Muzzleloader_Harvest_Summary.pdf
+2025 Pronghorn Harvest | https://myodfw.com/sites/default/files/2026-04/Pronghorn_Harvest_Summary.pdf
+2025 Any Legal Weapon Buck Deer Harvest | https://myodfw.com/sites/default/files/2026-04/Buck_Deer_Any_Legal_Weapon_Harvest_Summary.pdf
+2025 Any Legal Weapon Elk Harvest | https://myodfw.com/sites/default/files/2026-04/Elk_Any_Legal_Weapon_Harvest_Summary.pdf
+ | https://myodfw.com/sites/default/files/2026-02/Rocky_Mountain_Goat_Harvest_Summary_2025.pdf
+2024 Antlerless Deer Public vs Private Harvest Summary | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2024/antlerless_public_VS_Private_harvest_summary.pdf
+2024 Buck Deer Public vs Private Harvest Summary | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2024/buck_deer_public_VS_Private_harvest_summary.pdf
+2024 Elk Public vs Private Harvest Summary | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2024/elk_public_VS_Private_harvest_summary.pdf
+2024 General Season Deer and Elk Public vs Private Harvest Summary | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2024/2024_General_Season_Deer_and_Elk_PublicVPrivate_Harvest_Summary.pdf
+2024 Antlerless Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2024/Antlerless_Deer_Harvest_Summary.pdf
+2024 General Season Antlerless Elk Damage Harvest | https://myodfw.com/sites/default/files/2025-12/General_Season_Antlerless_Elk_Damage_Harvest_Summary.pdf
+2024 Archery Buck Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2024/Buck_Deer_Archery_Harvest_Summary.pdf
+2024 Archery Elk Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2024/Elk_Archery_Harvest_Summary.pdf
+2024 Black Bear Harvest | https://myodfw.com/sites/default/files/2026-01/Black_Bear_Harvest_Summary.pdf
+ | https://myodfw.com/sites/default/files/2026-02/Bighorn_Sheep_Harvest_Summary_2024.pdf
+2024 Cougar Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2024/Cougar_Harvest_Summary.pdf
+2024 Muzzleloader Buck Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2024/Buck_Deer_Muzzleloader_Harvest_Summary.pdf
+2024 Muzzleloader Elk Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2024/Elk_Muzzleloader_Harvest_Summary.pdf
+2024 Pronghorn Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2024/Pronghorn_Harvest_Summary.pdf
+2024 Any Legal Weapon Buck Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2024/Buck_Deer_Any_Legal_Weapon_Harvest_Summary.pdf
+2024 Any Legal Weapon Elk Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2024/Elk_Any_Legal_Weapon_Harvest_Summary.pdf
+ | https://myodfw.com/sites/default/files/2026-02/Rocky_Mountain_Goat_Harvest_Summary_2024.pdf
+2023 Antlerless Deer Public vs Private Harvest Summary | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 Antlerless Deer Public vs Private Harvest Summary.pdf
+2023 Buck Deer Public vs Private Harvest Summary | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 Buck Deer Public vs Private Harvest Summary.pdf
+2023 Elk Public vs Private Harvest Summary | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 Elk Public vs Private Harvest Summary.pdf
+2023 General Season Deer and Elk Public vs Private Harvest Summary | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 General Season Deer and Elk Public vs Private Harvest Summary.pdf
+2023 Antlerless Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 Antlerless Deer Harvest Summary.pdf
+2023 General Season Antlerless Elk Damage Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 General Season Antlerless Elk Damage Harvest Summary.pdf
+2023 Archery Buck Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 Buck Deer Archery Harvest Summary.pdf
+2023 Archery Elk Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 Elk Archery Harvest Summary.pdf
+2023 Black Bear Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 Black Bear Harvest Summary.pdf
+ | https://myodfw.com/sites/default/files/2026-02/Bighorn_Sheep_Harvest_Summary_2023.pdf
+2023 Cougar Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 Cougar Harvest Summary.pdf
+2023 Muzzleloader Buck Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 Buck Deer Muzzleloader Harvest Summary.pdf
+2023 Muzzleloader Elk Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 Elk Muzzleloader Harvest Summary.pdf
+2023 Pronghorn Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 Pronghorn Harvest Summary.pdf
+2023 Any Legal Weapon Buck Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 Buck Deer Any Legal Weapon Harvest Summary.pdf
+2023 Any Legal Weapon Elk Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2023/2023 Elk Any Legal Weapon Harvest Summary.pdf
+ | https://myodfw.com/sites/default/files/2026-02/Rocky_Mountain_Goat_Harvest_Summary_2023.pdf
+2022 Antlerless Deer Public vs Private Harvest Summary | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Antlerless Deer Public vs Private Harvest Summary.pdf
+2022 Buck Deer Public vs Private Harvest Summary | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Buck Deer Public vs Private Harvest Summary.pdf
+2022 Elk Public vs Private Harvest Summary | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Elk Public vs Private Harvest Summary.pdf
+2022 General Season Deer and Elk Public vs Private Harvest Summary | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 General Season Deer and Elk Public vs Private Harvest Summary.pdf
+2022 Antlerless Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Antlerless Deer Harvest Summary.pdf
+ | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 General Season Antlerless Elk Damage Harvest Summary.pdf
+2022 Archery Buck Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Buck Deer Archery Harvest Summary.pdf
+2022 Archery Elk Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Elk Archery Harvest Summary.pdf
+2022 Black Bear Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Black Bear Harvest Summary.pdf
+ | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Bighorn Sheep Harvest Summary.pdf
+2022 Cougar Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Cougar Harvest Summary.pdf
+2022 Muzzleloader Buck Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Buck Deer Muzzleloader Harvest Summary.pdf
+2022 Muzzleloader Elk Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Elk Muzzleloader Harvest Summary.pdf
+2022 Pronghorn Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Pronghorn Harvest Summary.pdf
+2022 Any Legal Weapon Buck Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Buck Deer Any Legal Weapon Harvest Summary.pdf
+2022 Any Legal Weapon Elk Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Elk Any Legal Weapon Harvest Summary.pdf
+ | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2022/2022 Rocky Mtn Goat Harvest Summary.pdf
+2021 Antlerless Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2021/2021 Antlerless Deer Harvest Summary.pdf
+2021 General Season Antlerless Elk Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2021/2021 General Season Antlerless Elk Damage Tag Harvest Summary.pdf
+2021 Archery Buck Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2021/2021 Buck Deer Archery Harvest Summary.pdf
+2021 Archery Elk Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2021/2021 Elk Archery Harvest Summary.pdf
+2021 Black Bear Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2021/2021 Black Bear Harvest Summary.pdf
+ | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2021/2021 Bighorn Sheep Harvest Summary.pdf
+2021 Cougar Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2021/2021 Cougar Harvest Summary.pdf
+2021 Muzzleloader Buck Deer Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2021/2021 Buck Deer Muzzleloader Harvest Summary.pdf
+2021 Muzzleloader Elk Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2021/2021 Elk Muzzleloader Harvest Summary.pdf
+2021 Pronghorn Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2021/2021 Pronghorn Harvest Summary.pdf
+2021 Any Legal Weapon Buck Deer Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2021/2021 Buck Deer Any Legal Weapon Harvest Summary.pdf
+2021 Any Legal Weapon Elk Harvest | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2021/2021 Elk Any Legal Weapon Harvest Summary.pdf
+ | https://dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2021/2021 Rocky Mountain Goat Harvest Summary.pdf
+2020 Antlerless Deer Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2020/2020 Antlerless Deer Harvest Summary.pdf
+2020 General Season Antlerless Elk Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2020/2020 General Season Antlerless Elk Damage Harvest Summary.pdf
+2020 Archery Buck Deer Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2020/2020 Buck Deer Archery Harvest Summary.pdf
+2020 Archery Elk Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2020/2020 Elk Archery Harvest Summary.pdf
+2020 Black Bear Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2020/2020 Black Bear Harvest Summary.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2020/2020 Bighorn Sheep Harvest Summary.pdf
+2020 Cougar Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2020/2020 Cougar Harvest Summary.pdf
+2020 Muzzleloader Buck Deer Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2020/2020 Buck Deer ML Harvest Summary.pdf
+2020 Muzzleloader Elk Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2020/2020 Elk ML Harvest Summary.pdf
+2020 Pronghorn Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2020/2020 Pronghorn Harvest Summary.pdf
+2020 Rifle Buck Deer Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2020/2020 Buck Deer ALW Harvest Summary.pdf
+2020 Rifle Elk Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2020/2020 Elk ALW Harvest Summary.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2020/2020 Rocky Mtn Goat Harvest Summary.pdf
+2019 Antlerless Deer Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2019/2019 Antlerless Deer Harvest.pdf
+2019 Archery Buck Deer Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2019/2019 Archery Buck Deer Harvest.pdf
+2019 Archery Elk Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2019/2019 Archery Elk Harvest.pdf
+2019 Black Bear Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2019/2019 Black Bear Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2019/2019_Bighorn_Harvest.pdf
+2019 Cougar Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2019/2019 Cougar Harvest.pdf
+2019 Muzzleloader Buck Deer Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2019/2019 Muzzleloader Buck Deer Harvest.pdf
+2019 Muzzleloader Elk Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2019/2019 Muzzleloader Elk Harvest.pdf
+2019 Pronghorn Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2019/2019 Pronghorn Harvest.pdf
+2019 Rifle Buck Deer Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2019/2019 Rifle Buck Deer Harvest.pdf
+2019 Rifle Elk Harvest | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2019/2019 Rifle Elk Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2019/2019_Rocky Mountain Goat_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2018/2018_Black Bear Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2018/2018_Bighorn_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2018/2018_Cougar Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2018/2018_100 Series Deer Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2018/2018_600 Series Deer Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2018/2018_Archery Deer Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2018/2018_Archery Elk Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2018/2018_Muzzleloader Deer Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2018/2018_Muzzleloader Elk Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2018/2018_Pronghorn Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2018/2018_Elk Rifle Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2018/2018_Rocky Mountain Goat_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2017_Black_Bear_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2017/2017_Bighorn_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2017_Cougar_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2017_Rifle_Deer_Harvest_Est_100_Series.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2017_Rifle_Antlerless_Deer_Harvest_Est_600_Series.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2017_Archery_Deer_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2017_Archery_Elk_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2017_Muzzleloader_Deer_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2017_Muzzleloader_Elk_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2017_Pronghorn_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2017_Rifle_Elk_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2016_Black_Bear_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2016/2016_Bighorn_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2016_Cougar_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2016_Rifle_Deer_Harvest_Est_100_Series.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2016_Rifle_Antlerless_Deer_Harvest_Est_600_Series.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2016_Archery_Deer_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2016_Archery_Elk_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2016_Muzzleloader_Deer_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2016_Muzzleloader_Elk_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2016_Pronghorn_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2016_Rifle_Elk_Harvest_Est.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2015_Black_Bear_Est_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2015/2015_Bighorn_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2015_Cougar_Est_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2015_100_Series_Deer_Est_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2015_600_Series_Deer_Est_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2015_Archery_Deer_Est_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2015_Archery_Elk_Est_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2015_Muzzleloader_Deer_Est_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2015_Muzzleloader_Elk_Est_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2015_Pronghorn_Est_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2015_Rifle_Elk_Est_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2014_Bear_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2014_Bighorn_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2014_Cougar_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2014_Deer_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunt_statistics/infographics/14/Unit-Stats.html
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2014_Elk_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2014_Pronghorn_Harvest.pdf
+ | https://www.dfw.state.or.us/resources/hunting/big_game/controlled_hunts/docs/hunts_summary_reports/2014_RM_Goat_Harvest.pdf
+ODFW.Wildlifeinfo@odfw.oregon.gov | mailto:ODFW.Wildlifeinfo@odfw.oregon.gov
+ | https://myodfw.com/articles/controlled-hunt-navigation
+Controlled hunt navigation | /articles/controlled-hunt-navigation
+Check here for more details | https://myodfw.com/articles/eastern-oregon-deer-hunts
+ | https://myodfw.com/articles/how-check-and-earn-preference-points
+How to check (and earn) preference points | /articles/how-check-and-earn-preference-points
+ | https://odfw.huntfishoregon.com/login
+ | https://myodfw.com/articles/hunters-plan-success
+Hunter&#039;s plan for success | /articles/hunters-plan-success
+Find the latest Recreation Report | /recreation-report
+Learn More | https://myodfw.com/recreation-report
+ | https://www.addtoany.com/share#url=https%3A%2F%2Fmyodfw.com%2Farticles%2Fbig-game-hunting-harvest-statistics&amp;title=Big%20game%20hunting%20harvest%20statistics
+Sign up for ODFW email updates | https://public.govdelivery.com/accounts/ORDFW/subscriber/new
+Facebook | https://www.facebook.com/MyODFW/
+Flickr | https://www.flickr.com/photos/odfw/collections/
+Instagram | https://www.instagram.com/myodfw/
+Twitter | https://twitter.com/MyODFW
+YouTube | http://www.youtube.com/user/IEODFW
+Contact ODFW | https://myodfw.com/about
+Contact your nearest office | https://myodfw.com/contact-us
+odfw.info@odfw.oregon.gov | mailto:odfw.info@odfw.oregon.gov
+Visit the ODFW's agency site | http://dfw.state.or.us/
+Accessibility page | https://myodfw.com/accessibility-feedback
+Turn in Poachers | https://www.protectoregonswildlife.com/
+Turn in Poachers | tel:1-800-452-7888

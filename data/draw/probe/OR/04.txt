@@ -1,48 +1,83 @@
-URL: https://myodfw.com/sites/default/files/2026-08/2026%20Antlerless%20Deer%20Preference%20Point%20Draw%20Report_0.xlsx
-FINAL: https://myodfw.com/sites/default/files/2026-08/2026%20Antlerless%20Deer%20Preference%20Point%20Draw%20Report_0.xlsx
-TYPE: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+URL: https://myodfw.com/articles/big-game-hunting-statistics
+FINAL: https://myodfw.com/articles/big-game-hunting-statistics
+TYPE: text/html; charset=utf-8
 DISPOSITION: 
-BYTES: 62171
+BYTES: 54061
 
+HTML TEXT:
+ Big game hunting statistics | Oregon Department of Fish &amp; Wildlife Skip to main content Accessibility Oregon Department of Fish &amp; Wildlife Secondary About ODFW Commission News Volunteer Workshops &amp; Events Regulations Buy a license Buy license Keywords Activity - Any - Big Game Hunting Big Game Hunting Report Crabbing &amp; Clamming Crabbing &amp; Clamming Report Fishing Fishing Report Game Bird Hunting Game Bird Hunting Report Recreation Report Wildlife Viewing Wildlife Viewing Report News Type - Any - Article Educational Moment Educational Segment Education Collection Landing Page News Recreation Report Site Sections Species and Subspecies Workshop and Events Zones or Areas × Main navigation Explore About ODFW Commission News Volunteer Workshops &amp; Events Regulations Crabbing &amp; Clamming Wildlife Viewing Recreation Report Fishing Big Game Hunting Game Bird Hunting Buy license Articles | April 30, 2026 Big game hunting statistics Here you’ll find links to game population, harvest statistics and point summary reports that can help you decide on choosing a general season, controlled or premium hunt. It's not too late to purchase point savers for each species, available now until November 30, 2026. &nbsp; Purchase Point Savers Deer, elk and antelope hunting in eastern Oregon are through limited access, controlled hunts. Use these big game statistics to strategize your hunt applications: Big game population survey data - See the latest and historic data on big game population surveys from 2012 to present. Big game hunting harvest statistics – are a good indication of previous hunter success in different locations. Point summary reports – provide some insight into how competitive different hunt locations are and how many preference points it has taken in the past to draw a tag. Controlled hunt navigation - If you’ve never applied for a controlled hunt before, learn more about how controlled hunts work and the application process. Eastern Oregon Deer Hunts - get help choosing your next hunt. Premium Hunt - ODFW’s premium hunts give any hunter a chance to draw an additional deer, elk or pronghorn tag with a months-long season. Big Game hunting areas and units - find MAPS for access to different hunts and plan ahead. Explore Related Articles Big Game Avoid &quot;accidental&quot; poaching: Know your target "I was out hunting near a reserve, and I shot a white-tailed deer. I didn’t know it was a white-tailed... Hunter&#039;s plan for success Oregon offers some great opportunities for the first-time hunter -- from deer and elk, to geese and ducks, to chukar... Report your hunt If you bought a tag you must report, even if&nbsp;you weren't successful or didn't hunt. Report your hunt online or... Visit E-regulations Current Oregon Big Game Hunting Regulations. Visit now Find the latest Recreation Report Current conditions and opportunities to fish, hunt and view wildlife. Updated weekly by fish and wildlife biologists throughout the state. Learn More Sign up for ODFW email updates Social Facebook Flickr Instagram Twitter YouTube 4034 Fairview Industrial Drive SE Salem, OR 97302 Main Phone (503) 947-6000 (800) 720-6339 Contact ODFW Do you have a question? Contact your nearest office or email us at odfw.info@odfw.oregon.gov . Can’t find what you need? Visit the ODFW's agency site . Do you need this information in an alternative format or language? Contact 503-947-6000 or&nbsp;visit our Accessibility page . Poacher Links Turn in Poachers Turn in Poachers © Copyright 2026 Oregon Department of Fish &amp; Wildlife 
 
------ SHEET 2026_anterless_points (max_row=683, max_col=18) -----
-Hunt Number | Hunt Name | Tags Authorized | Resident Apps | Resident Drawn | Non-Resident Apps | Non-Resident Drawn | Total Apps | Total Drawn | Total Points-Apps | Total Points Drawn P1 | Total Points Drawn P2 | Points | Applicants | Resident  Apps | Resident  Drawn | Non-Resident  Apps | Non-Resident  Drawn
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 0 | 468 | 452 | 0 | 16 | 0
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 1 | 404 | 398 | 0 | 6 | 0
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 2 | 372 | 369 | 0 | 3 | 0
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 3 | 227 | 225 | 10 | 2 | 0
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 4 | 163 | 163 | 163 | 0 | 0
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 5 | 65 | 65 | 65 | 0 | 0
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 6 | 28 | 27 | 27 | 1 | 1
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 7 | 11 | 10 | 10 | 1 | 1
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 8 | 12 | 11 | 11 | 1 | 1
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 9 | 3 | 3 | 3 | 0 | 0
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 10 | 6 | 6 | 6 | 0 | 0
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 11 | 1 | 1 | 1 | 0 | 0
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 12 | 4 | 4 | 4 | 0 | 0
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 13 | 1 | 1 | 1 | 0 | 0
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 14 | 1 | 1 | 1 | 0 | 0
-610 | Saddle Mtn Unit | 408 | 1737 | 401 | 30 | 7 | 1767 | 408 | 3336 | 1537 | 105 | 16 | 1 | 1 | 1 | 0 | 0
-610T | Saddle Mtn Unit Youth | 83 | 109 | 82 | 2 | 1 | 111 | 83 | 63 | 63 | 0 | 0 | 65 | 63 | 0 | 2 | 0
-610T | Saddle Mtn Unit Youth | 83 | 109 | 82 | 2 | 1 | 111 | 83 | 63 | 63 | 0 | 1 | 35 | 35 | 35 | 0 | 0
-610T | Saddle Mtn Unit Youth | 83 | 109 | 82 | 2 | 1 | 111 | 83 | 63 | 63 | 0 | 2 | 7 | 7 | 7 | 0 | 0
-610T | Saddle Mtn Unit Youth | 83 | 109 | 82 | 2 | 1 | 111 | 83 | 63 | 63 | 0 | 3 | 2 | 2 | 2 | 0 | 0
-610T | Saddle Mtn Unit Youth | 83 | 109 | 82 | 2 | 1 | 111 | 83 | 63 | 63 | 0 | 4 | 2 | 2 | 2 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 0 | 117 | 116 | 0 | 1 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 1 | 106 | 106 | 0 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 2 | 99 | 99 | 0 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 3 | 66 | 65 | 0 | 1 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 4 | 52 | 52 | 0 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 5 | 45 | 45 | 0 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 6 | 46 | 45 | 0 | 1 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 7 | 39 | 39 | 0 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 8 | 24 | 24 | 0 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 9 | 18 | 18 | 0 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 10 | 23 | 23 | 0 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 11 | 12 | 12 | 0 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 12 | 14 | 14 | 0 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 13 | 19 | 19 | 5 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 14 | 10 | 10 | 10 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 15 | 1 | 1 | 1 | 0 | 0
-611 | Scappoose Unit | 22 | 689 | 22 | 3 | 0 | 692 | 22 | 2787 | 237 | 23 | 17 | 1 | 1 | 1 | 0 | 0
-611T | Scappoose Unit Youth | 55 | 101 | 55 | 1 | 0 | 102 | 55 | 95 | 80 | 0 | 0 | 46 | 45 | 0 | 1 | 0
+LINKS:
+ | /themes/custom/ts_odfw/fonts/libre-franklin-v2-latin-regular.woff2
+ | /themes/custom/ts_odfw/fonts/libre-franklin-v2-latin-500.woff2
+ | /themes/custom/ts_odfw/fonts/libre-franklin-v2-latin-700.woff2
+ | /themes/custom/ts_odfw/fonts/libre-franklin-v2-latin-900.woff2
+ | /themes/custom/ts_odfw/fonts/merriweather-v19-latin-regular.woff2
+ | /themes/custom/ts_odfw/fonts/merriweather-v19-latin-300.woff2
+ | /themes/custom/ts_odfw/fonts/merriweather-v19-latin-700.woff2
+ | /themes/custom/ts_odfw/fonts/merriweather-v19-latin-900.woff2
+ | https://myodfw.com/sites/default/files/styles/max_1300x1300/public/2026-03/1328_elk_gagne_odfw.jpg?itok=9cUxysW-
+ | /themes/custom/ts_odfw/images/svgs/favicon.ico
+ | https://myodfw.com/articles/big-game-hunting-statistics
+ | https://myodfw.com/node/726
+ | /sites/default/files/css/css_KkS53EV6CB0JeWJOT4-npo_F8jbUxNICJn7enEJ7eb4.css?delta=0&amp;language=en&amp;theme=ts_odfw&amp;include=eJxljFGOwjAMRC8UNUeK3HhaIlI7sl1BOT1IwHa1-zVvRqNHzKEkR6YPTIupRJoRASu4D3VwWVp_Vc8rBEY91Su4hVqhWtW4qeQfehsgfL6aMCTmrvWaf3GqndyPPJPjyxvcaYWnlw1Z1Dbq7YE0yGg1GhfPbPugPp3LtMvY5978Ak5-eGB7O8OL8nLLn_zbS6sq_m8NrYUsWu14AsuscWo
+ | /sites/default/files/css/css_vLi63s7bbfQ9qcGwdubfdAurMzh5abSoaehehb6FVQc.css?delta=1&amp;language=en&amp;theme=ts_odfw&amp;include=eJxljFGOwjAMRC8UNUeK3HhaIlI7sl1BOT1IwHa1-zVvRqNHzKEkR6YPTIupRJoRASu4D3VwWVp_Vc8rBEY91Su4hVqhWtW4qeQfehsgfL6aMCTmrvWaf3GqndyPPJPjyxvcaYWnlw1Z1Dbq7YE0yGg1GhfPbPugPp3LtMvY5978Ak5-eGB7O8OL8nLLn_zbS6sq_m8NrYUsWu14AsuscWo
+ | /themes/custom/ts_odfw/dist/main.css?tn9t58
+ | /themes/custom/ts_odfw/dist/print.css?tn9t58
+ | /sites/default/files/css/css_83s0AxQpjYilJV-hj9T0zttW6ZEF49FVLzCgyTWR9Q4.css?delta=4&amp;language=en&amp;theme=ts_odfw&amp;include=eJxljFGOwjAMRC8UNUeK3HhaIlI7sl1BOT1IwHa1-zVvRqNHzKEkR6YPTIupRJoRASu4D3VwWVp_Vc8rBEY91Su4hVqhWtW4qeQfehsgfL6aMCTmrvWaf3GqndyPPJPjyxvcaYWnlw1Z1Dbq7YE0yGg1GhfPbPugPp3LtMvY5978Ak5-eGB7O8OL8nLLn_zbS6sq_m8NrYUsWu14AsuscWo
+Skip to main content | #main-content
+Accessibility | /accessibility-feedback
+ | /
+About ODFW | /about
+Commission | https://myodfw.com/oregon-fish-and-wildlife-commission
+News | /newsroom
+Volunteer | /volunteer
+Workshops &amp; Events | /workshops-and-events
+Regulations | /articles/oregon-fishing-hunting-regulations-and-updates
+Buy license | https://odfw.huntfishoregon.com/login
+About ODFW | /about
+Commission | https://myodfw.com/oregon-fish-and-wildlife-commission
+News | /newsroom
+Volunteer | /volunteer
+Workshops &amp; Events | /workshops-and-events
+Regulations | /articles/oregon-fishing-hunting-regulations-and-updates
+Crabbing &amp; Clamming | /crabbing-clamming
+Wildlife Viewing | /wildlife-viewing
+Recreation Report | /recreation-report
+Fishing | /fishing
+Big Game Hunting | /big-game-hunting
+Game Bird Hunting | /game-bird-hunting
+Buy license | https://odfw.huntfishoregon.com/login
+Articles | /search?type=1
+ | https://odfw.huntfishoregon.com/login
+Big game population survey data | https://myodfw.com/articles/big-game-population-survey-data
+ | https://myodfw.com/articles/big-game-hunting-harvest-statistics
+ | https://myodfw.com/articles/point-summary-reports
+ | https://myodfw.com/articles/controlled-hunt-navigation
+Eastern Oregon Deer Hunts | https://myodfw.com/articles/eastern-oregon-deer-hunts
+ | https://myodfw.com/articles/premium-big-game-hunts
+ | https://myodfw.com/articles/maps
+ | https://myodfw.com/articles/avoid-accidental-poaching-know-your-target
+Avoid &quot;accidental&quot; poaching: Know your target | /articles/avoid-accidental-poaching-know-your-target
+ | https://myodfw.com/articles/hunters-plan-success
+Hunter&#039;s plan for success | /articles/hunters-plan-success
+ | https://myodfw.com/articles/report-your-hunt
+Report your hunt | /articles/report-your-hunt
+Visit E-regulations | http://www.eregulations.com/oregon/big-game-hunting/
+Visit now | http://www.eregulations.com/oregon/big-game-hunting/
+Find the latest Recreation Report | /recreation-report
+Learn More | https://myodfw.com/recreation-report
+ | https://www.addtoany.com/share#url=https%3A%2F%2Fmyodfw.com%2Farticles%2Fbig-game-hunting-statistics&amp;title=Big%20game%20hunting%20statistics
+Sign up for ODFW email updates | https://public.govdelivery.com/accounts/ORDFW/subscriber/new
+Facebook | https://www.facebook.com/MyODFW/
+Flickr | https://www.flickr.com/photos/odfw/collections/
+Instagram | https://www.instagram.com/myodfw/
+Twitter | https://twitter.com/MyODFW
+YouTube | http://www.youtube.com/user/IEODFW
+Contact ODFW | https://myodfw.com/about
+Contact your nearest office | https://myodfw.com/contact-us
+odfw.info@odfw.oregon.gov | mailto:odfw.info@odfw.oregon.gov
+Visit the ODFW's agency site | http://dfw.state.or.us/
+Accessibility page | https://myodfw.com/accessibility-feedback
+Turn in Poachers | https://www.protectoregonswildlife.com/
+Turn in Poachers | tel:1-800-452-7888

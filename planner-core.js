@@ -75,19 +75,25 @@
         const nr = (h.years[last] || {}).NR; if (!nr) continue;                  // no nonresident results this year
         const recent = Object.keys(h.years).sort().slice(-3).map(y => h.years[y].NR).filter(Boolean);
         if (!recent.some(b => (b.tags > 0) || (b.drawn > 0))) continue;          // nonresidents not getting tags
+        const party = Math.max(1, G.party || 1);
+        if (party > 1 && Math.max(nr.tags || 0, nr.drawn || 0) < party * 2) continue;   // a party draws together or not at all: needs room
         const bag = h.bag || (h.sex === "female" ? "antlerless" : h.sex === "either" ? "either" : h.sex === "male" ? "antlered" : "unknown");
         if (bag !== "antlered" && bag !== "either") continue;                    // mature buck/bull legal only
         const txt = (h.label || "") + " " + (h.bag_text || "");
         if (RESTRICTED.test(txt) || RESTRICTED.test(h.kind || "") || /^[DEA]-[MFE]-\d{3}-K\d/.test(h.id)) continue;
         if (!G.priv && (PRIVATE.test(txt) || /^[DEA]-[MFE]-\d{3}-(P\d|W\d|J)/.test(h.id))) continue;
         if (!wOk(h.weapon)) continue;
-        let q = null, est = false;
+        // a hunt covering several units takes their middle rating (lower median), not the best unit's
+        const rs = [];
         for (const u of h.units || []) {
           let t = (((TROPHY || {})[st] || {})[h.species] || {})[String(u)], e = false;
           if (!t) { t = (((ctx.TROPHY_EST || {})[st] || {})[h.species] || {})[String(u)]; e = !!t; }   // estimate from draw demand
           if (t && t.conf === "low") e = true;   // thin evidence counts like an estimate
-          if (t && (q == null || t.s > q)) { q = t.s; est = e; }
+          if (t) rs.push({ s: t.s, e });
         }
+        rs.sort((a, b) => a.s - b.s);
+        const mid = rs.length ? rs[Math.floor((rs.length - 1) / 2)] : null;
+        let q = mid ? mid.s : null, est = mid ? (mid.e || rs.some(r => r.e) && rs.length > 1 && rs.filter(r => r.e).length * 2 >= rs.length) : false;
         // an estimate from draw demand is weaker evidence than a researched rating: never plan on it above 3
         if (est && q != null) q = Math.min(q, 3);
         const general = h.kind === "general";
@@ -146,6 +152,21 @@
   }
 
   // ---- slot math: chance that every required slot can get a tag, given independent applications ----
+  // ---- season conflicts: two tags clash when their seasons don't leave room for both hunts ----
+  const doy = md => { const [m, d] = md.split("-").map(Number); return Math.round((Date.UTC(2001, m - 1, d) - Date.UTC(2001, 0, 1)) / 864e5); };
+  function ranges(h) {
+    const s = h.season; if (!s || !s.r || !s.r.length) return null;
+    return s.r.map(([, a, b]) => { const x = doy(a); let y = doy(b); if (y < x) y += 365; return [x, y]; });
+  }
+  // true when no pairing of season segments gives each hunt its days (days = hunt length you plan, default 5)
+  function clash(h1, h2, days) {
+    const A = ranges(h1), B = ranges(h2); if (!A || !B) return false;
+    for (const [a0, a1] of A) for (const [b0, b1] of B) {
+      const la = a1 - a0 + 1, lb = b1 - b0 + 1, ov = Math.max(0, Math.min(a1, b1) - Math.max(a0, b0) + 1);
+      if (la + lb - ov >= Math.min(days, la) + Math.min(days, lb)) return false;
+    }
+    return true;
+  }
   const SPX = ["E", "D", "C", "P"];
   function canFill(counts, slots) {
     // small exact matching: assign tags to slots (each slot takes one tag of an allowed species)
@@ -303,6 +324,7 @@
       let best = null;
       for (const a of pool) {
         if (takenG.has(a.g) || waiting(a.g) || ((a.protect || recent(a.g)) && !pass)) continue;
+        if (!pass && apps.some(x => x.p >= 0.5 && clash(x.c.h, a.c.h, G.huntDays || 5))) continue;   // avoid overlapping seasons when there's a choice
         if (!affordable(a)) { if (!a.cutSeen) { a.cutSeen = true; cut++; } continue; }
         const np = fillProb(apps.concat(a), req);
         const gain = np - pf + 0.02 * a.p * (a.q - 2) * (G.slots.some(s => s.sp[a.sp] < 1) && a.sp === "C" ? 0.5 : 1);
@@ -347,7 +369,11 @@
     // 5. OTC fallback (after draw results)
     const otc = G.otc ? (ctx.OTC || []).filter(o => G.states.includes(o.st) && dueSp.has(o.sp) && req.some(s => s.sp[o.sp]) &&
       (o.weapon === "any" ? (G.weapons.rifle || G.weapons.archery) : G.weapons[o.weapon === "rifle" ? "rifle" : o.weapon])) : [];
-    return { apps, points, pf, req, opt, due, targets: T, otc, cut };
+    // overlapping seasons among tags you're likely to hold
+    const conflicts = [], likely = apps.filter(a => a.p >= 0.5 && !a.choices);
+    for (let i = 0; i < likely.length; i++) for (let j = i + 1; j < likely.length; j++)
+      if (clash(likely[i].c.h, likely[j].c.h, G.huntDays || 5)) conflicts.push([likely[i], likely[j]]);
+    return { apps, points, pf, req, opt, due, targets: T, otc, cut, conflicts };
   }
 
   // Montana combo license: a preference point bought with the application counts in that year's draw
@@ -472,6 +498,6 @@
   }
   function mulberry(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
-  const api = { RULES, run, fillProb, canFill, SYS, POINT_ST, grpOf };
+  const api = { RULES, run, clash, fillProb, canFill, SYS, POINT_ST, grpOf };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.Planner = api;
 })(typeof window !== "undefined" ? window : globalThis);

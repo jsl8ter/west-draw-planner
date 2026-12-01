@@ -13,6 +13,9 @@ on:
         description: "For probe: space-separated URLs"
         default: ""
 
+  schedule:
+    - cron: "23 10 3 4-9 *"   # 3rd of each month, April-September: pick up new draw reports as states post them
+
 permissions:
   contents: write
 
@@ -37,6 +40,7 @@ jobs:
           STATES: ${{ github.event.inputs.states || '' }}
           URLS: ${{ github.event.inputs.urls || '' }}
         run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then STEP=refresh; fi
           if [ -z "$STEP" ]; then STEP=$(cat scripts/draw/NEXT_STEP 2>/dev/null || echo inventory); fi
           echo "step=$STEP states=$STATES"
           case "$STEP" in
@@ -44,6 +48,9 @@ jobs:
             probe)     python scripts/draw/probe.py $STATES $URLS ;;
             parse)     python scripts/draw/parse_all.py $STATES ;;
             regs)      python scripts/draw/regs/fetch_regs.py $STATES ;;
+            refresh)   pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null && (python scripts/draw/fetch_ut_api.py $(date +%Y) || true)
+                       python scripts/draw/regs/fetch_regs.py || true
+                       python scripts/draw/parse_all.py ;;
             utapi)     pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null && python scripts/draw/fetch_ut_api.py $URLS ;;
             browser)   pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null && python scripts/draw/probe_browser.py $STATES $URLS ;;
           esac
@@ -55,3 +62,7 @@ jobs:
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Update draw statistics data"
           for i in 1 2 3 4 5; do git pull --rebase origin main && git push && break; sleep $((RANDOM % 10 + 3)); done
+      - name: Fail loudly if a state's report changed
+        if: always()
+        run: |
+          if [ -f /tmp/wdp_refresh_status.txt ] && grep -q "FAILED\|REJECTED" /tmp/wdp_refresh_status.txt; then cat /tmp/wdp_refresh_status.txt; echo "::error::A state's draw report could not be parsed; the app kept its previous data."; exit 1; fi

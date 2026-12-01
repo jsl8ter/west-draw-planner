@@ -123,6 +123,7 @@ td.num{font-variant-numeric:tabular-nums;font-family:var(--mono);font-size:13px;
 .app .ah{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}.app .odds{margin-left:auto;font-family:var(--display);font-size:20px;font-weight:700}
 .rott td.rot{text-align:center;font-weight:700;min-width:30px}.rott td.rot small{display:block;font-weight:400;font-size:10.5px;color:var(--muted)}
 .rott td.hunt{color:var(--premier)}.rott td.hunt2{color:var(--easy)}
+.resrow{display:flex!important;flex-direction:row!important;justify-content:space-between;align-items:center;gap:8px;padding:4px 0;border-bottom:1px dashed var(--line);font:inherit!important;font-size:14px!important;text-transform:none!important;letter-spacing:0!important;color:var(--ink)!important}.resrow select{max-width:55%}
 p.season{font-size:13.5px;margin:4px 0}.trophyline{margin:4px 0 8px}
 p.warn{font-size:13px;margin:6px 0;padding:6px 8px;border-left:3px solid var(--long);background:color-mix(in srgb,var(--long) 10%,transparent);max-width:75ch}
 .callout{background:var(--ink);color:var(--bg);border-radius:6px;padding:14px 16px;margin-top:12px;display:flex;flex-direction:column;gap:6px}
@@ -303,6 +304,8 @@ details.panel[open] summary{margin-bottom:6px}
 <section id="v-dates" hidden>
   <h2>Application calendar</h2>
   <p class="lede">Rows marked <span class="est">est.</span> use last year's date because the 2027 date hasn't been posted yet. Confirm on the state site.</p>
+  <div class="factions" style="margin-top:10px"><button type="button" class="btn" id="ics-btn">Add all upcoming dates to my calendar</button></div>
+  <p class="note">Downloads a calendar file your phone can import. Estimated dates are marked; re-download after states post their 2027 dates.</p>
   <div class="list" id="dates" style="margin-top:12px"></div>
 </section>
 
@@ -318,6 +321,19 @@ details.panel[open] summary{margin-bottom:6px}
   <h2>My points</h2>
   <p class="lede">Enter your current points. The "My odds" coloring, the hunt tables and the Find hunts filter use them. They're saved in this browser only. New Mexico and Idaho have no points, so they aren't listed.</p>
   <div class="pts" id="ptsGrid"></div>
+  <div class="panel" id="results-box" style="margin-top:14px">
+    <h3 style="margin:0 0 4px">After the draws</h3>
+    <p class="pnote">Each spring, mark what happened and your points update themselves. Wyoming and Montana only add a point if you bought one.</p>
+    <div id="res-rows"></div>
+    <div class="factions"><button type="button" class="btn" id="res-apply">Apply results</button><button type="button" class="btn ghost" id="res-undo" hidden>Undo last</button></div>
+    <div id="res-log" class="note"></div>
+  </div>
+  <div class="panel" style="margin-top:14px">
+    <h3 style="margin:0 0 4px">Back up</h3>
+    <p class="pnote">Your points, goal and results log live only in this browser. Save a copy, and restore it on a new phone or after clearing browser data.</p>
+    <div class="factions"><button type="button" class="btn" id="bk-save">Save a backup file</button><label class="btn ghost" for="bk-file" style="cursor:pointer">Restore from a file</label><input type="file" id="bk-file" accept="application/json,.json" hidden></div>
+    <p class="note" id="bk-msg" role="status"></p>
+  </div>
 </section>
 
 <h2 style="margin-top:34px">Sources</h2>
@@ -1205,6 +1221,41 @@ const PT_NOTE={MT:"Preference points count toward the nonresident Big Game, Elk 
 function buildPts(){document.getElementById("ptsGrid").innerHTML=Object.keys(PT_ROWS).map(st=>`<div class="card"><h3>${SN[st]}</h3>${PT_ROWS[st].map(([k,lab])=>`<label for="p-${st}${k}">${lab}<input type="number" min="0" max="30" inputmode="numeric" id="p-${st}${k}" value="${+(PTS[st+k]||0)}"></label>`).join("")}${PT_NOTE[st]?`<p class="note">${PT_NOTE[st]}</p>`:""}</div>`).join("");
   document.querySelectorAll("#ptsGrid input").forEach(i=>i.oninput=()=>{PTS[i.id.slice(2)]=Math.max(0,+i.value||0);savePts();render()})}
 
+// ---------- after-the-draw results, backup, calendar ----------
+const getLog=()=>{try{return JSON.parse(localStorage.getItem("wdp-log")||"[]")}catch(e){return []}};
+const setLog=l=>{try{localStorage.setItem("wdp-log",JSON.stringify(l.slice(-40)))}catch(e){}};
+function buildResults(){
+  const rows=Object.keys(PT_ROWS).flatMap(st=>PT_ROWS[st].map(([k,lab])=>[st,k,lab]));
+  document.getElementById("res-rows").innerHTML=rows.map(([st,k,lab])=>`<label class="resrow" for="r-${st}${k}"><span><b>${st}</b> ${lab} <span class="note">(${+(PTS[st+k]||0)})</span></span><select id="r-${st}${k}" data-k="${st}${k}"><option value="">No change</option><option value="draw">Drew a tag (back to 0)</option><option value="miss">Didn't draw, point gained (+1)</option><option value="buy">Bought a point only (+1)</option></select></label>`).join("");
+  const log=getLog();
+  document.getElementById("res-undo").hidden=!log.length;
+  document.getElementById("res-log").innerHTML=log.slice(-4).reverse().map(e=>`${escH(e.date)}: ${e.changes.map(c=>`${escH(c.k)} ${c.from}→${c.to}`).join(", ")}`).join("<br>");
+}
+document.getElementById("res-apply").onclick=()=>{
+  const changes=[];
+  document.querySelectorAll("#res-rows select").forEach(sel=>{if(!sel.value)return;const k=sel.dataset.k,from=+(PTS[k]||0);
+    let to=sel.value==="draw"?0:from+1;if(/^MT.*pref$/.test(k))to=Math.min(3,to);   // Montana combo points cap at 3
+    if(to!==from){PTS[k]=to;changes.push({k,from,to,what:sel.value})}});
+  if(!changes.length)return;
+  const log=getLog();log.push({date:new Date().toISOString().slice(0,10),changes});setLog(log);savePts();buildPts();buildResults();render();
+};
+document.getElementById("res-undo").onclick=()=>{const log=getLog(),e=log.pop();if(!e)return;e.changes.forEach(c=>{PTS[c.k]=c.from});setLog(log);savePts();buildPts();buildResults();render()};
+function saveFile(name,text,type){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500)}
+document.getElementById("bk-save").onclick=()=>{let goal=null;try{goal=JSON.parse(localStorage.getItem("wdp-goal")||"null")}catch(e){}
+  saveFile(`west-draw-planner-backup-${new Date().toISOString().slice(0,10)}.json`,JSON.stringify({app:"west-draw-planner",v:1,saved:new Date().toISOString(),pts:PTS,goal,log:getLog()},null,1),"application/json");
+  document.getElementById("bk-msg").textContent="Backup saved to your downloads."};
+document.getElementById("bk-file").onchange=async e=>{const f=e.target.files[0],msg=document.getElementById("bk-msg");if(!f)return;
+  try{const d=JSON.parse(await f.text());if(d.app!=="west-draw-planner"||typeof d.pts!=="object")throw new Error("not a backup from this app");
+    PTS={};for(const k in d.pts){const v=+d.pts[k];if(/^[A-Z]{2}[A-Z]+(pref)?$/i.test(k)&&v>=0&&v<=40)PTS[k]=Math.round(v)}
+    savePts();if(d.goal&&d.goal.slots)try{localStorage.setItem("wdp-goal",JSON.stringify(d.goal))}catch(x){}
+    if(Array.isArray(d.log))setLog(d.log);buildPts();buildResults();render();msg.textContent="Restored. Reload the app to load your saved goal."}
+  catch(x){msg.textContent="Couldn't restore: "+(x.message||x)}e.target.value=""};
+document.getElementById("ics-btn").onclick=()=>{const today=new Date().toISOString().slice(0,10),pad=n=>String(n).padStart(2,"0");
+  const esc=t=>String(t).replace(/\\/g,"\\\\").replace(/([,;])/g,"\\$1").replace(/\n/g," ");
+  const ev=DATES.filter(d=>d[0]>=today).map((d,i)=>{const a=d[0].replace(/-/g,""),n=new Date(d[0]+"T12:00:00");n.setDate(n.getDate()+1);const b=`${n.getFullYear()}${pad(n.getMonth()+1)}${pad(n.getDate())}`;
+    return ["BEGIN:VEVENT",`UID:wdp-${a}-${d[1]}-${i}@west-draw-planner`,`DTSTAMP:${today.replace(/-/g,"")}T000000Z`,`DTSTART;VALUE=DATE:${a}`,`DTEND;VALUE=DATE:${b}`,`SUMMARY:${esc(SN[d[1]]+": "+d[2]+(d[3]?" (date estimated)":""))}`,"BEGIN:VALARM","TRIGGER:-P7D","ACTION:DISPLAY","DESCRIPTION:Hunt application deadline in a week","END:VALARM","END:VEVENT"].join("\r\n")});
+  saveFile("hunt-application-dates.ics",["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//West Draw Planner//EN",...ev,"END:VCALENDAR"].join("\r\n"),"text/calendar")};
+
 // ---------- tabs ----------
 const views=["map","plan","dates","states","points"];
 function show(v){if(!views.includes(v))v="map";views.forEach(x=>{document.getElementById("v-"+x).hidden=x!==v;document.getElementById("t-"+x).setAttribute("aria-selected",x===v)});if(v==="map")setTimeout(()=>map.invalidateSize(),0);if(v==="plan"&&window.renderPlan)window.renderPlan()}
@@ -1212,7 +1263,7 @@ document.querySelectorAll("nav.tabs button").forEach(b=>b.onclick=()=>{show(b.da
 window.addEventListener("hashchange",()=>show(location.hash.slice(1)));
 window.matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",render);
 
-renderLegend();renderStatus();renderDots();renderList();buildStates();buildCosts();buildDates();buildPts();show(location.hash.slice(1));
+renderLegend();renderStatus();renderDots();renderList();buildStates();buildCosts();buildDates();buildPts();buildResults();show(location.hash.slice(1));
 syncTrophyOptions();
 // boundaries for the species on screen first; the rest a few seconds later (or at once when you switch species)
 const loadFor=s=>LAYERS.filter(L=>L.sp.includes(s)&&!LS[L.id]).forEach(loadLayer);

@@ -35,7 +35,7 @@
       { sp: { P: 1 }, every: 3, optional: true }
     ],
     weapons: { archery: true, rifle: true, muzzleloader: false },
-    conf: 0.9, quality: 0.5, rest: 2, states: ALL_ST.slice(), always: ["NM"], years: 6, priv: false, otc: true, budget: 0
+    conf: 0.9, quality: 0.5, rest: 2, states: ALL_ST.slice(), always: ["NM"], years: 6, priv: false, otc: true, budget: 0, party: 1, huntDays: 5
   };
   const clone = o => JSON.parse(JSON.stringify(o));
   let S = load();
@@ -49,6 +49,16 @@
   const esc = t => String(t == null ? "" : t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const P100 = v => v == null ? "–" : (v >= 0.995 ? "99%+" : v < 0.005 && v > 0 ? "<1%" : Math.round(v * 100) + "%");
   const SPS = { E: "Elk", D: "Mule deer", C: "Coues", P: "Pronghorn" };
+  // Second chances after the main draw (only ones confirmed in each state's rules)
+  const BACKUP = {
+    CO: "Colorado secondary draw (late June; no points used or earned), then the leftover list in August",
+    WY: "Wyoming leftover draw in late June, then first-come leftover licenses",
+    ID: "Idaho second controlled-hunt drawing (Aug 5–15) and unclaimed tags after it",
+    NV: "Nevada second draw in June, then first-come leftover tags",
+    NM: "New Mexico leftover licenses go on sale after the draw"
+  };
+  // How a party's points are treated (one line per state, shown when you apply as a party)
+  const PARTY = "Party applications draw together or not at all. Points are averaged across the party in most states; Colorado uses the lowest member's points. Odds below assume your partners hold the same points you do.";
   const QUAL = [[0.15, "Hunt as often as possible"], [0.5, "Balanced"], [0.85, "Build points for top units"]];
   const EVERY = [[1, "every year"], [2, "every 2nd year"], [3, "every 3rd year"]];
 
@@ -80,6 +90,8 @@
       <div class="fgrid">
         <label>Confidence: chance your required hunts all come through by draw<select name="conf">${[[0.8, "80%"], [0.9, "90%"], [0.95, "95%"]].map(([v, l]) => opt(v, l, S.conf)).join("")}</select></label>
         <label>Strategy<select name="quality">${QUAL.map(([v, l]) => opt(v, l, S.quality)).join("")}</select></label>
+        <label>Applying as<select name="party">${[[1, "Just me"], [2, "Party of 2"], [3, "Party of 3"], [4, "Party of 4"]].map(([v, l]) => opt(v, l, S.party || 1)).join("")}</select></label>
+        <label>Days I want for each hunt<select name="huntDays">${[3, 5, 7, 10].map(n => opt(n, n + " days", S.huntDays || 5)).join("")}</select></label>
         <label>After hunting a state, rest it<select name="rest">${[[0, "No rest (repeat OK)"], [1, "1 year"], [2, "2 years"]].map(([v, l]) => opt(v, l, S.rest == null ? 2 : S.rest)).join("")}</select></label>
         <label>Years to plan<select name="years">${[3, 4, 5, 6, 8, 10].map(n => opt(n, n, S.years)).join("")}</select></label>
         <label>Budget per year (optional)<input name="budget" type="number" min="0" step="100" inputmode="numeric" value="${S.budget || ""}" placeholder="no limit"></label>
@@ -101,7 +113,7 @@
       if (sp.C && q(`s${i}cs`) && q(`s${i}cs`).checked) sp.C = 0.5; else if (sp.C && !q(`s${i}cs`)) sp.C = 0.5;
       return { sp: Object.keys(sp).length ? sp : s.sp, every: +q(`s${i}ev`).value, optional: q(`s${i}op`).checked };
     });
-    S.conf = +q("conf").value; S.quality = +q("quality").value; S.rest = +q("rest").value; S.years = +q("years").value; S.budget = Math.max(0, +q("budget").value || 0);
+    S.conf = +q("conf").value; S.quality = +q("quality").value; S.rest = +q("rest").value; S.party = +q("party").value; S.huntDays = +q("huntDays").value; S.years = +q("years").value; S.budget = Math.max(0, +q("budget").value || 0);
     S.weapons = { archery: false, rifle: false, muzzleloader: false };
     f.querySelectorAll('[name="wpn"]:checked').forEach(x => { S.weapons[x.value] = true; });
     if (!S.weapons.archery && !S.weapons.rifle && !S.weapons.muzzleloader) S.weapons.rifle = true;
@@ -172,6 +184,7 @@
     const cost = R.path.reduce((a, y) => a + y.cost.expected, 0) / n, up = R.path.reduce((a, y) => a + y.cost.upfront, 0) / n;
     const req = S.slots.filter(s => !s.optional);
     let html = `<h2 id="plan-top">Your plan</h2>
+      ${(S.party || 1) > 1 ? `<p class="note">${PARTY} Hunts with too few nonresident tags for a party of ${S.party} are left out.</p>` : ""}
       <p class="lede">${S.always.length ? `Always applying in ${S.always.map(s => SN[s]).join(" and ")}. ` : ""}Based on ${R.ncands.toLocaleString()} draw hunts that fit, your points, and ${n} years of draws simulated 300 times.</p>
       <div class="kpis">
         <div><b>${P100(minF)}${maxF - minF > 0.02 ? "–" + P100(maxF) : ""}</b><span>chance each year that your ${req.length} required hunt${req.length === 1 ? "" : "s"} come${req.length === 1 ? "s" : ""} through by draw</span></div>
@@ -201,7 +214,9 @@
         <span class="ysum">${esc(names.join(" · ") || "points only")}</span></summary><div class="body">
         ${y.apps.length ? y.apps.map(a => appHTML(a, y)).join("") : `<p class="note">No draw applications needed beyond points this year.</p>`}
         ${pts ? `<p class="pbank"><span class="tag" style="color:var(--mid)">Points only</span>${pts}</p>` : ""}
+        ${(y.conflicts || []).map(([a, b]) => `<p class="warn">Season overlap: ${SN[a.st]} ${SPS[a.sp].toLowerCase()} and ${SN[b.st]} ${SPS[b.sp].toLowerCase()} don't leave ${S.huntDays || 5} days each. If you draw both, plan on hunting one short or turning one back where the state allows it.</p>`).join("")}
         ${otc}
+        ${s.filled < 0.995 ? (() => { const bs = [...new Set(y.apps.map(a => a.st).concat(S.states))].filter(st => BACKUP[st] && S.states.includes(st)).slice(0, 3).map(st => BACKUP[st]); return bs.length ? `<p class="pm"><b>Other second chances:</b> ${bs.join("; ")}.</p>` : ""; })() : ""}
         ${y.cut ? `<p class="note">${y.cut} application${y.cut > 1 ? "s or point purchases" : " or point purchase"} left out to stay within your ${money(S.budget)} budget.</p>` : ""}
         <p class="pcost${over ? " over" : ""}">Paid when applying ${money(y.cost.upfront)}${y.cost.refundable ? ` (${money(y.cost.refundable)} of it refunded if you don't draw)` : ""} · expected total ${money(y.cost.expected)} · if every tag draws ${money(y.cost.allDrawn)}${over ? ` · over your ${money(S.budget)} budget` : ""}</p>
       </div></details>`;

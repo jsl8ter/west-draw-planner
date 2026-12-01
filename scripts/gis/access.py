@@ -33,7 +33,7 @@ WILD = [  # tried in order; each entry is a list of services whose features are 
     ["https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_Wilderness_01/MapServer/0",
      "https://gis.blm.gov/arcgis/rest/services/lands/BLM_Natl_NLCS_WLD_WSA/MapServer/0"],
 ]
-OFFSETS = (0.002, 0.004, 0.008)      # degrees; coarser ones only if the server cannot deliver the finer one
+OFFSETS = (0.001, 0.002, 0.004)      # degrees; coarser ones only if the server cannot deliver the finer one
 BUDGET_S = int(os.environ.get("ACCESS_BUDGET_MIN", "75")) * 60   # stop starting new states after this
 T0 = time.time()
 LOG = []

@@ -12,9 +12,9 @@ Live site: https://jsl8ter.github.io/west-draw-planner/
 | Planner engine | `planner-core.js` | Plans every application and point purchase per year toward a goal, then simulates the draws 300 times |
 | Planner screen | `plan.js` | Goal form and plan display |
 | Offline cache | `sw.js` | Service worker (bump `V` on every release) |
-| Data | `data/draw/<ST>.json`, `data/*.geojson`, `data/trophy*.json` | Draw results 2021–2026, unit boundaries, trophy ratings |
+| Data | `data/draw/<ST>.json`, `data/*.geojson`, `data/trophy*.json`, `data/harvest/<ST>.json`, `data/access.json` | Draw results 2021–2026, unit boundaries, trophy ratings (research files in `data/trophy_research`), hunter success, public-land and wilderness share per unit |
 
-All downloads from state agencies run in GitHub Actions (`.github/workflows`): `boundaries.yml` (monthly), `draw.yml` (parse draw reports, regulations, season dates), `shots.yml` (phone screenshots of the live site, pushed to the `shots` branch).
+All downloads from state agencies run in GitHub Actions (`.github/workflows`): `boundaries.yml` (monthly), `draw.yml` (parse draw reports, regulations, season dates), `extra.yml` (harvest success twice a year; land access on demand), `shots.yml` (phone screenshots of the live site, pushed to the `shots` branch).
 
 ## Checks
 

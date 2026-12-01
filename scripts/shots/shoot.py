@@ -25,11 +25,28 @@ async def main():
         for name, lat, lng, z in [("ut_state", 39.4, -111.6, 6.5), ("ut_central", 38.6, -111.9, 8.5), ("co_nm", 37.25, -107.6, 8.5)]:
             await pg.evaluate(f"void map.setView([{lat},{lng}],{z})"); await pg.wait_for_timeout(3500)
             await pg.locator(".mapbox").screenshot(path=f"{OUT}/zoom_{name}.png")
-        await pg.click("#t-plan"); await pg.wait_for_timeout(3000)
+        # a unit sheet (Colorado unit 61 elk), then every tab
+        await pg.evaluate("void (window.showStateOnMap && 0)")
+        try:
+            await pg.evaluate("(()=>{const d=DRAW.CO;const i=d.hunts.findIndex(h=>h.id==='E-M-061-O1-R'||(h.species==='E'&&h.units.includes('61')&&h.bag==='antlered'));if(i>=0)showHuntOnMap('CO',d.hunts[i].id)})()")
+            await pg.wait_for_timeout(5000)
+            await pg.locator(".mapbox").screenshot(path=f"{OUT}/jump.png")
+            await pg.locator("#sheet").screenshot(path=f"{OUT}/jump_sheet.png")
+        except Exception as e:
+            logs.append(f"sheet shot failed: {e}")
+        t0 = await pg.evaluate("performance.now()")
+        await pg.click("#t-plan")
+        try:
+            await pg.wait_for_selector("#plan-top", timeout=90000)
+            logs.append(f"info: plan built in {(await pg.evaluate('performance.now()') - t0) / 1000:.1f}s")
+        except Exception as e:
+            logs.append(f"plan did not build: {e}")
         await pg.screenshot(path=f"{OUT}/plan.png", full_page=True)
-        await pg.click(".pick .maplink"); await pg.wait_for_timeout(5000)
-        await pg.locator(".mapbox").screenshot(path=f"{OUT}/jump.png")
-        await pg.locator("#sheet").screenshot(path=f"{OUT}/jump_sheet.png")
+        for tab in ["dates", "states", "points"]:
+            await pg.click(f"#t-{tab}"); await pg.wait_for_timeout(1500)
+            await pg.screenshot(path=f"{OUT}/{tab}.png", full_page=True)
+        await pg.click("#t-map"); await pg.wait_for_timeout(1500)
+        await pg.screenshot(path=f"{OUT}/map_full.png", full_page=True)
         open(f"{OUT}/console.txt", "w").write("\n".join(logs[:200]))
         await b.close()
 asyncio.run(main())

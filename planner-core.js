@@ -17,9 +17,10 @@
       use, so targets that mature together are staggered (the later one keeps gaining points).
    2. Lottery states marked "always" (New Mexico): best hunt per wanted species, every year.
    3. Fill: add the application that most raises the chance that all required slots get a tag, one per
-      state+species, until the chance reaches conf. A group with 2+ banked points is never spent on a filler.
+      state+species, until the chance reaches conf. A group building toward a target is spent only as a last resort.
       Colorado: point as 1st choice + a leftover-type hunt as 2nd choice (draws there don't cost points).
-   4. Every other point group in the goal buys a point (that's how the rotation keeps building).
+   4. Other point groups buy a point where it builds toward something.
+   A yearly budget (expected cost), when set, caps steps 3-4 and optional hunts; what was left out is reported.
    5. OTC/general tags are listed as the fallback if draws come up short (not counted in the draw odds).
    The whole policy is then replayed SIMS times with random draw results (points update each run).
 */
@@ -29,7 +30,7 @@
   const POINT_ST = new Set(["CO", "WY", "UT", "AZ", "NV", "OR", "MT"]);
   const SPECIES_IN = { CO: "EDP", WY: "EDP", UT: "EDP", AZ: "EDCP", NM: "EDCP", NV: "EDP", OR: "EDP", ID: "EDP", MT: "EDP" };
   const RESTRICTED = /\bCHAMP\b|\byouth\b|\bjunior\b|disab|mobility|\bMI\b|landowner|\bLOA\b|military|veteran|camp navajo|outfitter|\bguided\b|\bF-IM\b|apprentice|\bheritage\b|\bdepredation\b/i;
-  const PRIVATE = /private[- ]land|\bprivate\b|valid on private|\bcwmu\b|ranching for wildlife|\bRFW\b|landowner/i;
+  const PRIVATE = /private[- ]land|\bprivate\b|valid on private|irrigated land|\bcwmu\b|ranching for wildlife|\bRFW\b|landowner/i;
   // State rules the planner enforces beyond the odds model (filled from official sources; see STATE_RULES.md)
   //   wait: { kind: years }  years you must sit out applying for that species after drawing (kind: E/D/P, "le" = limited entry)
   const RULES = {
@@ -51,15 +52,14 @@
     // Montana permits: a $20 bonus point must be bought with each application (else your points aren't used)
     MT: { bonusFee: 20 }
   };
-  const BURN = 0.7;
+  const BURN = 0.7;            // odds at which a rotation target is "ready"
   // states that charge the full license/tag fee with the application (refunded if you don't draw)
-  const FULL_UPFRONT = new Set(["NM", "WY", "MT"]);            // odds at which a rotation target is "ready"
+  const FULL_UPFRONT = new Set(["NM", "WY", "MT"]);
   const SIMS = 300;
   const grpOf = (st, sp, pref) => st + (sp === "C" ? "D" : sp) + (pref ? "pref" : "");
 
   function prepare(ctx, G) {
     const { DRAW, TROPHY, Odds } = ctx;
-    const memo = new Map();
     const cands = [];          // eligible draw hunts
     const wantSp = new Set(G.slots.flatMap(s => Object.keys(s.sp)));
     const wOk = w => w === "archery" ? G.weapons.archery : w === "muzzleloader" ? G.weapons.muzzleloader : (w === "any" || w === "rifle") ? G.weapons.rifle : false;
@@ -87,6 +87,8 @@
           if (!t) { t = (((ctx.TROPHY_EST || {})[st] || {})[h.species] || {})[String(u)]; e = !!t; }   // estimate from draw demand
           if (t && (q == null || t.s > q)) { q = t.s; est = e; }
         }
+        // an estimate from draw demand is weaker evidence than a researched rating: never plan on it above 3
+        if (est && q != null) q = Math.min(q, 3);
         const general = h.kind === "general";
         // hunt-level quality: the unit's rating, less for a rifle either-sex elk/deer tag (mostly a cow/doe
         // hunt, usually late season); general/OTC-style tags rate as general hunts
@@ -95,7 +97,7 @@
         const sys = st === "MT" && general ? "mtcombo" : (st === "UT" && general) ? "pref" : SYS[st];
         const c = { st, h, sp: h.species, sys, q: q == null ? 2 : q, rated: q != null && !est, est, general,
           g: grpOf(st, h.species, (st === "MT" || st === "UT") && general), cost: tagCost(ctx, st, h),
-          slope: /^pref/.test(sys) ? Odds.recentSlope(Odds.creep(h.years, "NR")) : 0 };
+          slope: Odds.isPref(sys) ? Odds.slopeFor(sys, h, "NR") : 0 };
         if (st === "CO") c.p2 = coSecond(h, last);
         cands.push(c);
       }
@@ -108,7 +110,7 @@
       const cache = sys === c.sys ? (c.cache || (c.cache = [])) : (c.cache2 || (c.cache2 = []));
       let v = cache[pe];
       if (v === undefined) {
-        const s = Odds.summarize(sys, c.h, "NR", pe); v = s ? (s.projected != null ? s.projected : (s.historical.length ? s.historical[s.historical.length - 1][1] : s.overall)) : null;
+        v = Odds.nextOdds(sys, c.h, "NR", pe);
         if (v != null) {
           // a handful of nonresident applicants is thin evidence: blend toward the whole hunt's draw rate
           const Y = c.h.years[Object.keys(c.h.years).sort().pop()] || {}, n = (Y.NR || {}).apps || 0, T = Y.T || {};
@@ -176,7 +178,7 @@
   const expTags = apps => apps.reduce((s, a) => s + (a.p || 0), 0);
 
   // ---- rotation targets: best hunt each point group can reach and when ----
-  function targets(P, G, pts, k0, horizon) {
+  function targets(P, G, pts, k0) {
     const tc = P.tcache || (P.tcache = new Map());
     // look ahead up to W years for the best hunt the points can reach (quality slider: 0 -> 2 years, 1 -> 12 years);
     // among equally good hunts the sooner one wins
@@ -223,8 +225,16 @@
     };
     const rest = G.rest == null ? 1 : G.rest;
     const recent = g => rest > 0 && hist.hunted && hist.hunted[g] != null && k - hist.hunted[g] <= rest;
-    const add = a => { apps.push(a); used.add(a.g); block(a.g, used); };
-    const T = targets(P, G, pts, k, G.years + 3);
+    const add = a => { pay(a); apps.push(a); used.add(a.g); block(a.g, used); };
+    const T = targets(P, G, pts, k);
+    // Yearly budget on expected cost. Each required hunt gets a fair share, so one expensive tag can't crowd out
+    // the others. Always-apply states are your standing instruction: they count toward the total but aren't cut.
+    const lic = new Set(); let spent = 0, cut = 0;
+    const share = G.budget ? 1.15 * G.budget / Math.max(1, req.length) : Infinity;
+    const price = a => { const c = appCost(ctx, a); return c.expected + (lic.has(a.st) ? 0 : ((ctx.PRICES[a.st] || {}).lic || 0)); };
+    const affordable = a => !G.budget || (spent + price(a) <= G.budget && price(a) <= share);
+    const fits = a => { if (affordable(a)) return true; cut++; return false; };
+    const pay = a => { spent += price(a); lic.add(a.st); };
     // 1. burns: targets ready now, best first, as many as the year's slots can use. Once the year is covered
     //    (chance >= conf and enough expected tags), extra ready targets wait a year: they keep their points.
     //    Colorado: a ready target that also draws as a 2nd choice is taken that way (points keep building).
@@ -233,10 +243,12 @@
     for (const [g, t] of burns) {
       const i = slotsLeft.findIndex(s => s.sp[t.c.sp]);
       if (i < 0) continue;          // nothing left to fill with this species: keep the points (deferred)
+      if (!req.some(s => s.sp[t.c.sp])) continue;   // bonus-only species wait for the bonus step, after required hunts
       if (recent(g) || waiting(g) || used.has(g)) continue;
       if (fillProb(apps, req) >= G.conf && expTags(apps) >= due.length + 0.3) continue;
-      slotsLeft.splice(i, 1);
       const second = t.c.st === "CO" && (t.c.p2 || 0) >= 0.9;
+      if (!fits({ kind: "burn", st: t.c.st, c: t.c, p: second ? t.c.p2 : P.p(t.c, pts[g] || 0, k), cost: t.c.cost })) continue;
+      slotsLeft.splice(i, 1);
       add({ kind: second ? "second" : ((pts[g] || 0) > 0 ? "burn" : "draw"), g, st: t.c.st, sp: t.c.sp, c: t.c,
         p: second ? t.c.p2 : P.p(t.c, pts[g] || 0, k) * mtCombo(P, t.c, pts, k), q: t.c.q, cost: t.c.cost, target: true });
     }
@@ -262,7 +274,11 @@
           .map(c => ({ c, p: P.p(c, 0, k) || 0 })).filter(x => x.p > 0).sort((x, y) => (y.p * (1 + 0.2 * y.c.q)) - (x.p * (1 + 0.2 * x.c.q))).slice(0, 2);
         if (more.length) {
           a.choices = [{ c: best.c, p: best.p }].concat(more);
-          a.p = 1 - (1 - best.p) * (1 - 0.6 * (more[0] ? more[0].p : 0)) * (1 - 0.4 * (more[1] ? more[1].p : 0));
+          // chance each choice is the one that draws (2nd and 3rd discounted), so quality stats use the right hunt
+          let miss = 1;
+          a.choices.forEach((x, i) => { const e = x.p * [1, 0.6, 0.4][i]; x.share = miss * e; miss *= 1 - e; });
+          a.p = 1 - miss;
+          a.swing = covered && a.p < 0.35;
         }
       }
       add(a);
@@ -277,7 +293,7 @@
       const protect = POINT_ST.has(st) && !g.endsWith("pref") && ((T[g] && T[g].t > 0) || (pts[g] || 0) >= 2);
       for (const sp of ["E", "D", "C", "P"]) {
         if (!spOk(sp) || grpOf(st, sp, g.endsWith("pref")) !== g) continue;
-        { const b = bestNow(P, g, sp, pts, k, G, false); if (b) pool.push({ buy: b.c.st === "MT" && b.c.general ? comboOdds(P, b.c, pts[g] || 0, k).buy : undefined, kind: POINT_ST.has(st) && !g.endsWith("pref") ? (protect ? "early" : "draw") : (st === "MT" ? "combo" : "lottery"), protect, g, st, sp: b.c.sp, c: b.c, p: b.p, q: b.c.q, cost: b.c.cost }); }
+        { const b = bestNow(P, g, sp, pts, k, G); if (b) pool.push({ buy: b.c.st === "MT" && b.c.general ? comboOdds(P, b.c, pts[g] || 0, k).buy : undefined, kind: POINT_ST.has(st) && !g.endsWith("pref") ? (protect ? "early" : "draw") : (st === "MT" ? "combo" : "lottery"), protect, g, st, sp: b.c.sp, c: b.c, p: b.p, q: b.c.q, cost: b.c.cost }); }
         if (st === "CO") { const b2 = bestSecond(P, g, sp); if (b2) pool.push({ kind: "second", g, st, sp: b2.c.sp, c: b2.c, p: b2.c.p2, q: b2.c.q, cost: b2.c.cost }); }
       }
     }
@@ -286,19 +302,20 @@
       let best = null;
       for (const a of pool) {
         if (takenG.has(a.g) || waiting(a.g) || ((a.protect || recent(a.g)) && !pass)) continue;
+        if (!affordable(a)) { if (!a.cutSeen) { a.cutSeen = true; cut++; } continue; }
         const np = fillProb(apps.concat(a), req);
         const gain = np - pf + 0.02 * a.p * (a.q - 2) * (G.slots.some(s => s.sp[a.sp] < 1) && a.sp === "C" ? 0.5 : 1);
         const score = gain / (1 + a.cost / 3000);
         if (gain > 0.004 && (!best || score > best.score)) best = { a, score, np };
       }
       if (!best) break;
-      apps.push(best.a); takenG.add(best.a.g); block(best.a.g, takenG); pf = best.np;
+      pay(best.a); apps.push(best.a); takenG.add(best.a.g); block(best.a.g, takenG); pf = best.np;
     }
     // optional slots (e.g. pronghorn some years): best single application if it's a decent chance
     for (const s of opt) {
       if (apps.some(a => s.sp[a.sp] && a.p >= 0.5)) continue;
       const o = pool.filter(a => s.sp[a.sp] && !takenG.has(a.g)).sort((a, b) => (b.p * (1 + b.q / 5)) - (a.p * (1 + a.q / 5)))[0];
-      if (o && o.p >= 0.3) { apps.push({ ...o, optional: true }); takenG.add(o.g); block(o.g, takenG); }
+      if (o && o.p >= 0.3 && fits(o)) { pay(o); apps.push({ ...o, optional: true }); takenG.add(o.g); block(o.g, takenG); }
     }
     // 4. points everywhere else in the goal (keeps the rotation building)
     const points = [];
@@ -312,7 +329,8 @@
         // draw at your points doesn't need more points.
         const tg = T[g];
         if (!((tg && tg.t > 0) || (pts[g] || 0) > 0 || (!tg && G.quality >= 0.85))) continue;
-        points.push({ kind: "point", g, st, sp, p: 0, cost: (ctx.PRICES[st] || {}).pt || 0, target: tg || null });
+        const pt = { kind: "point", g, st, sp, p: 0, cost: (ctx.PRICES[st] || {}).pt || 0, target: tg || null };
+        if (fits(pt)) { pay(pt); points.push(pt); }
       }
       if (st === "MT") for (const sp of ["E", "D"]) { const g = grpOf(st, sp, true); const tp = T[grpOf(st, sp)];
         if (!takenG.has(g) && (pts[g] || 0) < 3 && G.slots.some(s => s.sp[sp]) && ((tp && !takenG.has(grpOf(st, sp))) || (pts[g] || 0) > 0)) points.push({ kind: "point", g, st, sp, pref: true, p: 0, cost: (ctx.PRICES.MT || {}).prefPt || 0, target: T[g] || null }); }
@@ -328,7 +346,7 @@
     // 5. OTC fallback (after draw results)
     const otc = G.otc ? (ctx.OTC || []).filter(o => G.states.includes(o.st) && dueSp.has(o.sp) && req.some(s => s.sp[o.sp]) &&
       (o.weapon === "any" ? (G.weapons.rifle || G.weapons.archery) : G.weapons[o.weapon === "rifle" ? "rifle" : o.weapon])) : [];
-    return { apps, points, pf, req, opt, due, targets: T, otc };
+    return { apps, points, pf, req, opt, due, targets: T, otc, cut };
   }
 
   // Montana combo license: a preference point bought with the application counts in that year's draw
@@ -344,7 +362,7 @@
     const g = grpOf("MT", c.sp, true), combo = (P.byGroup[g] || [])[0];
     return combo ? comboOdds(P, combo, pts[g] || 0, k).p : 1;
   }
-  function bestNow(P, g, sp, pts, k, G, lottery) {
+  function bestNow(P, g, sp, pts, k, G) {
     const bc = P.bcache || (P.bcache = new Map()), ck = g + sp + "|" + (pts[g] || 0) + "|" + k + "|" + (pts[grpOf(g.slice(0, 2), sp, true)] || 0);
     if (bc.has(ck)) return bc.get(ck);
     let best = null;
@@ -378,20 +396,26 @@
     return nx;
   }
 
+  // cost of one application or point purchase, without the state's hunting license
+  function appCost(ctx, a) {
+    const P = ctx.PRICES[a.st] || {}, R = RULES[a.st] || {};
+    if (a.kind === "point") return { upfront: a.cost, expected: a.cost, refundable: 0, tag: 0 };
+    let upfront = P.app || 0, expected = P.app || 0, refundable = 0;
+    if (FULL_UPFRONT.has(a.st)) { upfront += a.cost; refundable += a.cost; }
+    if (R.buyPoint) expected += (1 - a.p) * (P.pt || 0);                                  // Wyoming: buy the point if you miss
+    if (R.bonusFee && !(a.c && a.c.general)) { upfront += R.bonusFee; expected += R.bonusFee; }
+    expected += a.p * a.cost;
+    return { upfront, expected, refundable, tag: a.cost };
+  }
   function cost(ctx, plan) {
-    const P = ctx.PRICES, st = new Set();
+    const st = new Set();
     let upfront = 0, expected = 0, allDrawn = 0, refundable = 0;
     for (const a of plan.apps.concat(plan.points)) {
       st.add(a.st);
-      const app = a.kind === "point" ? a.cost : ((P[a.st] || {}).app || 0);
-      upfront += app; expected += app;
-      if (a.kind !== "point" && FULL_UPFRONT.has(a.st)) { upfront += a.cost; refundable += a.cost; }
-      const R = RULES[a.st] || {};
-      if (a.kind !== "point" && R.buyPoint) { const pc = (P[a.st] || {}).pt || 0; expected += (1 - a.p) * pc; }   // Wyoming: buy the point if you miss
-      if (a.kind !== "point" && R.bonusFee && !(a.c && a.c.general)) { upfront += R.bonusFee; expected += R.bonusFee; }
-      if (a.kind !== "point") { expected += a.p * a.cost; allDrawn += a.cost; }
+      const c = appCost(ctx, a);
+      upfront += c.upfront; expected += c.expected; refundable += c.refundable; allDrawn += c.tag;
     }
-    for (const s of st) { const l = (P[s] || {}).lic || 0; upfront += l; expected += l; }
+    for (const s of st) { const l = (ctx.PRICES[s] || {}).lic || 0; upfront += l; expected += l; }
     return { upfront, expected, refundable, allDrawn: upfront - refundable + allDrawn };
   }
 
@@ -413,16 +437,25 @@
       path.push(plan);
       pts = stepPoints(pts, plan, drawn);
     }
-    // simulation: random draws, policy re-planned each year with the simulated points
+    // simulation: random draws, policy re-planned each year with the simulated points. The same situation
+    // (year, points, recent hunts) comes up again and again across runs, so each is planned once.
+    const memo = new Map();
+    const key = o => { let t = ""; for (const k of Object.keys(o).sort()) { const v = o[k]; if (v != null && v !== 0) t += k + ":" + (typeof v === "object" ? key(v) : v) + ","; } return "{" + t + "}"; };
+    const planFor = (k, pts, hist) => { const id = k + key(pts) + key(hist); let v = memo.get(id); if (!v) memo.set(id, v = planYear(ctx, G, P, k, pts, hist)); return v; };
     const yrs = Array.from({ length: G.years }, () => ({ filled: 0, tags: 0, elk: 0, q4: 0, hunts: [], otcNeed: 0 }));
     let goalAll = 0, q4total = 0, rnd = mulberry(12345);
     for (let s = 0; s < SIMS; s++) {
       let pts = Object.assign({}, pts0), hist = {}, allOk = true;
       for (let k = 0; k < G.years; k++) {
-        const plan = planYear(ctx, G, P, k, pts, hist);
+        const plan = planFor(k, pts, hist);
         const drawn = new Set(plan.apps.filter(a => rnd() < a.p));
         const cnt = [0, 0, 0, 0]; let best = 0;
-        for (const a of drawn) { cnt[SPX.indexOf(a.sp)]++; best = Math.max(best, a.q || 0); }
+        for (const a of drawn) {
+          cnt[SPX.indexOf(a.sp)]++;
+          let q = a.q || 0;
+          if (a.choices) { let r = rnd() * a.p; for (const x of a.choices) { if ((r -= x.share) <= 0) { q = x.c.q; break; } } }
+          best = Math.max(best, q);
+        }
         const ok = canFill(cnt.map(x => Math.min(x, plan.req.length || 1)), plan.req);
         const Y = yrs[k]; if (ok) Y.filled++; else { allOk = false; Y.otcNeed++; }
         Y.tags += drawn.size; if (cnt[0]) Y.elk++; if (best >= 4) { Y.q4++; q4total++; }

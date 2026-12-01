@@ -71,8 +71,9 @@
         ${S.slots.length > 1 ? `<button type="button" class="btn ghost sm" data-del="${i}">Remove</button>` : ""}
       </div>`).join("");
     return `
+    <details class="goalbox" id="goalbox"${FORM_OPEN || !RES || RES.error ? " open" : ""}>
+    <summary><span><b>Your goal:</b> ${esc(S.slots.map(slotText).join("; "))}</span><span class="edit">Edit</span></summary>
     <form class="panel goal" id="goal" autocomplete="off">
-      <h3>Your goal</h3>
       <p class="pnote">Each line is one hunt you want in a year. A tag for any checked species fills it. Bonus hunts are added when a decent chance exists but aren't counted toward your confidence target.</p>
       <div class="slots">${slotRows}</div>
       <button type="button" class="btn ghost sm" id="slot-add">+ Add a hunt</button>
@@ -90,7 +91,7 @@
       ${chk("priv", "1", "Include private-land hunts", S.priv)}
       <div class="factions"><button type="submit" class="btn">Build my plan</button><button type="button" class="btn ghost" id="goal-reset">Reset to my default goal</button></div>
       <p class="pnote">Uses your points from the My Points tab.</p>
-    </form>`;
+    </form></details>`;
   }
   function readForm() {
     const f = document.getElementById("goal"); if (!f) return;
@@ -110,7 +111,7 @@
   }
 
   // ---------- run ----------
-  let RES = null, RES_KEY = "", BUSY = false;
+  let RES = null, RES_KEY = "", BUSY = false, FORM_OPEN = false;
   function ptsMap() {
     const out = {};
     for (const st of ALL_ST) for (const sp of ["E", "D", "P"]) { const v = myPts(st, sp, false); if (v) out[st + sp] = v; }
@@ -126,7 +127,7 @@
       try {
         if (!window.__creepSet) { const by = {}; for (const st in DRAW) by[st] = DRAW[st].hunts || []; Odds.setCreepPriors(Odds.creepPriors(by)); window.__creepSet = true; }
         RES = Planner.run({ DRAW, TROPHY: TROPHY && TROPHY.units, TROPHY_EST: typeof TROPHY_EST !== "undefined" && TROPHY_EST ? TROPHY_EST.units : null, Odds, PRICES, OTC, pts, Y0: startYear() }, S);
-        RES.pts = pts; RES_KEY = key;
+        RES.pts = pts; RES_KEY = key; window.__planMs = RES.ms;
       } catch (e) { RES = { error: String(e && e.stack || e) }; RES_KEY = ""; }
       BUSY = false; cb();
     }, 30);
@@ -145,15 +146,16 @@
     const c = a.c, h = c.h, k = KIND[a.kind] || KIND.draw, pts = (y.ptsBefore[a.g] || 0);
     const swing = a.swing ? "Long shot" : null;
     const inch = window.trophyInches && c.rated ? ` (${window.trophyInches(c.sp, c.q)})` : "";
+    const tro = x => x.rated ? x.q + "/5" : x.est ? "~" + x.q + "/5" : "not rated";
     const lowDemand = (() => { const Y = h.years[Object.keys(h.years).sort().pop()] || {}; const n = (Y.NR || {}).apps; return n == null || n >= 10 ? "" : n === 0 ? " · no nonresident applicants last draw (low demand; odds are a rough guide)" : ` · only ${n} nonresident applicant${n === 1 ? "" : "s"} last draw`; })();
     return `<div class="app">
       <div class="ah"><span class="tag" style="color:${swing ? "var(--long)" : k[1]}" title="${esc(k[2])}">${swing || k[0]}</span>
         <b>${SN[a.st]} ${SPS[a.sp].toLowerCase()}</b><span class="odds">${P100(a.p)}</span></div>
       <div class="pm">${esc(h.label || h.id)} · ${window.bagLabel ? bagLabel(h) : ""}${a.optional ? " · bonus hunt" : ""}</div>
       ${(() => { const sn = window.seasonFor ? seasonFor(h) : null; return sn ? `<div class="pm"><b>${sn.year} season:</b> ${esc(sn.text)}</div>` : ""; })()}
-      ${a.choices ? `<div class="pm"><b>Choices:</b> ${a.choices.map((x, i) => `${i + 1}. ${esc(x.c.h.label || x.c.h.id)} (${P100(x.p)})`).join(" · ")}. Odds shown are for drawing any of the three.</div>` : ""}
+      ${a.choices ? `<div class="pm"><b>Choices:</b> ${a.choices.map((x, i) => `${i + 1}. ${esc(x.c.h.label || x.c.h.id)} (${P100(x.p)}, trophy ${tro(x.c)})`).join(" · ")}. The odds shown are for drawing any of the three.</div>` : ""}
       ${a.combo ? `<div class="pm"><b>Montana:</b> ${c.general ? "" : `apply for the ${a.sp === "E" ? "Big Game (elk)" : "Deer"} Combo with this permit (the permit only counts if the combo draws). `}${a.combo.buy ? `Buy a preference point with the application: you'll draw the combo with ${a.combo.drawWith} point${a.combo.drawWith === 1 ? "" : "s"}` : a.combo.have >= 3 ? "You're at the 3-point maximum: no point to buy" : "Don't buy a point this time: with 0 points you're in the random 25% pool"} (combo odds ${P100(a.combo.p)}).</div>` : ""}
-      <div class="pm">${a.kind === "burn" || a.kind === "early" ? `Uses ${pts} pt${pts === 1 ? "" : "s"} · ` : POINT_ST(a.st) && a.kind !== "second" ? `${pts} pts · ` : a.kind === "second" ? `Point ${pts}→${pts + 1} and hunt · ` : ""}Trophy ${c.rated ? c.q + "/5" + inch : c.est ? "~" + c.q + "/5 (est.)" : "not rated"} · tag ~${money(a.cost)}${lowDemand}</div>
+      <div class="pm">${a.kind === "burn" || a.kind === "early" ? `Uses ${pts} pt${pts === 1 ? "" : "s"} · ` : POINT_ST(a.st) && a.kind !== "second" ? `${pts} pts · ` : a.kind === "second" ? `Point ${pts}→${pts + 1} and hunt · ` : ""}Trophy ${a.choices ? "by choice, above" : c.rated ? c.q + "/5" + inch : c.est ? "~" + c.q + "/5 (est.)" : "not rated"} · tag ~${money(a.cost)}${lowDemand}</div>
       <button type="button" class="maplink" data-st="${a.st}" data-hid="${esc(h.id)}">Show on map</button>
     </div>`;
   }
@@ -170,7 +172,7 @@
     const cost = R.path.reduce((a, y) => a + y.cost.expected, 0) / n, up = R.path.reduce((a, y) => a + y.cost.upfront, 0) / n;
     const req = S.slots.filter(s => !s.optional);
     let html = `<h2 id="plan-top">Your plan</h2>
-      <p class="lede">Goal: ${esc(S.slots.map(slotText).join("; "))}. ${S.always.length ? `Always applying in ${S.always.map(s => SN[s]).join(" and ")}. ` : ""}Based on ${R.ncands.toLocaleString()} draw hunts that fit, your points, and ${n} years of draws simulated 300 times.</p>
+      <p class="lede">${S.always.length ? `Always applying in ${S.always.map(s => SN[s]).join(" and ")}. ` : ""}Based on ${R.ncands.toLocaleString()} draw hunts that fit, your points, and ${n} years of draws simulated 300 times.</p>
       <div class="kpis">
         <div><b>${P100(minF)}${maxF - minF > 0.02 ? "–" + P100(maxF) : ""}</b><span>chance each year that your ${req.length} required hunt${req.length === 1 ? "" : "s"} come${req.length === 1 ? "s" : ""} through by draw</span></div>
         <div><b>${P100(R.every)}</b><span>chance every year of the plan works out by draw alone${S.otc ? " (OTC backups cover the rest)" : ""}</span></div>
@@ -185,7 +187,7 @@
       .filter(x => x.dt >= today && (x.dt - today) / 864e5 <= 120).sort((a, b) => a.dt - b.dt).slice(0, 6);
     if (next.length) html += `<div class="callout"><h3>Coming up</h3><ol>${next.map(x => `<li><b>${x.dt.toLocaleDateString("en-US", { month: "short", day: "numeric" })} · ${SN[x.d[1]]}.</b> ${esc(x.d[2])}${x.d[3] ? " (date estimated)" : ""}</li>`).join("")}</ol></div>`;
     // year by year
-    html += `<h2>Year by year</h2><p class="note">Each year lists every application to send. The plan below follows the most likely results; if a draw goes the other way, your points carry over and next year's plan shifts. The odds already account for that.</p><div id="years">`;
+    html += `<h2>Year by year</h2><p class="note">Tap a year to open it. Each year lists every application to send. The plan below follows the most likely results; if a draw goes the other way, your points carry over and next year's plan shifts. The odds already account for that.</p><div id="years">`;
     R.path.forEach((y, i) => {
       const s = st[i];
       const over = S.budget && y.cost.expected > S.budget;
@@ -193,13 +195,16 @@
       const need = new Set(S.slots.filter(sl => !sl.optional).flatMap(sl => Object.keys(sl.sp)));
       const otcList = y.otc.filter(o => need.has(o.sp)).sort((a, b) => (a.sp === "E" ? 0 : 1) - (b.sp === "E" ? 0 : 1) || b.odds - a.odds).slice(0, 3);
       const otc = otcList.length && s.filled < 0.995 ? `<p class="pm"><b>If draws fall short (${P100(1 - s.filled)} of the time):</b> ${otcList.map(o => esc(o.label)).join("; ")}.</p>` : "";
-      html += `<div class="yr"><div class="y">${y.year}</div><div class="body">
-        <div class="ystat"><span><b>${P100(s.filled)}</b> required hunts filled</span><span><b>${s.tags.toFixed(1)}</b> tags expected</span><span><b>${P100(s.elk)}</b> elk</span></div>
+      const names = y.apps.map(a => `${a.st} ${SPS[a.sp].toLowerCase()}`);
+      html += `<details class="yrd"${i === 0 ? " open" : ""}><summary><span class="y">${y.year}</span>
+        <span class="ystat"><span><b>${P100(s.filled)}</b> required hunts filled</span><span><b>${s.tags.toFixed(1)}</b> tags expected</span><span><b>${money(y.cost.expected)}</b></span></span>
+        <span class="ysum">${esc(names.join(" · ") || "points only")}</span></summary><div class="body">
         ${y.apps.length ? y.apps.map(a => appHTML(a, y)).join("") : `<p class="note">No draw applications needed beyond points this year.</p>`}
         ${pts ? `<p class="pbank"><span class="tag" style="color:var(--mid)">Points only</span>${pts}</p>` : ""}
         ${otc}
+        ${y.cut ? `<p class="note">${y.cut} application${y.cut > 1 ? "s or point purchases" : " or point purchase"} left out to stay within your ${money(S.budget)} budget.</p>` : ""}
         <p class="pcost${over ? " over" : ""}">Paid when applying ${money(y.cost.upfront)}${y.cost.refundable ? ` (${money(y.cost.refundable)} of it refunded if you don't draw)` : ""} · expected total ${money(y.cost.expected)} · if every tag draws ${money(y.cost.allDrawn)}${over ? ` · over your ${money(S.budget)} budget` : ""}</p>
-      </div></div>`;
+      </div></details>`;
     });
     html += `</div>`;
     // rotation table
@@ -236,7 +241,8 @@
     if (!root.__mapWired) { root.__mapWired = true; root.addEventListener("click", e => { const b = e.target.closest(".maplink"); if (!b) return;
       if (b.dataset.hid && window.showHuntOnMap) window.showHuntOnMap(b.dataset.st, b.dataset.hid); }); }
     if (!f) return;
-    f.addEventListener("submit", e => { e.preventDefault(); readForm(); save(); RES_KEY = ""; compute(() => { paint(); const t = document.getElementById("plan-top"); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); }); });
+    const gb = document.getElementById("goalbox"); if (gb) gb.querySelector("summary").addEventListener("click", () => { FORM_OPEN = !gb.open; });
+    f.addEventListener("submit", e => { e.preventDefault(); readForm(); save(); RES_KEY = ""; FORM_OPEN = false; compute(() => { paint(); const t = document.getElementById("plan-top"); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); }); });
     f.addEventListener("change", e => { if (/^s\d+sp$/.test(e.target.name)) { readForm(); paint(); } });   // show/hide the Coues option
     document.getElementById("slot-add").onclick = () => { readForm(); S.slots.push({ sp: { D: 1 }, every: 1, optional: true }); paint(); };
     f.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { readForm(); S.slots.splice(+b.dataset.del, 1); paint(); });

@@ -11,7 +11,13 @@
 (function (root) {
   "use strict";
 
-  function sortRows(rows) { return rows.map(r => [r[0], r[1], r[2] || 0]).filter(r => r[1] > 0).sort((a, b) => b[0] - a[0]); }
+  // rows sorted high points first (cached per array: the same blocks are replayed many times)
+  const SORTED = new WeakMap();
+  function sortRows(rows) {
+    let v = SORTED.get(rows);
+    if (!v) { v = rows.map(r => [r[0], r[1], r[2] || 0]).filter(r => r[1] > 0).sort((a, b) => b[0] - a[0]); SORTED.set(rows, v); }
+    return v;
+  }
 
   // Weighted sampling without replacement ~ exponential race: find t with sum n_k(1-e^{-w_k t}) = tags.
   function weightedOdds(groups, tags) {
@@ -21,7 +27,7 @@
     const filled = t => groups.reduce((s, g) => s + g.n * (1 - Math.exp(-g.w * t)), 0);
     let lo = 0, hi = 1;
     while (filled(hi) < tags && hi < 1e12) hi *= 2;
-    for (let i = 0; i < 80; i++) { const m = (lo + hi) / 2; if (filled(m) < tags) lo = m; else hi = m; }
+    for (let i = 0; i < 60 && hi - lo > 1e-9 * hi; i++) { const m = (lo + hi) / 2; if (filled(m) < tags) lo = m; else hi = m; }
     return groups.map(g => 1 - Math.exp(-g.w * hi));
   }
 
@@ -103,8 +109,17 @@
     return t;
   }
   // One year's draw replayed with you in it: that year's applicants at each point level, that year's tags.
+  const REPLAY = new WeakMap();
   function replay(system, blk, pts, tagsNow) {
     if (!blk) return null;
+    let m = REPLAY.get(blk); if (!m) REPLAY.set(blk, m = new Map());
+    const key = system + "|" + pts + "|" + (tagsNow == null ? "" : tagsNow);
+    if (m.has(key)) return m.get(key);
+    const v = replayRaw(system, blk, pts, tagsNow);
+    m.set(key, v);
+    return v;
+  }
+  function replayRaw(system, blk, pts, tagsNow) {
     const tags = tagsNow != null ? tagsNow : resTags(blk);
     if (!blk.apps) return null;   // nobody applied: no evidence either way (and NR quota may be zero)
     if (blk.drawn != null && blk.drawn >= blk.apps && (tagsNow == null || tagsNow >= blk.drawn)) return 1;   // everyone who applied drew
@@ -121,20 +136,26 @@
   // Arizona: residents and nonresidents are drawn together (the bonus pass takes 20% of ALL permits by points),
   // and nonresidents stop once their 10% cap is filled. Replay the combined pool, then scale nonresident
   // chances down if the model would hand nonresidents more permits than the cap.
+  const AZPOOL = new WeakMap();
   function replayPooledAZ(Y, pts, res) {
     const r = Y.R, n = Y.NR, t = Y.T;
     if (res !== "NR" || !r || !n || !t || !t.tags || !r.by_pts || !n.by_pts) return null;
-    const m = new Map();
-    for (const [p, a] of sortRows(r.by_pts)) m.set(p, (m.get(p) || 0) + a);
-    for (const [p, a] of sortRows(n.by_pts)) m.set(p, (m.get(p) || 0) + a);
-    const groups = Array.from(m, ([p, k]) => ({ p, n: k }));
-    const tot = groups.reduce((s, g) => s + g.n, 0);
-    if (t.tags >= tot) return 1;
-    const pr = q => drawProb("az", groups.map(g => ({ ...g })), t.tags, q);
+    let c = AZPOOL.get(Y);
+    if (!c) {
+      const m = new Map();
+      for (const [p, a] of sortRows(r.by_pts)) m.set(p, (m.get(p) || 0) + a);
+      for (const [p, a] of sortRows(n.by_pts)) m.set(p, (m.get(p) || 0) + a);
+      const groups = Array.from(m, ([p, k]) => ({ p, n: k }));
+      c = { groups, tot: groups.reduce((s, g) => s + g.n, 0), mine: new Map(), expNR: null };
+      AZPOOL.set(Y, c);
+    }
+    if (t.tags >= c.tot) return 1;
+    const pr = q => { let v = c.mine.get(q); if (v === undefined) c.mine.set(q, v = drawProb("az", c.groups.map(g => ({ ...g })), t.tags, q)); return v; };
     let mine = pr(pts);
     const cap = n.tags;
     if (cap != null) {
-      const expNR = sortRows(n.by_pts).reduce((s, [p, a]) => s + a * pr(p), 0) + mine;
+      if (c.expNR == null) c.expNR = sortRows(n.by_pts).reduce((s, [p, a]) => s + a * pr(p), 0);   // permits the model hands nonresidents
+      const expNR = c.expNR + mine;
       if (expNR > cap && expNR > 0) mine *= cap / expNR;
     }
     return mine;
@@ -147,6 +168,8 @@
   // Where a year shows enough real applicants at your point level, the replay is averaged with what actually
   // happened to them, so a model miss can't drift far from the record.
   const WEIGHTS = [0.5, 0.3, 0.2];
+  // systems where a preference-point cutoff decides most of the draw (so point creep matters)
+  const isPref = system => system === "pref" || system === "pref75" || system === "cohybrid" || system === "cosplit";
   function project(system, blk, pts, hunt, res, slope) {
     if (!hunt) return replay(system, blk, pts);
     const ys = Object.keys(hunt.years).filter(y => hunt.years[y][res]).sort().reverse().slice(0, 3);
@@ -155,9 +178,7 @@
     let num = 0, den = 0;
     ys.forEach((y, k) => {
       const b = hunt.years[y][res];
-      const shift = /^pref/.test(system) && slope > 0 ? slope * (k + 1) : 0;
-      // your points minus expected creep, between two whole levels: interpolate rather than round down
-      const pf = Math.max(0, pts - shift), lo = Math.floor(pf + 1e-9), hi = Math.min(lo + 1, pts), w = hi > lo ? pf - lo : 0;
+      const shift = isPref(system) && slope > 0 ? slope * (k + 1) : 0;
       const at = q => {
         let v = replay(system, b, q, k ? tagsNow : null);
         if (v == null) return null;
@@ -169,8 +190,11 @@
         if (row && row[1] >= 3 && sameTags && EMPIRICAL(hunt._st)) { const h = historical(system, b, q); if (h != null) v = (v + h) / 2; }
         return v;
       };
-      const vlo = at(lo); if (vlo == null) return;
-      const v = w > 0 ? (1 - w) * vlo + w * (at(hi) ?? vlo) : vlo;
+      // your points minus expected creep, between two whole levels: interpolate rather than round down
+      const atF = pf => { pf = Math.max(0, pf); const lo = Math.floor(pf + 1e-9), hi = lo + 1, w = pf - lo;
+        const vlo = at(lo); if (vlo == null) return null; return w > 1e-6 ? (1 - w) * vlo + w * (at(hi) ?? vlo) : vlo; };
+      const v = atF(pts - shift);
+      if (v == null) return;
       num += WEIGHTS[k] * v; den += WEIGHTS[k];
     });
     return den ? num / den : null;
@@ -202,7 +226,9 @@
         const k = st + h.species + (h.kind || ""); (out[k] = out[k] || []).push(b.min_pts - a.min_pts);
       }
     }
-    for (const k in out) { const v = out[k].sort((x, y) => x - y); out[k] = v.length >= 8 ? Math.max(0, v.reduce((s, x) => s + x, 0) / v.length) : null; }
+    // (Tested and dropped: also averaging over how far single cutoffs miss the trend. It scored no better in
+    // the backtest, by mean error or per-applicant Brier score.)
+    for (const k in out) { const v = out[k]; out[k] = v.length >= 8 ? Math.max(0, v.reduce((s, x) => s + x, 0) / v.length) : null; }
     return out;
   }
   // creep now: trend of the last three years only (an old jump followed by a plateau isn't creep anymore)
@@ -214,12 +240,12 @@
     return den ? Math.max(0, num / den) : 0;
   }
   // Years needed to reach a projected cutoff (preference systems)
-  function yearsToDraw(system, hunt, res, pts) {
-    if (!/^pref/.test(system)) return null;
+  function yearsToDraw(system, hunt, res, pts, slope) {
+    if (!isPref(system)) return null;
     const c = creep(hunt.years, res);
     if (!c.series.length) return null;
     const last = c.series[c.series.length - 1];
-    const slope = c.slope != null ? Math.max(0, c.slope) : 0;
+    if (slope == null) slope = slopeFor(system, hunt, res, c);
     for (let y = 1; y <= 30; y++) {
       const need = last[1] + slope * y;
       if (pts + y - 1 >= need) return y; // you gain a point each year you apply
@@ -252,14 +278,23 @@
     const r = Y.R || {}, t = Y.T || {};
     return r.min_pts != null && r.min_pts >= 10 && (t.tags || 0) >= 5;
   }
-  function summarize(system, hunt, res, pts) {
+  // creep to plan with: the hunt's own recent trend averaged with the typical creep for its state + species
+  function slopeFor(system, hunt, res, cr) {
+    cr = cr || creep(hunt.years, res);
+    const own = recentSlope(cr), pk = PRIOR[hunt._st + hunt.species + (hunt.kind || "")];
+    return isPref(system) ? (pk != null ? (cr.series.length >= 2 ? (own + pk) / 2 : pk) : own) : own;
+  }
+  // Next-year odds only (what the planner needs); summarize() adds the history shown on hunt cards.
+  function nextOdds(system, hunt, res, pts) {
+    const s = core(system, hunt, res, pts);
+    return s ? s.projected : null;
+  }
+  function core(system, hunt, res, pts) {
     if (system === "pref" && hunt._st === "CO" && coHybrid(hunt)) system = "cohybrid";
     const y = latestYear(hunt, res);
     if (!y) return null;
     const blk = hunt.years[y][res];
-    const hist = Object.keys(hunt.years).sort().map(yy => [yy, historical(system, hunt.years[yy][res], pts)]).filter(x => x[1] != null);
-    const cr = creep(hunt.years, res), own = recentSlope(cr), pk = PRIOR[hunt._st + hunt.species + (hunt.kind || "")];
-    const slope = /^pref/.test(system) ? (pk != null ? (cr.series.length >= 2 ? (own + pk) / 2 : pk) : own) : own;
+    const cr = creep(hunt.years, res), slope = slopeFor(system, hunt, res, cr);
     let projected = project(system, blk, pts, hunt, res, slope), pooled = false;
     if (res === "NR" && POOLED.has(hunt._st) && blk.apps != null && blk.apps < THIN) {
       const all = poolBlock(hunt.years[y]);
@@ -268,13 +303,17 @@
         if (pa != null && (projected == null || pa < projected)) { projected = pa; pooled = true; }
       }
     }
+    return { system, year: y, blk, pooled, projected, creep: cr, slope };
+  }
+  function summarize(system, hunt, res, pts) {
+    const c = core(system, hunt, res, pts);
+    if (!c) return null;
+    const blk = c.blk;
     return {
-      year: y, blk, pooled,
-      historical: hist,
-      projected,
+      year: c.year, blk, pooled: c.pooled, projected: c.projected, creep: c.creep, slope: c.slope,
+      historical: Object.keys(hunt.years).sort().map(yy => [yy, historical(c.system, hunt.years[yy][res], pts)]).filter(x => x[1] != null),
       minPts: blk.min_pts != null ? blk.min_pts : null,
-      creep: cr,
-      years: yearsToDraw(system, hunt, res, pts),
+      years: yearsToDraw(c.system, hunt, res, pts, c.slope),
       overall: blk.apps ? Math.min(1, (blk.drawn != null ? blk.drawn : blk.tags || 0) / blk.apps) : null
     };
   }
@@ -282,7 +321,7 @@
   // Lowest point level giving at least `target` chance next year (weighted systems)
   function pointsFor(system, blk, target, hunt, res) {
     if (!blk || !blk.by_pts || !sortRows(blk.by_pts).length) return null;
-    const slope = hunt ? recentSlope(creep(hunt.years, res)) : 0;
+    const slope = hunt ? slopeFor(system, hunt, res) : 0;
     for (let p = 0; p <= 30; p++) { const v = hunt ? project(system, blk, p, hunt, res, slope) : replay(system, blk, p); if (v != null && v >= target) return p; }
     return 31;
   }
@@ -294,6 +333,6 @@
     return blk.min_pts != null ? blk.min_pts : null;
   }
 
-  const api = { setCreepPriors, creepPriors, replayPooledAZ, recentSlope, pointsFor, ptsNeeded, replay, drawProb, historical, project, creep, yearsToDraw, summarize, latestYear, weightedOdds };
+  const api = { nextOdds, slopeFor, isPref, setCreepPriors, creepPriors, replayPooledAZ, recentSlope, pointsFor, ptsNeeded, replay, drawProb, historical, project, creep, yearsToDraw, summarize, latestYear, weightedOdds };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.Odds = api;
 })(typeof window !== "undefined" ? window : globalThis);

@@ -190,7 +190,15 @@ details.dt summary{cursor:pointer;font-size:13px;color:var(--accent);font-weight
 .plbl{font-family:var(--mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
 .pgroup{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
 .pgroup .plbl{width:100%}
-.pchk{display:inline-flex;align-items:center;gap:5px;font-size:14px;cursor:pointer}
+.pchk,.panel label.pchk,.fgrid label.pchk{display:inline-flex;flex-direction:row;align-items:center;gap:6px;font:inherit;font-size:14.5px;text-transform:none;letter-spacing:0;color:var(--ink);cursor:pointer;margin:2px 10px 2px 0}
+.pchk input{width:18px;height:18px;margin:0;flex:none}
+.goalbox>summary{list-style:none;cursor:pointer;display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card,transparent);font-size:14.5px}
+.goalbox>summary::-webkit-details-marker{display:none}.goalbox>summary .edit{color:var(--accent);font-weight:700;flex:none}
+.goalbox[open]>summary{border-bottom-left-radius:0;border-bottom-right-radius:0}.goalbox[open]>summary .edit{display:none}
+.yrd{border-top:1px solid var(--line);padding:10px 0}.yrd>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:baseline}
+.yrd>summary::-webkit-details-marker{display:none}.yrd>summary .y{font-family:var(--display);font-size:28px;font-weight:700;color:var(--accent);line-height:1}
+.yrd>summary .y::after{content:" +";font-size:18px;opacity:.6}.yrd[open]>summary .y::after{content:" –"}
+.yrd>summary .ysum{grid-column:1/-1;font-size:13px;color:var(--muted)}.yrd[open]>summary .ysum{display:none}.yrd .body{margin-top:8px}
 details.panel summary{cursor:pointer;font-weight:700}
 details.panel[open] summary{margin-bottom:6px}
 .said{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
@@ -209,6 +217,7 @@ details.panel[open] summary{margin-bottom:6px}
 .maplink:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .leaflet-tooltip.ulbl{font:600 12px var(--body);padding:2px 6px}
 @media (max-width:520px){.yr{grid-template-columns:1fr;gap:4px}.dl{grid-template-columns:1fr;gap:2px}.li{grid-template-columns:12px 40px 1fr auto}#map{height:60vh}.basebar button{padding:7px 8px}}
+@media (max-width:520px){header.top .wrap{padding-block:6px 0;gap:2px}.brand h1{font-size:19px}.brand span{display:none}nav.tabs button{font-size:15.5px;padding:5px 10px 7px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -315,215 +324,7 @@ details.panel[open] summary{margin-bottom:6px}
 <p class="src">Agency sites: cpw.state.co.us · wildlife.dgf.nm.gov · azgfd.com · otcarchery.azgfd.com · wildlife.utah.gov/fees · wildlife.utah.gov/bg-odds.html · eregulations.com (NV, OR, AZ official regs) · dfw.state.or.us 2027 big game proposals · idfg.idaho.gov 2027 supplemental proclamation &amp; hunt planner · fwp.mt.gov fees, bonus points and drawing dates. Secondary: goHUNT state profiles, onX application guides, Eastmans draw tables, Huntin' Fool. Unit boundaries: CPW, NMDGF (via NM Tech), AZGFD, Utah DWR, NDOW, ODFW, IDFG and Montana FWP public ArcGIS services. Basemaps: Esri, USGS The National Map. Researched Oct 30–31, 2026.</p>
 </main>
 <script>
-const U=[
-["WY","E","124 Type 1","Rock Springs","premier",41.35,-108.75,20,null,"Bitter Creek. 3 NR tags; 20 pts in 2026."],
-["WY","E","100 Type 1","Farson","premier",41.95,-108.85,20,null,""],
-["WY","E","16 Type 1","Medicine Bow","premier",42.15,-106.35,18,null,"Shirley Mountain."],
-["WY","E","7 Type 1","Wheatland","premier",42.27,-105.45,14,null,"Laramie Peak. 69 NR tags; special draw 13 pts."],
-["WY","E","45 Type 1","Ten Sleep","premier",44.05,-107.3,13,null,"West slope of the Bighorns."],
-["WY","E","19 Type 1","Casper","premier",42.55,-106.4,11,null,"11–12 pts."],
-["WY","E","48 Type 1","Kaycee","mid",43.75,-107.0,7,null,"Lots of private land."],
-["WY","E","97 Type 1","Pinedale","mid",42.55,-109.6,5,null,""],
-["WY","E","98 Type 1","Boulder","mid",42.85,-109.55,5,null,"93% public. Nonresidents need a guide inside designated wilderness."],
-["WY","E","125 Type 1","Elk Mountain","mid",41.65,-106.45,5,null,"Mostly private land."],
-["WY","E","84 Type 1","Jackson","easy",43.35,-110.7,2,null,"7 NR tags. Wilderness nearby needs a guide."],
-["WY","E","General Region E","Sheridan","easy",44.3,-106.9,3,null,"NR general elk, regular draw ~3 pts (486 tags). Special draw 0 pts but $1,965."],
-["WY","E","General Region S","Rock Springs","mid",41.6,-108.5,5,null,"Regular draw ~5–6 pts; special ~3."],
-["WY","E","General Region W","Pinedale","mid",43.0,-110.0,5,null,"Regular draw ~5–6 pts; special under 4. Wilderness needs a guide."],
-["WY","D","128 Type 1","Dubois","premier",43.4,-109.6,20,null,"Wind River. 6 NR tags."],
-["WY","D","102 Type 1","Rock Springs","premier",41.45,-109.1,19,null,""],
-["WY","D","141","Green River","premier",41.6,-109.0,17,null,"2025 figure."],
-["WY","D","90","Shoshoni","premier",43.0,-107.9,16,null,"2025 figure."],
-["WY","D","89","Casper","premier",42.8,-107.4,15,null,"2025 figure."],
-["WY","D","34","Casper","premier",42.7,-106.6,14,null,"2025 figure."],
-["WY","D","General Region G","Big Piney","premier",42.6,-110.6,11,null,"Wyoming Range. 91 NR tags, 11–12 pts."],
-["WY","D","General Region H","Afton","mid",42.9,-110.9,8,null,"151 NR tags, ~8 pts."],
-["WY","D","General Region W","Lander","easy",42.5,-108.5,1,null,"379 NR tags, ~1 pt."],
-["WY","D","General Region B","Gillette","easy",44.3,-105.5,0,null,"Under 1 pt. Mostly private land."],
-["WY","D","General Region C","Sheridan","easy",44.6,-106.3,0,null,"1,095 NR tags. Mostly private land."],
-["WY","P","60","Wamsutter","premier",41.6,-108.3,19,null,"Table Rock. 2025 figure."],
-["WY","P","61","Rawlins","premier",41.9,-107.9,16,null,"Chain Lakes."],
-["WY","P","64","Jeffrey City","premier",42.3,-108.0,15,null,"Bison Basin."],
-["WY","P","57","Wamsutter","premier",41.35,-108.0,12,null,""],
-["WY","P","87","Pinedale","premier",42.8,-109.9,11,null,"Late hunt ~8 pts."],
-["WY","P","91","Farson","premier",42.2,-109.3,11,null,"Dry Sandy."],
-["WY","P","47","Medicine Bow","mid",42.3,-106.3,8,null,"Shirley Basin. Late hunt ~7."],
-["WY","P","25","Casper","mid",42.9,-106.6,4,null,"Special draw ~1 pt."],
-["WY","P","23","Wright","easy",43.6,-105.8,2,null,"Special draw 0 pts. Mostly private land."],
-["WY","P","15","Clearmont","easy",44.6,-106.4,1,null,"Mostly private land."],
-["WY","P","24","Wright","easy",43.9,-105.2,1,null,"Thunder Basin. Candidate 2027 hunt with the point you buy now."],
-["WY","P","2","Sundance","easy",44.6,-104.6,1,null,"23% odds at 1 pt. Mostly private land."],
-["CO","E","201","Maybell","premier",40.8,-108.6,20,null,"Hybrid draw (5+ pts, apply solo, 1st choice) is the realistic path."],
-["CO","E","10","Rangely","premier",40.0,-108.7,15,null,"Early rifle 15–20+ pts."],
-["CO","E","61","Nucla","premier",38.3,-108.3,12,null,"Archery 12–16 pts; 1st rifle 20+."],
-["CO","E","2","Maybell","mid",40.45,-108.75,3,null,"Archery 3–6 pts; rifle 6–10."],
-["CO","E","66/67","Lake City","mid",38.15,-107.2,4,null,"Rifle 4–8 pts."],
-["CO","E","54/55/551","Gunnison","easy",38.4,-106.9,0,null,"2nd/3rd rifle became limited draw in 2026; 0–2 pts."],
-["CO","E","12/23/24 OTC","Meeker","otc",40.05,-107.4,null,null,"2nd/3rd season OTC bull rifle tag. No points needed."],
-["CO","D","201","Maybell","premier",40.85,-108.5,25,null,"4th rifle 25+ pts."],
-["CO","D","44","Eagle","premier",39.6,-106.9,20,null,"Late rifle 20+."],
-["CO","D","61","Nucla","premier",38.38,-108.2,20,null,"Late rifle 20+."],
-["CO","D","54/55","Gunnison","mid",38.5,-106.8,4,null,"Early rifle 4–8; late rifle 15+."],
-["CO","D","22/31","De Beque","mid",39.6,-108.3,2,null,"2–5 pts."],
-["CO","D","140/851","Trinidad","mid",37.3,-104.0,3,null,"Plains deer, 3–6 pts."],
-["CO","D","11/211","Meeker","easy",40.15,-107.95,0,null,"Early rifle 0–2 pts."],
-["CO","P","2/10","Rangely","premier",40.25,-108.85,8,null,"Rifle buck 8–12+ pts."],
-["CO","P","1/201","Moffat Co.","mid",40.75,-108.3,3,null,"3–6 pts."],
-["CO","P","79/82","San Luis Valley","mid",37.8,-106.0,2,null,"2–5 pts."],
-["CO","P","87/98","Cheyenne Wells","easy",38.8,-102.4,0,null,"0–2 pts."],
-
-["NM","E","6B","Jemez Springs","premier",35.9,-106.5,null,1,"Valles Caldera. Under 1–2% odds."],
-["NM","E","16A/B/D","Reserve","premier",33.3,-108.55,null,3,"Gila. Rifle 1–4%; archery 3–8%."],
-["NM","E","17","Winston","premier",33.5,-107.8,null,3,"Black Range north. 2–5%."],
-["NM","E","13","Magdalena","mid",34.0,-107.45,null,4,"3–6%."],
-["NM","E","15","Quemado","mid",34.3,-108.4,null,6,"4–8%."],
-["NM","E","34","Cloudcroft","mid",32.9,-105.7,null,10,"8–15%."],
-["NM","E","36","Ruidoso","easy",33.4,-105.65,null,15,"10–20%."],
-["NM","E","10","Grants","easy",35.1,-108.2,null,15,"10–25%, smaller bulls."],
-["NM","D","2B","Aztec","premier",36.8,-107.6,null,2,"1–3%."],
-["NM","D","23 Burro Mtns","Silver City","premier",32.6,-108.45,null,1,"Quality hunt, 1% in 2025."],
-["NM","D","27","Rodeo","mid",31.85,-108.95,null,11,"Quality hunt, 11% in 2025."],
-["NM","D","16","Reserve","mid",33.45,-108.35,null,7,"5–10%."],
-["NM","D","23 Nov rifle","Silver City","mid",32.85,-108.35,null,12,"11–13% in 2025."],
-["NM","D","24","Mimbres","easy",32.95,-107.85,null,14,"14% in 2025."],
-["NM","P","13/15/16","Datil plains","premier",34.2,-108.0,null,2,"Only 1–3 NR tags per hunt."],
-["NM","P","28","Otero Mesa","mid",32.3,-105.6,null,3,"2–5%."],
-["NM","P","17/21","San Agustin","mid",33.9,-107.7,null,4,"3–6%."],
-["NM","C","27 rifle","Rodeo","premier",31.7,-108.85,null,1,"Quality rifle hunt. 1% in 2025."],
-["NM","C","23 rifle Dec","Silver City","premier",32.75,-108.4,null,1,"1% in 2025."],
-["NM","C","24 rifle Nov","Mimbres","mid",32.9,-107.95,null,5,"5% in 2025."],
-["NM","C","26 rifle Dec","Lordsburg","mid",31.95,-108.65,null,8,"8% in 2025."],
-["NM","C","23 muzzleloader","Silver City","easy",32.8,-108.3,null,43,"43% in 2025."],
-["NM","C","23 archery Sept","Silver City","easy",32.7,-108.25,null,78,"78% in 2025. Recommended 2027 hunt."],
-["NM","C","24 archery / ML","Mimbres","easy",33.0,-107.85,null,75,"75%+ in 2025."],
-["NM","C","27 archery / ML","Rodeo","easy",31.65,-108.95,null,61,"61–67% in 2025."],
-
-["AZ","E","1","Springerville","premier",33.95,-109.4,20,null,"Rifle 20+; archery 15–20."],
-["AZ","E","9","Tusayan","premier",35.85,-112.1,20,null,"South Rim. Rifle 20+; archery 15–18."],
-["AZ","E","10","Seligman","premier",35.5,-112.9,20,null,"Mostly checkerboard private land."],
-["AZ","E","23","Young","premier",34.1,-110.9,18,null,"Archery high teens; rifle 20+."],
-["AZ","E","3C","Heber","premier",34.4,-110.5,18,null,"18+ pts."],
-["AZ","E","27","Alpine","premier",33.6,-109.2,12,null,"Archery 12–16; late rifle ~10."],
-["AZ","E","6A","Flagstaff","mid",34.85,-111.5,5,null,"Archery 5–10; late rifle 4–8."],
-["AZ","E","5A/5B/7/8","Flagstaff","easy",35.2,-111.9,0,null,"Cow tags 0–2; some late bull rifle 3–6."],
-["AZ","D","13A","Fredonia","premier",36.6,-113.4,18,null,"Arizona Strip. Late rifle 18–22+."],
-["AZ","D","13B","Littlefield","premier",36.7,-113.8,15,null,"15–20+."],
-["AZ","D","12A","Jacob Lake","mid",36.6,-112.2,5,null,"Kaibab. Early rifle 5–8; late 15+."],
-["AZ","D","12B","Fredonia","mid",36.75,-112.7,8,null,"8–12."],
-["AZ","D","27","Alpine","mid",33.7,-109.1,8,null,"8–14."],
-["AZ","D","15/16/18","Kingman","easy",35.0,-113.9,0,null,"Rifle 0–5. Good OTC archery country."],
-["AZ","C","33","Oracle","premier",32.45,-110.4,10,null,"Best rifle hunts 10–14."],
-["AZ","C","35A/35B","Patagonia","premier",31.45,-110.8,8,null,"8–14; 35A late rifle hardest."],
-["AZ","C","36A/B/C","Arivaca","mid",31.75,-111.2,2,null,"2–8 depending on season."],
-["AZ","C","31/32","Willcox","mid",32.4,-109.8,2,null,"2–6."],
-["AZ","C","30A/30B","Portal","easy",31.9,-109.3,0,null,"Early rifle 0–3."],
-["AZ","C","22/23/24A","Payson","easy",33.9,-111.2,0,null,"Early rifle 0–2. Good OTC archery country."],
-["AZ","P","10","Seligman","premier",35.45,-113.0,20,null,"Max points; archery 10–15."],
-["AZ","P","3A/3C","Snowflake","premier",34.5,-110.3,20,null,"Max points."],
-["AZ","P","1","Springerville","premier",34.15,-109.3,15,null,"15–20."],
-["AZ","P","19A","Chino Valley","mid",34.85,-112.45,2,null,"Archery 2–5; rifle 8–12."],
-["AZ","P","5A/5B","Anderson Mesa","premier",34.9,-111.3,10,null,"About 10."],
-["AZ","P","13A/13B/15 archery","Fredonia","easy",36.3,-113.4,0,null,"Archery 0–5."],
-
-["UT","E","Beaver, East","Beaver","premier",38.3,-112.45,20,null,"Avg bull age 9.4. Rifle 20+."],
-["UT","E","Monroe","Richfield","premier",38.55,-112.05,20,null,"Avg age 8.7."],
-["UT","E","San Juan","Monticello","premier",37.8,-109.45,20,null,"Avg age 7.9."],
-["UT","E","Southwest Desert","Cedar City","premier",38.0,-113.5,15,null,"Archery mid-teens; rifle 20+."],
-["UT","E","Boulder","Escalante","premier",37.9,-111.6,10,null,"Archery 10–15."],
-["UT","E","Fillmore, Pahvant","Fillmore","premier",38.9,-112.2,15,null,"15–20."],
-["UT","E","Manti","Ephraim","mid",39.4,-111.4,5,null,"660 tags. Archery/ML 5–10."],
-["UT","E","Wasatch Mtns","Heber City","mid",40.3,-111.2,5,null,"Archery 5–10."],
-["UT","E","N & S Slope general","Vernal","otc",40.8,-110.3,null,null,"General archery elk is unlimited OTC from early July ($849)."],
-["UT","D","Henry Mtns","Hanksville","premier",38.0,-110.8,28,null,"Needed 28 pts in 2025."],
-["UT","D","Paunsaugunt","Tropic","premier",37.5,-112.2,26,null,"26–28 pts."],
-["UT","D","San Juan, Elk Ridge","Blanding","premier",37.7,-109.8,22,null,"22–27."],
-["UT","D","Fillmore, Oak Creek","Oak City","premier",39.3,-112.25,26,null,"Rifle 26."],
-["UT","D","Book Cliffs","Ouray","premier",39.6,-109.4,20,null,"20–24; random odds 1–2%."],
-["UT","D","Thousand Lakes","Loa","mid",38.4,-111.5,3,null,"Restricted weapon. 3–14; random odds 8–50%."],
-["UT","D","General (SW Desert)","Cedar City","easy",38.5,-113.2,0,null,"General archery 0–2 preference pts."],
-["UT","P","San Rafael N. A","Green River","premier",39.1,-110.6,20,null,""],
-["UT","P","West Desert, Riverbed","Delta","premier",39.8,-113.0,16,null,"Random odds 1.4%."],
-["UT","P","Book Cliffs, Bitter Cr.","Vernal","premier",39.8,-109.3,16,null,""],
-["UT","P","Diamond Mtn/Bonanza","Vernal","premier",40.4,-109.25,12,null,"Random odds 4.3%."],
-["UT","P","Box Elder, Promontory","Brigham City","premier",41.5,-112.5,9,null,"Easiest UT pronghorn by points."],
-["UT","P","Pine Valley","St. George","mid",37.4,-113.7,null,5,"Random-only tag, 4.8%."],
-
-["NV","E","221-223","Ely","premier",39.6,-114.8,null,1,"Late rifle bull ~1% NR odds."],
-["NV","E","231","Ely","premier",39.2,-114.6,null,1,"0.9% NR odds."],
-["NV","E","241-245","Pioche","premier",38.3,-114.4,null,1,"Under 1%."],
-["NV","E","071-072 Ruby Mtns","Elko","premier",40.5,-115.4,null,2,""],
-["NV","E","111-115","Ely","mid",39.15,-115.2,null,4,""],
-["NV","E","161-164","Austin","mid",38.9,-116.6,null,4,""],
-["NV","E","221-223 cow","Ely","easy",39.7,-114.7,null,40,"Antlerless; ML 67%, archery 40%."],
-["NV","D","231","Ely","premier",39.28,-114.5,null,4,""],
-["NV","D","241-242","Caliente","premier",38.0,-114.3,null,3,""],
-["NV","D","065","Fallon","premier",39.6,-117.9,null,1,"0.9% in 2025."],
-["NV","D","121","McGill","mid",39.9,-114.9,null,4,"Rifle 3.7%; archery 25%."],
-["NV","D","101-109","Wells","mid",40.8,-115.3,null,6,"3–10%."],
-["NV","D","203","Alamo","easy",37.6,-115.0,null,17,"Late rifle 17%; archery 17–29%."],
-["NV","P","011-015","Gerlach","premier",41.5,-119.4,10,null,"8–12 squared bonus pts."],
-["NV","P","031-034","Winnemucca","premier",41.5,-117.5,8,null,"6–10 pts."],
-["NV","P","041/042","Lovelock","mid",40.6,-118.4,4,null,"3–6 pts."],
-["NV","P","071-079","Wells","mid",41.0,-114.9,4,null,"3–6 pts."],
-["NV","P","151-156","Battle Mtn","mid",39.9,-117.0,4,null,"Rifle split into 2 seasons for 2026."],
-["NV","P","111-115/131-134","Ely","easy",38.95,-115.05,1,null,"Archery 0–3 pts."],
-
-["OR","E","Wenaha","Troy","premier",45.9,-117.6,10,null,"NR cap 5%; may get zero NR tags."],
-["OR","E","Sled Springs","Enterprise","premier",45.7,-117.2,10,null,""],
-["OR","E","Desolation/Ukiah","Ukiah","premier",45.0,-118.6,10,null,""],
-["OR","E","Mt Emily/Walla Walla","Elgin","mid",45.6,-118.0,4,null,""],
-["OR","E","Murderers Creek","John Day","mid",44.3,-119.2,4,null,""],
-["OR","E","Cascade rifle bull","Sisters","mid",44.2,-122.0,6,null,"5–12 pts."],
-["OR","E","Steens/Beulah/Silvies","Burns","easy",43.3,-118.6,1,null,"0–4 pts."],
-["OR","D","Steens Mtn","Frenchglen","premier",42.7,-118.6,10,null,"Units renamed in 2026; verify."],
-["OR","D","Hart Mtn/Beatys","Plush","premier",42.4,-119.7,10,null,""],
-["OR","D","Juniper/Whitehorse","Fields","premier",42.1,-118.3,10,null,""],
-["OR","D","Owyhee/Malheur R.","Jordan Valley","mid",43.0,-117.4,5,null,""],
-["OR","D","Wagontire/Silvies","Riley","mid",43.3,-119.8,4,null,""],
-["OR","P","468 Whitehorse","McDermitt","premier",42.15,-118.15,8,null,"3 NR tags."],
-["OR","P","471A Juniper","Fields","premier",42.3,-118.5,8,null,"1 NR tag."],
-["OR","P","470C Hart Mtn","Plush","premier",42.5,-119.75,5,null,"1 NR tag."],
-["OR","P","474A/B Warner","Lakeview","mid",42.35,-119.95,2,null,"1 NR tag each."],
-["OR","P","469A Steens","Frenchglen","mid",42.85,-118.75,2,null,"2 NR tags."],
-["OR","P","466A/467 Malheur/Owyhee","Juntura","easy",43.4,-117.8,1,null,"1–2 NR tags each."],
-["OR","P","476A Fort Rock","Christmas Valley","easy",43.2,-120.6,1,null,"1 NR tag."],
-
-["ID","E","44 bull","Fairfield","premier",43.55,-114.9,null,1,"Any weapon 1% (2026)."],
-["ID","E","54 archery bull","Oakley","premier",42.2,-114.3,null,0.4,"525 NR apps, 2 tags (2026)."],
-["ID","E","45 bull","Gooding","mid",43.15,-114.9,null,6,"Mostly private land."],
-["ID","E","54 antlerless","Twin Falls","mid",42.25,-114.2,null,20,""],
-["ID","E","66A/76 antlerless","Montpelier","easy",42.5,-111.3,null,100,"100% NR in 2026."],
-["ID","E","Panhandle zone","Coeur d'Alene","otc",47.7,-116.4,null,null,"General tag: Dec draw, leftovers OTC late March."],
-["ID","E","McCall / Weiser zones","McCall","otc",44.8,-116.3,null,null,"General tag. Recommended 2027 hunt."],
-["ID","D","40 archery","Murphy","premier",42.8,-116.4,null,9,"9% (2026)."],
-["ID","D","40/41/42 rifle","Grand View","premier",42.5,-116.55,null,10,"5–20%."],
-["ID","D","54 archery","Twin Falls","mid",42.15,-114.4,null,56,"59 NR tags."],
-["ID","D","39 general","Idaho City","otc",43.8,-115.8,null,null,"Largest NR general deer quota."],
-["ID","D","Clearwater/Salmon","Orofino","otc",45.5,-115.0,null,null,"General tag."],
-["ID","P","46","Bruneau","premier",42.6,-115.8,null,2,"5 tags, 275 apps."],
-["ID","P","40","Murphy","premier",42.9,-116.3,null,2,""],
-["ID","P","48/52","Carey","premier",43.2,-114.1,null,2,"0% in 2026, 4% in 2025."],
-["ID","P","63-1","Mud Lake","mid",43.6,-112.5,null,8,""],
-["ID","P","40/41/42 archery","Grand View","easy",42.4,-116.7,null,58,"58% (2026)."],
-
-["MT","E","410-20 Breaks","Winifred","premier",47.6,-109.2,null,0.5,"0 NR tags in 2025."],
-["MT","E","417-20 Breaks","Big Sandy","premier",47.8,-109.5,null,2,""],
-["MT","E","621-20","Malta","premier",47.95,-108.4,null,10,"2025 third-party figure; verify."],
-["MT","E","622-20","Zortman","premier",47.7,-107.9,null,4,""],
-["MT","E","700-20","Jordan","premier",47.3,-106.9,null,6,"19 tags, 316 apps (2025)."],
-["MT","E","270 brow-tined","Darby","mid",45.8,-114.1,null,5,""],
-["MT","E","General (e.g. 324 Gravelly)","Ennis","otc",44.9,-111.9,2,null,"Needs the general combo (preference pts). 2 pts ≈ 85–95%."],
-["MT","D","270-50","Darby","premier",45.88,-114.0,null,1,""],
-["MT","D","652-50","Glasgow","premier",47.9,-106.6,null,4,""],
-["MT","D","380-02 B","Townsend","mid",46.3,-111.8,null,5,""],
-["MT","D","Region 6/7 general","Miles City","otc",46.5,-105.5,2,null,"Deer combo; preference pts."],
-["MT","P","680/681","Broadus","premier",45.4,-105.4,null,30,""],
-["MT","P","700","Jordan","easy",47.2,-106.8,null,55,""],
-["MT","P","705/706","Terry","mid",46.6,-105.3,null,40,""],
-["MT","P","410/411","Big Sandy","easy",48.3,-110.2,null,45,""],
-["MT","P","420","Havre","mid",48.5,-109.7,null,35,""],
-["MT","P","650","Billings","mid",45.5,-108.0,null,40,""]
-];
+const U=[];   // (the early hand-entered unit list was retired: every unit now comes from the official draw reports)
 
 const STATE_INFO={
 WY:{sys:"Preference points: 75% of NR tags by points, 25% random. Points come only from the point-only purchase (Jul 1 – early Nov); applying and losing earns none. Regular and special draws (special costs more but needs fewer points).",nr:"16% of limited elk tags; NR general elk by region (E, S, W)",lic:"Included in tag price",app:"$15 / species (in price)",pt:"2026: elk $52, deer $41, antelope $31 · $75 each from Jan 1, 2027",tags:"Elk $707 (special $1,965) · Deer $389 (special $1,215) · Antelope $341 (special $1,215)",pay:"Full fee up front; refunded if not drawn",date:"Elk ~Feb 1; deer & antelope ~Jun 1 (2027 est.)",otc:"No OTC elk, deer or antelope. Leftover draw late June, then first-come leftovers. Nonresidents need a guide in designated wilderness.",url:"https://wgfd.wyo.gov/media/31721/download"},
@@ -767,6 +568,8 @@ function utGeneralElk(f,L){
   f._utFill=!covered;return f._utFill;
 }
 function entriesFor(f){return f._e.filter(i=>U[i][1]===sp&&tierOn.has(U[i][4]))}
+// boundary weight follows zoom: fine lines when the whole West is on screen, bold once you're in a state
+const LWB=z=>z<=5?0:z<=6?1:2, LW=()=>[0.7,1.1,1.8][LWB(map.getZoom())];
 function styleFor(f,L){
   const es=entriesFor(f);
   const line=base==="sat"?"#ffffff":"#0b0d0c";
@@ -780,12 +583,12 @@ function styleFor(f,L){
     const c=metricColor(v);
     if(v==="P") return {color:line,weight:.6,opacity:.45,dashArray:null,fill:true,fillColor:c,fillOpacity:.25};
     if(L.zone) return {color:isSel?css("--accent"):c,weight:isSel?3:2.5,opacity:.95,dashArray:"7 5",fill:true,fillColor:c,fillOpacity:.14};
-    return {color:isSel?css("--accent"):line,weight:isSel?3.5:1.8,opacity:1,dashArray:null,fill:true,fillColor:c,fillOpacity:base==="sat"?.6:.5};
+    return {color:isSel?css("--accent"):line,weight:isSel?3.5:LW(),opacity:1,dashArray:null,fill:true,fillColor:c,fillOpacity:base==="sat"?.6:.5};
   }
   if(!es.length) return {color:line,weight:1.4,opacity:.8,fill:true,fillOpacity:0.01};
   const u=U[es[0]];
   if(L.zone) return {color:isSel?css("--accent"):colorHex(u),weight:isSel?3:2.5,opacity:.95,dashArray:"7 5",fill:true,fillColor:colorHex(u),fillOpacity:.14};
-  return {color:isSel?css("--accent"):line,weight:isSel?3.5:1.8,opacity:1,fill:true,fillColor:colorHex(u),fillOpacity:base==="sat"?.55:.45};
+  return {color:isSel?css("--accent"):line,weight:isSel?3.5:LW(),opacity:1,fill:true,fillColor:colorHex(u),fillOpacity:base==="sat"?.55:.45};
 }
 function chance(u){
   const [st,s,,,tier,,,need,odds]=u;
@@ -826,7 +629,6 @@ const EITHER=/\beither\b|either[- ]sex|\bany (elk|deer|antelope|pronghorn|whitet
 function bagOf(h){if(h.bag)return h.bag;
   const e=h.sex==="either"||/either[- ]sex|antlerless or antlered|antlered or antlerless/i.test(h.label||"")||(h.sex!=="male"&&h.sex!=="female"&&EITHER.test(h.label||""));
   if(e)return "either";if(h.sex==="female"||(h.sex!=="male"&&ANTLERLESS.test(h.label||"")))return "antlerless";return h.sex==="male"?"antlered":"unknown"}
-const isEither=h=>bagOf(h)==="either";
 const isAntlerless=h=>bagOf(h)==="antlerless";
 // a mature male is legal on this tag, so the unit's trophy rating applies to it
 const trophyOk=h=>{const b=bagOf(h);return b==="antlered"||b==="either"};
@@ -878,7 +680,6 @@ function huntPts(st,h){
   return b.min_pts??null;
 }
 // nonresidents had a real shot in the latest year?
-function nrOpen(h){const ys=Object.keys(h.years).filter(y=>h.years[y].NR).sort().slice(-3);return ys.some(y=>{const b=h.years[y].NR;return (b.tags>0)||(b.drawn>0)||(b.by_pts||[]).some(r=>r[2]>0)})}
 // ---------- color-by metrics ----------
 const pctf=v=>pct(v);
 const METRICS={
@@ -895,8 +696,7 @@ const METRICS={
   appchg:{label:"Change in applicants vs prior year",group:"Demand",good:"low",fmt:v=>(v>=0?"+":"")+Math.round(v*100)+"%",fixed:[-99,-.1,0,.1,.25,.5],draw:true,noYear:true},
   nhunts:{label:"Number of draw hunts",group:"Demand",good:"high",fmt:v=>n0(v),draw:true,agg:"sum",noYear:true},
   trophy:{label:"Trophy potential (1–5)",group:"Quality",good:"high",fmt:v=>v+"/5",fixed:[1,2,3,4,5],trophy:true},
-  tier:{label:"Planner rating (hand-picked units)",group:"Planner",legacy:true},
-  chance:{label:"Planner draw chance (hand-picked units)",group:"Planner",legacy:true}
+
 };
 const CM={metric:"pts",res:"NR",year:"latest",agg:"best",scale:"fixed",flip:false};
 const PAL=["#2f8a4a","#8bbf3f","#e4c228","#e08a1e","#c8452c","#7a2a6e"];       // good -> bad
@@ -1035,7 +835,6 @@ const RAMP={
   odds:[[0,"#7a2a6e","<2%"],[.02,"#c8452c","2–10%"],[.10,"#e08a1e","10–25%"],[.25,"#e4c228","25–50%"],[.50,"#8bbf3f","50–75%"],[.75,"#2f8a4a","75%+"]],
   trophy:[[1,"#e8e1c8","1 · opportunity"],[2,"#e9c46a","2"],[3,"#e08a1e","3 · solid"],[4,"#c8452c","4"],[5,"#6e1b47","5 · top tier"]]
 };
-function rampColor(mode,v){if(v==="R")return "#4f8fd0";const r=RAMP[mode];let c=r[0][1];for(const [t,col] of r){if(v>=t)c=col}return c}
 const pct=x=>x==null?"–":x===0?"0%":x>=.995?"100%":x<.001&&x>0?"<0.1%":(x*100).toFixed(x<.1?1:0)+"%";
 const n0=x=>x==null?"–":Number(x).toLocaleString();
 
@@ -1185,6 +984,7 @@ function renderUnitLabels(){
     window.L.marker([c.y,c.x],{icon:window.L.divIcon({className:"ulabel"+(c.sel?" sel":""),html:`<span>${escH(c.text)}</span>`,iconSize:[0,0]}),interactive:false,keyboard:false}).addTo(unitLabels)}
 }
 map.on("zoomend moveend",renderUnitLabels);
+{let lwb=LWB(map.getZoom());map.on("zoomend",()=>{const b=LWB(map.getZoom());if(b!==lwb){lwb=b;for(const id in POLY){const g=POLY[id];if(map.hasLayer(g))g.setStyle(f=>styleFor(f,g._cfg))}}})}
 function restyle(){
   computeBreaks();
   for(const id in POLY){const g=POLY[id];const on=g._cfg.sp.includes(sp);if(on&&!map.hasLayer(g))g.addTo(map);if(!on&&map.hasLayer(g))map.removeLayer(g);if(on)g.setStyle(f=>styleFor(f,g._cfg))}
@@ -1195,7 +995,7 @@ function render(){restyle();renderList()}
 
 // ---------- UI ----------
 
-document.getElementById("hunt-sel").addEventListener("change",e=>{const [k,sx]=e.target.value.split("|");sp=k;sexF=sx;syncTrophyOptions();sel=null;selF=null;selHunt=null;document.getElementById("sheet").innerHTML="";render();if(FILTER.on)applyFilter(false)});
+document.getElementById("hunt-sel").addEventListener("change",e=>{const [k,sx]=e.target.value.split("|");sp=k;sexF=sx;loadFor(sp);syncTrophyOptions();sel=null;selF=null;selHunt=null;document.getElementById("sheet").innerHTML="";render();if(FILTER.on)applyFilter(false)});
 document.getElementById("inc-private").addEventListener("change",e=>{incPrivate=e.target.checked;render();if(FILTER.on)applyFilter(false);if(selF&&lastShown)showFeature(...lastShown)});
 document.getElementById("inc-either").addEventListener("change",e=>{incEither=e.target.checked;render();if(FILTER.on)applyFilter(false);if(selF&&lastShown)showFeature(...lastShown)});
 
@@ -1332,9 +1132,10 @@ function huntsSheet(f,Lc){
   if(!d)return trophy?`<div class="sheet">${trophy}<p class="note">${SN[Lc.st]} draw results are still being added.</p></div>`:"";
   if(!hs.length)return `<div class="sheet"><h3>${SN[Lc.st]} · ${f._id} draw results</h3>${trophy}<p class="note">No ${sexF==="antlered"?(sp==="E"?"bull ":"buck "):sexF==="antlerless"?(sp==="E"?"cow ":"doe "):sexF==="either"?"either-sex ":""}${wpn==="any"?"":WPN[wpn].toLowerCase()+" "}${SPECIES[sp].toLowerCase()} draw hunts found for this unit in ${SN[Lc.st]}'s reports.</p></div>`;
   const selH=selHunt&&selHunt.st===Lc.st?DRAW[Lc.st].hunts[selHunt.hi]:null;
-  const order=h=>(h===selH?-1e6:0)+(isAntlerless(h)?1000:0)+(()=>{const y=Odds.latestYear(h,"NR");return y&&h.years[y].NR.min_pts!=null?h.years[y].NR.min_pts:99})();
+  // your best odds first (antlerless after antlered); the hunt you jumped to stays on top
+  const ord=new Map(hs.map(h=>[h,(h===selH?-1e6:0)+(isAntlerless(h)?1000:0)-(oddsVal(huntOdds(Lc.st,h))||0)*100]));const order=h=>ord.get(h);
   return `<div class="sheet"><h3>${SN[Lc.st]} · ${f._id} · ${SPECIES[sp]} draw results</h3>${trophy}
-  <p class="note">${hs.length} hunt${hs.length>1?"s":""}. ${sysOf(Lc.st)==="random"?`${SN[Lc.st]} has no points; odds are`:`Odds use your ${SN[Lc.st]} ${sp==="C"?"deer":SPECIES[sp].toLowerCase()} points from My Points and`} ${({pref:"a straight preference-point draw",pref75:"75% by points, 25% random",bonus:"bonus points (points + 1 chances)",bonus_sq:"squared bonus points",bonus50:"half to top points, half weighted random",az:"20% to top points, rest weighted random",random:"a pure random draw"})[sysOf(Lc.st)]||"the state's draw rules"}. Next-year odds replay the last three draws with you in them${sysOf(Lc.st)==="random"?"":", allowing for point creep"}.</p>
+  <p class="note">${hs.length} hunt${hs.length>1?"s":""}. ${sysOf(Lc.st)==="random"?`${SN[Lc.st]} has no points; odds are`:`Odds use your ${SN[Lc.st]} ${sp==="C"?"deer":SPECIES[sp].toLowerCase()} points from My Points and`} ${({pref:Lc.st==="CO"?"a preference-point draw (hunts that take 10+ points give up to 20% randomly to 5+ point holders; from 2028 every hunt splits 50/50)":"a straight preference-point draw",pref75:"75% by points, 25% random",bonus:"bonus points (points + 1 chances)",bonus_sq:"squared bonus points",bonus50:"half to top points, half weighted random",az:"20% to top points, rest weighted random",random:"a pure random draw"})[sysOf(Lc.st)]||"the state's draw rules"}. Next-year odds replay the last three draws with you in them${sysOf(Lc.st)==="random"?"":", allowing for point creep"}.</p>
   ${hs.slice().sort((a,b)=>order(a)-order(b)).map(h=>huntCard(Lc.st,h)).join("")}</div>`;
 }
 function showFeature(f,Lc,lyr,keepHunt){
@@ -1413,7 +1214,9 @@ window.matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",re
 
 renderLegend();renderStatus();renderDots();renderList();buildStates();buildCosts();buildDates();buildPts();show(location.hash.slice(1));
 syncTrophyOptions();
-loadData().then(()=>LAYERS.forEach(loadLayer));
+// boundaries for the species on screen first; the rest a few seconds later (or at once when you switch species)
+const loadFor=s=>LAYERS.filter(L=>L.sp.includes(s)&&!LS[L.id]).forEach(loadLayer);
+loadData().then(()=>{loadFor(sp);setTimeout(()=>LAYERS.filter(L=>!LS[L.id]).forEach(loadLayer),6000)});
 if("serviceWorker" in navigator&&location.protocol==="https:"){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}
 
 </script>

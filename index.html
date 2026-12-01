@@ -624,6 +624,8 @@ async function loadData(){
   await Promise.all(DSTATES.map(async st=>{try{const r=await fetch(`data/draw/${st}.json`,{cache:"no-cache"});if(r.ok){DRAW[st]=await r.json();DLS[st]="ok"}else DLS[st]="none"}catch(e){DLS[st]="none"}}));
   try{const r=await fetch("data/trophy.json",{cache:"no-cache"});if(r.ok)TROPHY=await r.json()}catch(e){}
   try{const r=await fetch("data/trophy_est.json",{cache:"no-cache"});if(r.ok)TROPHY_EST=await r.json()}catch(e){}
+  try{const r=await fetch("data/access.json",{cache:"no-cache"});if(r.ok)ACCESS=await r.json()}catch(e){}
+  await Promise.all(DSTATES.map(async st=>{try{const r=await fetch(`data/harvest/${st}.json`,{cache:"no-cache"});if(r.ok)HARV[st]=await r.json()}catch(e){}}));
   CUR={};for(const st in DRAW){for(const h of DRAW[st].hunts||[]){h._st=st;const ys=Object.keys(h.years||{});if(!ys.length)continue;const y=ys.sort().pop();const k=st+h.species;if(!CUR[k]||y>CUR[k])CUR[k]=y}}
   try{const by={};for(const st in DRAW)by[st]=DRAW[st].hunts||[];Odds.setCreepPriors(Odds.creepPriors(by))}catch(e){}
   renderDStatus();
@@ -1085,6 +1087,21 @@ function pick(i,zoom){sel=i;selF=null;restyle();renderList();
 let lastShown=null;
 const WPN={any:"Any legal weapon",rifle:"Rifle",archery:"Archery",muzzleloader:"Muzzleloader",other:"Other"};
 function blkCells(b){return b?`<td>${n0(b.apps)}</td><td>${n0(b.tags)}</td><td>${n0(b.drawn)}</td><td>${b.apps&&(b.drawn??b.tags)!=null?pct(Math.min(1,(b.drawn??b.tags)/b.apps)):"–"}</td><td>${Odds.ptsNeeded(b)??"–"}</td>`:`<td colspan="5">–</td>`}
+// ---------- land access and harvest success (optional data; everything works without it) ----------
+let ACCESS=null;const HARV={};
+const ACC_LAYERS={CO:{E:["CO"],D:["CO"],P:["CO"]},NM:{E:["NM"],D:["NM"],C:["NM"],P:["NM"]},AZ:{E:["AZ"],D:["AZ"],C:["AZ"],P:["AZ"]},UT:{E:["UT"],D:["UT"],P:["UT"]},NV:{E:["NV"],D:["NV"],P:["NV"]},
+  OR:{E:["OR"],D:["ORD","OR"],P:["OR"]},ID:{E:["ID","IDZ"],D:["ID"],P:["ID"]},MT:{E:["MT"],D:["MT"],P:["MTP"]},WY:{E:["WY","WYER"],D:["WYD","WYDR"],P:["WYP"]}};
+function accessUnit(st,spc,u){const L=ACCESS&&ACCESS.layers;if(!L)return null;const n=normId(u);
+  for(const id of ((ACC_LAYERS[st]||{})[spc]||[])){const m=L[id];if(!m)continue;if(m[u])return m[u];for(const k in m)if(normId(k)===n||k.toLowerCase()===String(u).toLowerCase())return m[k]}return null}
+// a hunt's access = middle unit's public share (lower median), largest wilderness share noted
+function accessFor(st,h){const a=(h.units||[]).map(u=>accessUnit(st,h.species,String(u))).filter(Boolean);if(!a.length)return null;
+  a.sort((x,y)=>x.pub-y.pub);return {pub:a[Math.floor((a.length-1)/2)].pub,wild:Math.max(...a.map(x=>x.wild||0)),n:a.length}}
+function harvestFor(st,h){const H=HARV[st];if(!H)return null;const d=(H.by_hunt||{})[h.id];if(d&&d.success!=null)return d;
+  const U=H.by_unit||{};let hu=0,ha=0,y=null,n=0;
+  for(const u of h.units||[])for(const w of [h.weapon,"any"]){const r=U[`${h.species}|${w}|${u}`];if(r&&r.hunters>0){hu+=r.hunters;ha+=r.harvest||0;y=r.y;n++;break}}
+  return n?{y,hunters:hu,harvest:ha,success:Math.min(1,ha/hu),area:true}:null}
+window.accessFor=accessFor;window.harvestFor=harvestFor;
+const pc=v=>Math.round(v*100)+"%";
 // ---------- season dates ----------
 // Next season's dates: official if the source already covers that year, else last known dates moved forward.
 // Dates on the 1st/15th or a month's last day are treated as fixed calendar dates; others keep their weekday
@@ -1118,6 +1135,7 @@ function huntCard(st,h){
   const bpRows=bp.map(([p,a,d])=>`<tr class="${p===mp?"me":""}"><td>${p}</td><td>${n0(a)}</td><td>${n0(d)}</td><td>${pct(a?d/a:0)}</td></tr>`).join("");
   return `<div class="hunt"><div class="hh"><b>${h.label||h.id}</b><span class="code">${h.id} · ${bagLabel(h)} · ${WPN[h.weapon]||h.weapon||""}${h.kind&&h.kind!=="limited"?" · "+h.kind:""}</span></div>
   ${(()=>{const sn=seasonFor(h);return sn?`<p class="season"><b>${sn.year} season:</b> ${escH(sn.text)}<span class="note"> · ${escH(sn.src)}. ${CYCLE} dates aren't out yet; expect similar dates.</span></p>`:`<p class="season note">Season dates not found for this hunt; see the state's regulations.</p>`})()}
+  ${(()=>{const hv=harvestFor(st,h);return hv?`<p class="season"><b>Hunter success ${hv.y||""}:</b> ${pc(hv.success)}${hv.hunters?` (${hv.harvest??Math.round(hv.success*hv.hunters)} of ${hv.hunters} hunters)`:""}${hv.days?` · ${(+hv.days).toFixed(1)} days per hunter`:""}${hv.area?`<span class="note"> · all ${WPN[h.weapon]?WPN[h.weapon].toLowerCase()+" ":""}hunters in the unit, not just this tag</span>`:""}</p>`:""})()}
   ${h.bag_text?`<p class="note"><b>Bag limit:</b> ${escH(h.bag_text)}</p>`:""}
   ${bagOf(h)==="spike"?`<p class="warn">${bagLabel(h)}: no mature ${MALE[h.species]}s. The unit's trophy rating doesn't apply.</p>`:bagOf(h)==="unknown"?`<p class="warn">Bag limit not confirmed from official sources; check the regulations before applying.</p>`:""}
   ${y&&y!==Object.keys(h.years).sort().pop()?`<p class="warn">No nonresident results since ${y}: nonresidents may not get tags here now.</p>`:""}
@@ -1145,12 +1163,14 @@ function huntsSheet(f,Lc){
   const hs=huntsOf(f,Lc.st);const d=DRAW[Lc.st];const tr=trophyOf(Lc.st,sp,f._id);
   const trophy=tr?`<p class="trophyline"><b>Trophy ${tr.est?"~":""}${tr.s}/5${tr.est?" (estimated)":tr.basis==="region"?" (area-level)":tr.rep?" (reputation, sizes not verified)":""}: mature ${TROPHY_ANIMAL[sp]} typically ${trophyInches(sp,tr.s)}</b> (gross B&amp;C). ${escH(tr.why||"")}${tr.conf==="low"?" Thin evidence.":""}${tr.src?` <a href="${tr.src}" target="_blank" rel="noopener">source</a>`:""}</p>`
     :`<p class="trophyline note"><b>Trophy: not rated for this unit yet.</b> No researched rating, and draw demand doesn't predict trophy quality well enough in ${SN[Lc.st]} to estimate one.</p>`;
+  const ac=ACCESS&&ACCESS.layers&&ACCESS.layers[Lc.id]?(ACCESS.layers[Lc.id][f._id]||null):null;
+  const access=ac?`<p class="trophyline"><b>Public land ${pc(ac.pub)}</b>${ac.pub<.25?" (mostly private: access is the hard part)":""}${ac.wild>=.05?` · ${pc(ac.wild)} designated wilderness${Lc.st==="WY"&&ac.wild>=.15?" (in Wyoming, nonresidents need a guide or resident companion to hunt wilderness)":""}`:""}</p>`:"";
   if(!d)return trophy?`<div class="sheet">${trophy}<p class="note">${SN[Lc.st]} draw results are still being added.</p></div>`:"";
   if(!hs.length)return `<div class="sheet"><h3>${SN[Lc.st]} · ${f._id} draw results</h3>${trophy}<p class="note">No ${sexF==="antlered"?(sp==="E"?"bull ":"buck "):sexF==="antlerless"?(sp==="E"?"cow ":"doe "):sexF==="either"?"either-sex ":""}${wpn==="any"?"":WPN[wpn].toLowerCase()+" "}${SPECIES[sp].toLowerCase()} draw hunts found for this unit in ${SN[Lc.st]}'s reports.</p></div>`;
   const selH=selHunt&&selHunt.st===Lc.st?DRAW[Lc.st].hunts[selHunt.hi]:null;
   // your best odds first (antlerless after antlered); the hunt you jumped to stays on top
   const ord=new Map(hs.map(h=>[h,(h===selH?-1e6:0)+(isAntlerless(h)?1000:0)-(oddsVal(huntOdds(Lc.st,h))||0)*100]));const order=h=>ord.get(h);
-  return `<div class="sheet"><h3>${SN[Lc.st]} · ${f._id} · ${SPECIES[sp]} draw results</h3>${trophy}
+  return `<div class="sheet"><h3>${SN[Lc.st]} · ${f._id} · ${SPECIES[sp]} draw results</h3>${trophy}${access}
   <p class="note">${hs.length} hunt${hs.length>1?"s":""}. ${sysOf(Lc.st)==="random"?`${SN[Lc.st]} has no points; odds are`:`Odds use your ${SN[Lc.st]} ${sp==="C"?"deer":SPECIES[sp].toLowerCase()} points from My Points and`} ${({pref:Lc.st==="CO"?"a preference-point draw (hunts that take 10+ points give up to 20% randomly to 5+ point holders; from 2028 every hunt splits 50/50)":"a straight preference-point draw",pref75:"75% by points, 25% random",bonus:"bonus points (points + 1 chances)",bonus_sq:"squared bonus points",bonus50:"half to top points, half weighted random",az:"20% to top points, rest weighted random",random:"a pure random draw"})[sysOf(Lc.st)]||"the state's draw rules"}. Next-year odds replay the last three draws with you in them${sysOf(Lc.st)==="random"?"":", allowing for point creep"}.</p>
   ${hs.slice().sort((a,b)=>order(a)-order(b)).map(h=>huntCard(Lc.st,h)).join("")}</div>`;
 }

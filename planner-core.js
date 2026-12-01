@@ -83,6 +83,9 @@
         if (RESTRICTED.test(txt) || RESTRICTED.test(h.kind || "") || /^[DEA]-[MFE]-\d{3}-K\d/.test(h.id)) continue;
         if (!G.priv && (PRIVATE.test(txt) || /^[DEA]-[MFE]-\d{3}-(P\d|W\d|J)/.test(h.id))) continue;
         if (!wOk(h.weapon)) continue;
+        // land access (when the data is loaded): skip hunts whose middle unit is below your public-land floor
+        const acc = ctx.access ? ctx.access(st, h) : null;
+        if (acc && G.minPublic && acc.pub < G.minPublic) continue;
         // a hunt covering several units takes their middle rating (lower median), not the best unit's
         const rs = [];
         for (const u of h.units || []) {
@@ -102,7 +105,8 @@
         if (q != null && bag === "either" && h.weapon !== "archery" && (h.species === "E" || h.species === "D")) q = Math.max(1, q - 1);
         if (general && q != null) q = Math.min(q, 2);
         const sys = st === "MT" && general ? "mtcombo" : (st === "UT" && general) ? "pref" : SYS[st];
-        const c = { st, h, sp: h.species, sys, q: q == null ? 2 : q, rated: q != null && !est, est, general,
+        const hv = ctx.harvest ? ctx.harvest(st, h) : null;
+        const c = { acc, succ: hv ? hv.success : null, st, h, sp: h.species, sys, q: q == null ? 2 : q, rated: q != null && !est, est, general,
           g: grpOf(st, h.species, (st === "MT" || st === "UT") && general), cost: tagCost(ctx, st, h),
           slope: Odds.isPref(sys) ? Odds.slopeFor(sys, h, "NR") : 0 };
         if (st === "CO") c.p2 = coSecond(h, last);

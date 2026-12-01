@@ -35,7 +35,7 @@
       { sp: { P: 1 }, every: 3, optional: true }
     ],
     weapons: { archery: true, rifle: true, muzzleloader: false },
-    conf: 0.9, quality: 0.5, rest: 2, states: ALL_ST.slice(), always: ["NM"], years: 6, priv: false, otc: true, budget: 0, party: 1, huntDays: 5
+    conf: 0.9, quality: 0.5, rest: 2, states: ALL_ST.slice(), always: ["NM"], years: 6, priv: false, otc: true, budget: 0, party: 1, huntDays: 5, minPublic: 0.25
   };
   const clone = o => JSON.parse(JSON.stringify(o));
   let S = load();
@@ -92,6 +92,7 @@
         <label>Strategy<select name="quality">${QUAL.map(([v, l]) => opt(v, l, S.quality)).join("")}</select></label>
         <label>Applying as<select name="party">${[[1, "Just me"], [2, "Party of 2"], [3, "Party of 3"], [4, "Party of 4"]].map(([v, l]) => opt(v, l, S.party || 1)).join("")}</select></label>
         <label>Days I want for each hunt<select name="huntDays">${[3, 5, 7, 10].map(n => opt(n, n + " days", S.huntDays || 5)).join("")}</select></label>
+        <label>Public land at least<select name="minPublic">${[[0, "Any"], [0.25, "25% of the unit"], [0.5, "50%"], [0.75, "75%"]].map(([v, l]) => opt(v, l, S.minPublic == null ? 0.25 : S.minPublic)).join("")}</select></label>
         <label>After hunting a state, rest it<select name="rest">${[[0, "No rest (repeat OK)"], [1, "1 year"], [2, "2 years"]].map(([v, l]) => opt(v, l, S.rest == null ? 2 : S.rest)).join("")}</select></label>
         <label>Years to plan<select name="years">${[3, 4, 5, 6, 8, 10].map(n => opt(n, n, S.years)).join("")}</select></label>
         <label>Budget per year (optional)<input name="budget" type="number" min="0" step="100" inputmode="numeric" value="${S.budget || ""}" placeholder="no limit"></label>
@@ -113,7 +114,7 @@
       if (sp.C && q(`s${i}cs`) && q(`s${i}cs`).checked) sp.C = 0.5; else if (sp.C && !q(`s${i}cs`)) sp.C = 0.5;
       return { sp: Object.keys(sp).length ? sp : s.sp, every: +q(`s${i}ev`).value, optional: q(`s${i}op`).checked };
     });
-    S.conf = +q("conf").value; S.quality = +q("quality").value; S.rest = +q("rest").value; S.party = +q("party").value; S.huntDays = +q("huntDays").value; S.years = +q("years").value; S.budget = Math.max(0, +q("budget").value || 0);
+    S.conf = +q("conf").value; S.quality = +q("quality").value; S.rest = +q("rest").value; S.party = +q("party").value; S.minPublic = +q("minPublic").value; S.huntDays = +q("huntDays").value; S.years = +q("years").value; S.budget = Math.max(0, +q("budget").value || 0);
     S.weapons = { archery: false, rifle: false, muzzleloader: false };
     f.querySelectorAll('[name="wpn"]:checked').forEach(x => { S.weapons[x.value] = true; });
     if (!S.weapons.archery && !S.weapons.rifle && !S.weapons.muzzleloader) S.weapons.rifle = true;
@@ -138,7 +139,8 @@
     setTimeout(() => {
       try {
         if (!window.__creepSet) { const by = {}; for (const st in DRAW) by[st] = DRAW[st].hunts || []; Odds.setCreepPriors(Odds.creepPriors(by)); window.__creepSet = true; }
-        RES = Planner.run({ DRAW, TROPHY: TROPHY && TROPHY.units, TROPHY_EST: typeof TROPHY_EST !== "undefined" && TROPHY_EST ? TROPHY_EST.units : null, Odds, PRICES, OTC, pts, Y0: startYear() }, S);
+        RES = Planner.run({ DRAW, TROPHY: TROPHY && TROPHY.units, TROPHY_EST: typeof TROPHY_EST !== "undefined" && TROPHY_EST ? TROPHY_EST.units : null, Odds, PRICES, OTC, pts, Y0: startYear(),
+          access: window.accessFor, harvest: window.harvestFor }, S);
         RES.pts = pts; RES_KEY = key; window.__planMs = RES.ms;
       } catch (e) { RES = { error: String(e && e.stack || e) }; RES_KEY = ""; }
       BUSY = false; cb();
@@ -168,6 +170,7 @@
       ${a.choices ? `<div class="pm"><b>Choices:</b> ${a.choices.map((x, i) => `${i + 1}. ${esc(x.c.h.label || x.c.h.id)} (${P100(x.p)}, trophy ${tro(x.c)})`).join(" · ")}. The odds shown are for drawing any of the three.</div>` : ""}
       ${a.combo ? `<div class="pm"><b>Montana:</b> ${c.general ? "" : `apply for the ${a.sp === "E" ? "Big Game (elk)" : "Deer"} Combo with this permit (the permit only counts if the combo draws). `}${a.combo.buy ? `Buy a preference point with the application: you'll draw the combo with ${a.combo.drawWith} point${a.combo.drawWith === 1 ? "" : "s"}` : a.combo.have >= 3 ? "You're at the 3-point maximum: no point to buy" : "Don't buy a point this time: with 0 points you're in the random 25% pool"} (combo odds ${P100(a.combo.p)}).</div>` : ""}
       <div class="pm">${a.kind === "burn" || a.kind === "early" ? `Uses ${pts} pt${pts === 1 ? "" : "s"} · ` : POINT_ST(a.st) && a.kind !== "second" ? `${pts} pts · ` : a.kind === "second" ? `Point ${pts}→${pts + 1} and hunt · ` : ""}Trophy ${a.choices ? "by choice, above" : c.rated ? c.q + "/5" + inch : c.est ? "~" + c.q + "/5 (est.)" : "not rated"} · tag ~${money(a.cost)}${lowDemand}</div>
+      ${c.acc || c.succ != null ? `<div class="pm">${c.acc ? `Public land ${Math.round(c.acc.pub * 100)}%${c.acc.wild >= 0.15 && a.st === "WY" ? ` · ${Math.round(c.acc.wild * 100)}% wilderness (guide needed there)` : ""}` : ""}${c.acc && c.succ != null ? " · " : ""}${c.succ != null ? `hunter success ${Math.round(c.succ * 100)}%` : ""}</div>` : ""}
       <button type="button" class="maplink" data-st="${a.st}" data-hid="${esc(h.id)}">Show on map</button>
     </div>`;
   }

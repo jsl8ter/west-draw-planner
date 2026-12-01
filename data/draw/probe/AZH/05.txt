@@ -1,0 +1,2 @@
+URL: https://www.azgfd.com/wp-json/wp/v2/media?search=hunt+arizona&per_page=50
+ERROR: HTTP Error 403: Forbidden

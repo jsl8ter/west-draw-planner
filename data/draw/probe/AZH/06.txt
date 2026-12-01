@@ -1,0 +1,2 @@
+URL: https://www.azgfd.com/wp-json/wp/v2/media?search=harvest&per_page=100
+ERROR: HTTP Error 403: Forbidden

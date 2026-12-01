@@ -1,0 +1,2 @@
+URL: https://www.azgfd.com/hunting/hunt-draw-and-licenses/harvest-reporting/
+ERROR: HTTP Error 403: Forbidden

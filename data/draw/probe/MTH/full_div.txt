@@ -1,0 +1,206 @@
+URL https://myfwp.mt.gov/fwpPub/harvestReportsDiv
+FINAL https://myfwp.mt.gov/fwpPub/harvestReportsDiv
+TYPE text/html;charset=UTF-8
+BYTES 6930
+RAW HTML:
+
+
+
+
+<style>
+    #speciesCd.form-control {
+        height: 50px !important;
+        min-height: 50px !important;
+        font-size: 1.1rem !important;
+        line-height: 44px !important;
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+    }
+
+    select.form-control {
+        height: 50px !important;
+        min-height: 50x !important;
+        font-size: 1.1rem !important;
+        line-height: 44px !important;
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+    }
+    .col-form-label {
+        padding-top: 12px !important;
+    }
+</style>
+
+<div class="row">
+	<div class="col-12">
+		<div class="card panel-fwp">
+			<div class="card-header">
+				<h2 class="card-title" aria-level="1">Harvest Estimates Search</h2>
+			</div>
+			<div class="card-body">
+				<form id="harvestEstimatesSearchForm" name="harvestEstimatesSearchForm" action="/fwpPub/harvestReportsDiv.action" method="post">
+					<div class="row">
+					    <input type="hidden" name="reportNm" value="" id="reportNm"/>
+						<div class="form-group col-lg-3">
+								<label for="speciesCd" class="col-form-label">Species:&nbsp;&nbsp;</label>
+								<select name="speciesCd" id="speciesCd" class="form-control" title="Select Species" onchange="handleSelectSpecies();">
+    <option value=""
+    > - Select a Species -</option>
+    <option value="MO">Moose</option>
+    <option value="BS">Sheep</option>
+    <option value="MG">Mountain Goat</option>
+    <option value="DE">Deer</option>
+    <option value="EL">Elk</option>
+    <option value="PA">Antelope</option>
+
+
+</select>
+
+
+						</div>
+						<div class="form-group col-lg-3">
+							<label for="licYearStart" class="col-form-label">Start Year:</label>
+						    
+					        <select name="licYearStart" id="licYearStart" class="form-control">
+<option value=""></option>
+</select>
+<script type='text/javascript'>
+jQuery(document).ready(function () {
+	var options_licYearStart = {};
+	options_licYearStart.datatype = "json";
+	options_licYearStart.type = 'select';
+	options_licYearStart.list = "licYearStartList";
+	options_licYearStart.listkey = "itemVal";
+	options_licYearStart.listvalue = "itemLabel";
+	options_licYearStart.jqueryaction = "select";
+	options_licYearStart.id = "licYearStart";
+	options_licYearStart.name = "licYearStart";
+	options_licYearStart.onsuc = "licYearStartDone";
+	options_licYearStart.oncha = "licYearStartChange";
+	options_licYearStart.href = "/fwpPub/portalJsonData/licYearStartSelectList.action";
+	options_licYearStart.formids = "harvestEstimatesSearchForm";
+	options_licYearStart.reloadtopics = "reloadLicYearStart";
+	options_licYearStart.deferredloading = true;
+  
+
+jQuery.struts2_jquery.bind(jQuery('#licYearStart'),options_licYearStart);
+
+ });
+</script>
+  
+						</div>
+						<div class="form-group col-lg-3">
+							<label for="licYearEnd" class="col-form-label">End Year:&nbsp;&nbsp;</label>
+							
+					        <select name="licYearEnd" id="licYearEnd" class="form-control">
+<option value=""></option>
+</select>
+<script type='text/javascript'>
+jQuery(document).ready(function () {
+	var options_licYearEnd = {};
+	options_licYearEnd.datatype = "json";
+	options_licYearEnd.type = 'select';
+	options_licYearEnd.list = "licYearEndList";
+	options_licYearEnd.listkey = "itemVal";
+	options_licYearEnd.listvalue = "itemLabel";
+	options_licYearEnd.jqueryaction = "select";
+	options_licYearEnd.id = "licYearEnd";
+	options_licYearEnd.name = "licYearEnd";
+	options_licYearEnd.onsuc = "licYearEndDone";
+	options_licYearEnd.oncha = "licYearEndChange";
+	options_licYearEnd.href = "/fwpPub/portalJsonData/licYearEndSelectList.action";
+	options_licYearEnd.formids = "harvestEstimatesSearchForm";
+	options_licYearEnd.reloadtopics = "reloadLicYearEnd";
+	options_licYearEnd.deferredloading = true;
+  
+
+jQuery.struts2_jquery.bind(jQuery('#licYearEnd'),options_licYearEnd);
+
+ });
+</script>
+  
+						</div>
+						<div class="form-group col-lg-3">
+							<label for="districtId" class="col-form-label">District:&nbsp;&nbsp;</label>
+						    
+					        <select name="districtId" id="districtId" class="form-control">
+<option value=""></option>
+</select>
+<script type='text/javascript'>
+jQuery(document).ready(function () {
+	var options_districtId = {};
+	options_districtId.datatype = "json";
+	options_districtId.type = 'select';
+	options_districtId.list = "districtList";
+	options_districtId.listkey = "itemVal";
+	options_districtId.listvalue = "itemLabel";
+	options_districtId.jqueryaction = "select";
+	options_districtId.id = "districtId";
+	options_districtId.name = "districtId";
+	options_districtId.onsuc = "districtsDone";
+	options_districtId.oncha = "districtsChange";
+	options_districtId.href = "/fwpPub/portalJsonData/harvestDistrictSelectList.action";
+	options_districtId.formids = "harvestEstimatesSearchForm";
+	options_districtId.reloadtopics = "reloadDistricts";
+	options_districtId.deferredloading = true;
+  
+
+jQuery.struts2_jquery.bind(jQuery('#districtId'),options_districtId);
+
+ });
+</script>
+  
+						</div>
+					</div>					
+				</form>
+
+
+
+			</div>
+			
+			<div class="card-footer">
+				<div class="container-fluid">
+					<div class="row">
+						<div class="col-12">
+							<button id="submitButton_view" type="button" class="btn btn-primary" disabled="disabled" onclick="handleGenerateReport('VIEW')">View Report&nbsp;<span class="fas fa fa-eye"></span></button>&nbsp;&nbsp;&nbsp;
+							<button id="submitButton_pdf" type="button" class="btn btn-secondary" disabled="disabled" onclick="handleGenerateReport('PDF')">Generate PDF&nbsp;<span class="fas fa fa-file-pdf-o"></span></button>&nbsp;&nbsp;&nbsp;
+							<button id="submitButton_cvs" type="button" class="btn btn-secondary" disabled="disabled" onclick="handleGenerateReport('CSV')">Generate CSV&nbsp;<span class="fas fa fa-file-excel-o"></span></button>&nbsp;&nbsp;&nbsp;
+					    	<button id="submitButton_reset" type="reset" class="btn btn-secondary" onclick="handleResetButton()">Reset</button>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+		</div>
+	</div>
+</div>
+
+<div id="reportViewDiv" style="width:100%; padding-top:5px; clear:both; overflow-y:auto; overflow-x:auto; display:none">
+	
+	<div id="reportResultsDiv"
+
+
+
+
+>
+	</div>
+<script type='text/javascript'>
+jQuery(document).ready(function () { 
+	var options_reportResultsDiv = {};
+	options_reportResultsDiv.jqueryaction = "container";
+	options_reportResultsDiv.id = "reportResultsDiv";
+	options_reportResultsDiv.oncom = "reportResultsDivDone";
+	options_reportResultsDiv.href = "reportResultsDiv_input.action";
+	options_reportResultsDiv.formids = "harvestEstimatesSearchForm";
+	options_reportResultsDiv.reloadtopics = "popReportResultsDiv";
+	options_reportResultsDiv.deferredloading = true;
+  
+
+jQuery.struts2_jquery.bind(jQuery('#reportResultsDiv'),options_reportResultsDiv);
+
+ });  
+</script>
+
+</div>   
+
+	
+        

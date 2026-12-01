@@ -1,0 +1,6 @@
+URL https://cpw.widencollective.com/assets/share/asset/exyzeatjnh
+FINAL https://cpw.widencollective.com/assets/share/asset/exyzeatjnh
+TYPE text/html; charset=utf-8
+BYTES 463
+RAW HTML:
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="widen:env" content="prod"/><meta name="widen:httpStatusCode" content="200"/><title>Asset Share - Cpw DAM</title><script defer="defer" src="/assets/share/runtime.f268c83df0362e5543b6.js"></script><script defer="defer" src="/assets/share/main.15ab290e335694aa4a7a.js"></script></head><body><div id="root"></div></body></html>

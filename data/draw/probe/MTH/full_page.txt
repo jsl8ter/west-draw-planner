@@ -1,0 +1,2504 @@
+URL https://myfwp.mt.gov/fwpPub/harvestReports
+FINAL https://myfwp.mt.gov/fwpPub/harvestReports
+TYPE text/html;charset=UTF-8
+BYTES 110471
+RAW HTML:
+
+
+
+
+
+
+
+<!DOCTYPE html><html lang="en-US"><head><title>FWP :: Harvest Estimates</title><meta http-equiv='X-UA-Compatible' content='IE=edge'><meta name='viewport' content='width=device-width, initial-scale=1'/><meta http-equiv='Content-Type' content='text/html; charset=UTF-8'/><meta name='MSSmartTagsPreventParsing' content='TRUE'><script type='text/javascript'>function formSubmit() { document.getElementById('searchBar').submit();}</script><style type='text/css'>	@import url('/fwpPubCommon/css/fwppub/reset.css');	@import url('/fwpPubCommon/css/fwppub/jqueryui/jquery-ui.min.css');	@import url('/fwpPubCommon/css/fwppub/bootstrap/css/bootstrap.min.css');	@import url('/fwpPubCommon/css/fwppub/bootstrap/css/animate.css');	@import url('/fwpPubCommon/css/fwppub/font-awesome/css/font-awesome.min.css');	@import url('/fwpPubCommon/css/fwppub/font-awesome/css/awesome-bootstrap-checkbox.css');	@import url('/pubInclude/css/fwp-pub-layout.css');</style>
+        
+
+
+
+
+        <script type="text/javascript" src="/fwpPub/struts/js/base/jquery-2.2.4.min.js"></script>
+<script type="text/javascript" src="/fwpPub/struts/js/plugins/jquery.form.min.js?s2j=4.0.1-SNAPSHOT"></script>
+<script type="text/javascript" src="/fwpPub/struts/js/plugins/jquery.subscribe.min.js?s2j=4.0.1-SNAPSHOT"></script>
+
+<script type="text/javascript" src="/fwpPub/struts/js/struts2/jquery.struts2.min.js?s2j=4.0.1-SNAPSHOT"></script>
+
+<script type="text/javascript">
+    $(function () {
+        jQuery.struts2_jquery.version = "4.0.1-SNAPSHOT";
+        jQuery.struts2_jquery.loadAtOnce = true;
+        jQuery.scriptPath = "/fwpPub/struts/";
+        jQuery.struts2_jquery.gridLocal = "en";
+        jQuery.struts2_jquery.timeLocal = "en";
+        jQuery.struts2_jquery.datatablesLocal = "en";
+        jQuery.ajaxSettings.traditional = true;
+
+        jQuery.ajaxSetup({
+            cache: false
+        });
+
+
+    });
+</script>
+
+ 
+        <script src='/fwpPub/reports/scripts/harvestReports.js' type='text/javascript'></script>
+            <style>
+        .accordion-toggle {
+            display: flex;
+            align-items: center;
+            min-height: 48px !important;
+            padding: 10px 16px !important;
+        }
+        .list-group-item {
+    color: #0645AD !important;
+		}
+		
+		.list-group-item:hover,
+		.list-group-item:focus {
+		    color: #0B0080 !important;
+		    text-decoration: underline !important;
+		}
+		
+		.list-group-item:visited {
+		    color: #0A3A75 !important;
+		}
+    </style>
+    </head><body><div style='display:none'><form id='menuHidVal' name='menuHidVal'>		<input id='prntMenu' type='hidden' name='prntMenu' value='FWPPUB_REPORT'>		<input id='menuScrnName' type='hidden' name='scrnName'>		<input id='levelName' type='hidden'  name='levelName'>		<input id='privRole' type='hidden' name='privRole'>		<input id='selAppId' type='hidden' name='selAppId'></form></div><nav id='fwp-pub-menu' class='navbar navbar-expand-md navbar-light navbar-default navbar-nav'><div id='logo'> <div class='container-fluid'>   <div class='row'>     <div id='bear' class='col-lg-9 img img-fluid'>       <a href='#' title='Home'>         <span class='d-none d-lg-block d-xl-block'>           <h2 class='text-center'><span></span>&nbsp;</h2>           <h2>MONTANA</h2>           <h1><strong>FISH, WILDLIFE & PARKS</strong></h1>         </span>         <span class='d-block d-lg-none '>           <h5><span></span>&nbsp;</h5>           <h4>MONTANA</h4>           <h3><strong>FISH, WILDLIFE & PARKS                                         </strong></h3>         </span>       </a>     </div>   </div>  </div></div><div class='container-fluid navbar-header'>   <a class='navbar-brand' href='https://fwp.mt.gov/' data-toggle='popover'                  rel='popover' data-content='FWP Website' data-placement='bottom'                  data-trigger='hover' data-container='body' alt='FWP website' aria-label='FWP Website'>     <i class='fa fa-home fa-lg'></i>   </a>   <button class='navbar-toggler' type='button' data-toggle='collapse'                  data-target='#fwpmenu-website-body' aria-expanded='false' aria-label='Toggle navigation'>     <span class='sr-only'>Toggle navigation</span>     <span class='navbar-toggler-icon'></span>   </button> <div class='collapse navbar-collapse' id='fwpmenu-website-body'><ul class='navbar-nav mr-auto'><li class='nav-item'><a data-toggle='popover' rel='popover' data-content='Everything Hunting' data-placement='bottom' data-trigger='hover' data-container='body' class='nav-link'href='https://fwp.mt.gov/hunt'>Hunt</a></li><li class='nav-item'><a data-toggle='popover' rel='popover' data-content='Montana Fishing' data-placement='bottom' data-trigger='hover' data-container='body' class='nav-link'href='https://fwp.mt.gov/fish'>Fish</a></li><li class='nav-item'><a data-toggle='popover' rel='popover' data-content='Montana's State Parks' data-placement='bottom' data-trigger='hover' data-container='body' class='nav-link'href='https://fwp.mt.gov/stateparks'>State Parks</a></li><li class='nav-item'><a data-toggle='popover' rel='popover' data-content='Outdoor activities in Montana' data-placement='bottom' data-trigger='hover' data-container='body' class='nav-link'href='https://fwp.mt.gov/activities'>Activities</a></li><li class='nav-item'><a data-toggle='popover' rel='popover' data-content='Conservation in Montana' data-placement='bottom' data-trigger='hover' data-container='body' class='nav-link'href='https://fwp.mt.gov/conservation'>Conservation</a></li><li class='d-block d-sm-none d-xl-block nav-item'><a data-toggle='popover' rel='popover' data-content='FWP Education Programs' data-placement='bottom' data-trigger='hover' data-container='body' class='nav-link'href='https://fwp.mt.gov/education'>Education</a></li><li class='nav-item'><a data-toggle='popover' rel='popover' data-content='About Montana FWP' data-placement='bottom' data-trigger='hover' data-container='body' class='nav-link'href='https://fwp.mt.gov/aboutfwp'>About FWP</a></li><li class='nav-item'><a data-toggle='popover' rel='popover' data-content='Licenses and permits' data-placement='bottom' data-trigger='hover' data-container='body' class='nav-link'href='https://fwp.mt.gov/buyandapply'>Buy &amp; Apply</a></li><li class='nav-item'><a data-toggle='popover' rel='popover' data-content='FWP News' data-placement='bottom' data-trigger='hover' data-container='body' class='nav-link'href='https://fwp.mt.gov/news'>News</a></li><li class='nav-item'><a data-toggle='popover' rel='popover' data-content='FWP Public Portal' data-placement='bottom' data-trigger='hover' data-container='body' class='nav-link'href='http://myfwp.mt.gov/myfwpApps/myfwp_input.action'>MyFWP</a></li></ul> </div></div></nav><div class="container-fluid"><div id='fwp-row-content' class='row'><div id='fwp-pub-nav-content' class='col-lg-2'><nav><aside><div class='nav-side-menu' role='navigation'><div class='brand'>FWP Menu </div><i class='toggle-btn d-block d-lg-none fas fa fa-chevron-down fa-lg' data-toggle="collapse" data-target="#fwpmenu-navbar-collapse-1"></i><div class='menu-list'><ul id='fwpmenu-navbar-collapse-1' class='menu-content collapse out'><li class='nav-item'><a id='Reports_sub0left' onClick='pubMenuNavClick("U","Reports_sub","FWPPUB",$(this).attr("id"))' href='/fwpPub/harvestReports' title='Harvest Estimates Search' style="display:block"><span class='nav-side-menu-li-left'>&nbsp;&nbsp;</span><span class='nav-side-menu-li-right'>Harvest Estimates Search</span></a></li></ul></ul></div></div></aside></nav></div><div id='fwp-pub-content' class='col-lg-10 col-xl-9' role='main'>
+    
+
+<main>
+<div class="row">
+    <div class="col-lg-12">
+        <div id="statusMessage" style="display:none;"></div>
+    </div>
+</div>
+
+
+<div id="harvestReportsDiv"
+
+
+
+
+>
+</div>
+<script type='text/javascript'>
+jQuery(document).ready(function () { 
+	var options_harvestReportsDiv = {};
+	options_harvestReportsDiv.jqueryaction = "container";
+	options_harvestReportsDiv.id = "harvestReportsDiv";
+	options_harvestReportsDiv.oncom = "harvestReportsDivDone";
+	options_harvestReportsDiv.href = "harvestReportsDiv";
+	options_harvestReportsDiv.reloadtopics = "reloadHarvestReportsDiv";
+  
+
+jQuery.struts2_jquery.bind(jQuery('#harvestReportsDiv'),options_harvestReportsDiv);
+
+ });  
+</script>
+
+
+<div id="genReportsDiv" style="display:none">
+    <form id="genReportsForm" name="genReportsForm" action="/fwpPub/downloadHarvReports.action" method="post">
+<table class="wwFormTable">
+        <tr style="display:none;">
+  <td colspan="2">
+<input type="hidden" name="fileType" value="" id="fileType"/>  </td>
+</tr>
+
+        <tr style="display:none;">
+  <td colspan="2">
+<input type="hidden" name="fileName" value="" id="fileName"/>  </td>
+</tr>
+
+        <tr style="display:none;">
+  <td colspan="2">
+<input type="hidden" name="survey" value="" id="survey"/>  </td>
+</tr>
+
+        <tr style="display:none;">
+  <td colspan="2">
+<input type="hidden" name="startYr" value="" id="startYr"/>  </td>
+</tr>
+
+        <tr style="display:none;">
+  <td colspan="2">
+<input type="hidden" name="endYr" value="" id="endYr"/>  </td>
+</tr>
+
+        <tr style="display:none;">
+  <td colspan="2">
+<input type="hidden" name="district" value="" id="district"/>  </td>
+</tr>
+
+        
+        <tr>
+<td colspan="2"><div class="formButton"><input type="submit" value="Generate" id="genReportBtn"/>
+</div></td>
+</tr>
+
+ 
+    </table></form>
+
+
+
+</div>
+
+<div class="panel-group" id="accordion" aria-multiselectable="true">
+
+    
+
+        <div class="card panel-success">
+
+            <div class="card-header" id="heading0">
+                <h3 class="card-title" aria-level="2">
+                    <a role="button"
+                       class="accordion-toggle"
+                       data-toggle="collapse"
+                       href="#collapse0"
+                       aria-expanded="false"
+                       aria-controls="collapse0">
+                        Black Bear
+                    </a>
+                </h3>
+            </div>
+
+            <div id="collapse0"
+                 class="collapse mx-3"
+                 role="tabpanel"
+                 aria-labelledby="heading0"
+                 data-parent="#accordion">
+
+                <div class="list-group mb-3">
+
+                    
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=117272"
+                               aria-label="Open 2025 Black Bear Harvest Report, file type pdf">
+                                2025 Black Bear Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 171.43 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=113505"
+                               aria-label="Open 2024 Black Bear Harvest Report, file type pdf">
+                                2024 Black Bear Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 632.18 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=112156"
+                               aria-label="Open 2023 Black Bear Harvest Report, file type pdf">
+                                2023 Black Bear Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 158.10 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=110285"
+                               aria-label="Open 2022 BB harvest, file type pdf">
+                                2022 BB harvest
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 152.15 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106594"
+                               aria-label="Open 2021 Black Bear Harvest Report, file type pdf">
+                                2021 Black Bear Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 46.60 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=103066"
+                               aria-label="Open 2020 Black Bear Harvest, file type pdf">
+                                2020 Black Bear Harvest
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 53.46 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=98776"
+                               aria-label="Open 2019 Black Bear Report, file type pdf">
+                                2019 Black Bear Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 42.91 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111460"
+                               aria-label="Open 2018 Black Bear Harvest Summary, file type pdf">
+                                2018 Black Bear Harvest Summary
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 40.40 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111461"
+                               aria-label="Open 2017 Black Bear Harvest Summary, file type pdf">
+                                2017 Black Bear Harvest Summary
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 230.17 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111462"
+                               aria-label="Open 2016 Black Bear Harvest Summary, file type pdf">
+                                2016 Black Bear Harvest Summary
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 482.26 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111463"
+                               aria-label="Open 2015 Black Bear Harvest Summary, file type pdf">
+                                2015 Black Bear Harvest Summary
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 185.25 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111464"
+                               aria-label="Open 2014 Black Bear Harvest Summary, file type pdf">
+                                2014 Black Bear Harvest Summary
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 173.85 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111465"
+                               aria-label="Open 2013 Black Bear Harvest Summary, file type pdf">
+                                2013 Black Bear Harvest Summary
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 114.62 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111466"
+                               aria-label="Open 2012 Black Bear Harvest Summary, file type pdf">
+                                2012 Black Bear Harvest Summary
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 77.65 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111467"
+                               aria-label="Open 2011 Black Bear Harvest Summary, file type pdf">
+                                2011 Black Bear Harvest Summary
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 77.48 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111468"
+                               aria-label="Open 2010 Black Bear Harvest Summary, file type pdf">
+                                2010 Black Bear Harvest Summary
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 78.11 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111469"
+                               aria-label="Open 2009 Black Bear Harvest Summary, file type pdf">
+                                2009 Black Bear Harvest Summary
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 73.71 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111470"
+                               aria-label="Open 2008 Black Bear Harvest Summary, file type pdf">
+                                2008 Black Bear Harvest Summary
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 74.65 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111471"
+                               aria-label="Open 2007 Black Bear Harvest Summary, file type pdf">
+                                2007 Black Bear Harvest Summary
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 80.71 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=7400"
+                               aria-label="Open 2003 Black Bear Report - Intro and Tables, file type word">
+                                2003 Black Bear Report - Intro and Tables
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 417.28 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=7399"
+                               aria-label="Open 2003 Black Bear Report - Apdx, file type word">
+                                2003 Black Bear Report - Apdx
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 31.23 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=5128"
+                               aria-label="Open 2002 Black Bear Hunting and Harvest Report - Apdx, file type word">
+                                2002 Black Bear Hunting and Harvest Report - Apdx
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 31.74 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=5129"
+                               aria-label="Open 2002 Black Bear Hunting and Harvest Report, file type word">
+                                2002 Black Bear Hunting and Harvest Report
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 391.17 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111472"
+                               aria-label="Open 2002 Black Bear Harvest Summary Appendix, file type word">
+                                2002 Black Bear Harvest Summary Appendix
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 31.74 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111473"
+                               aria-label="Open 2002 Black Bear Harvest Summary, file type word">
+                                2002 Black Bear Harvest Summary
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 391.17 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111474"
+                               aria-label="Open 2001 to 1997 Black Bear Harvest Summary Tables, file type word">
+                                2001 to 1997 Black Bear Harvest Summary Tables
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 1.01 MB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111475"
+                               aria-label="Open 2001 to 1997 Black Bear Harvest Summary Intro, file type word">
+                                2001 to 1997 Black Bear Harvest Summary Intro
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 59.39 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111476"
+                               aria-label="Open 2001 to 1997 Black Bear Harvest Summary Appendix, file type word">
+                                2001 to 1997 Black Bear Harvest Summary Appendix
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 31.23 KB
+                                </span>
+                            </a>
+
+                        
+                    
+
+                </div>
+            </div>
+
+        </div>
+
+    
+
+        <div class="card panel-success">
+
+            <div class="card-header" id="heading1">
+                <h3 class="card-title" aria-level="2">
+                    <a role="button"
+                       class="accordion-toggle"
+                       data-toggle="collapse"
+                       href="#collapse1"
+                       aria-expanded="false"
+                       aria-controls="collapse1">
+                        Furbearer Trapping and Harvest
+                    </a>
+                </h3>
+            </div>
+
+            <div id="collapse1"
+                 class="collapse mx-3"
+                 role="tabpanel"
+                 aria-labelledby="heading1"
+                 data-parent="#accordion">
+
+                <div class="list-group mb-3">
+
+                    
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=114443"
+                               aria-label="Open 2024 Fur Estimates, file type excel">
+                                2024 Fur Estimates
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 1.70 MB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=112160"
+                               aria-label="Open 2023 Furbearer Harvest Estimates, file type excel">
+                                2023 Furbearer Harvest Estimates
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 249.34 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=110287"
+                               aria-label="Open 2022 Fur Estimates, file type excel">
+                                2022 Fur Estimates
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 273.41 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=107131"
+                               aria-label="Open 2021 furbearer harvest estimates, file type excel">
+                                2021 furbearer harvest estimates
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 274.43 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106573"
+                               aria-label="Open 2020 Furbearer Harvest Reports, file type excel">
+                                2020 Furbearer Harvest Reports
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 283.14 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106574"
+                               aria-label="Open 2019 furbearer harvest report, file type excel">
+                                2019 furbearer harvest report
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 299.01 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=102243"
+                               aria-label="Open 2018 Furbearer Harvest Reports, file type excel">
+                                2018 Furbearer Harvest Reports
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 267.26 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=102242"
+                               aria-label="Open 2017 Furbearer Trapping Harvest Reports, file type excel">
+                                2017 Furbearer Trapping Harvest Reports
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 264.70 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=83911"
+                               aria-label="Open 2016 Furbearer Trapping Harvest Reports, file type excel">
+                                2016 Furbearer Trapping Harvest Reports
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 226.30 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=83910"
+                               aria-label="Open 2015 Furbearer Trapping Harvest Reports, file type excel">
+                                2015 Furbearer Trapping Harvest Reports
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 229.89 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=83909"
+                               aria-label="Open 2014 Furbearer Trapping Harvest Reports, file type excel">
+                                2014 Furbearer Trapping Harvest Reports
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 224.26 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=67407"
+                               aria-label="Open 2013 Furbearer Harvest Estimates, file type excel">
+                                2013 Furbearer Harvest Estimates
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 688.13 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=67406"
+                               aria-label="Open 2012 Furbearer Harvest Estimates, file type excel">
+                                2012 Furbearer Harvest Estimates
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 693.25 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=67405"
+                               aria-label="Open 2011 Furbearer Harvest Estimates, file type excel">
+                                2011 Furbearer Harvest Estimates
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 639.49 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=8957"
+                               aria-label="Open 2003 Furbearer Trapping Report - Tables, file type word">
+                                2003 Furbearer Trapping Report - Tables
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 1.14 MB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=8958"
+                               aria-label="Open 2003 Furbearer Trapping Report - Intro, file type word">
+                                2003 Furbearer Trapping Report - Intro
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 85.50 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=8956"
+                               aria-label="Open 2003 Furbearer Trapping Report - Apdx, file type word">
+                                2003 Furbearer Trapping Report - Apdx
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 35.84 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=5952"
+                               aria-label="Open 2002 Furbearer Trapping Report - Tables, file type word">
+                                2002 Furbearer Trapping Report - Tables
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 1.19 MB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=5953"
+                               aria-label="Open 2002 Furbearer Trapping Report - Intro, file type word">
+                                2002 Furbearer Trapping Report - Intro
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 82.94 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=5951"
+                               aria-label="Open 2002 Furbearer Trapping Report - Apdx, file type word">
+                                2002 Furbearer Trapping Report - Apdx
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 35.84 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=5131"
+                               aria-label="Open 2001 Furbearer Trapping Report - Tables, file type word">
+                                2001 Furbearer Trapping Report - Tables
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 1.16 MB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=5132"
+                               aria-label="Open 2001 Furbearer Trapping Report - Intro, file type word">
+                                2001 Furbearer Trapping Report - Intro
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 84.48 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=5130"
+                               aria-label="Open 2001 Furbearer Trapping Report - Apdx, file type word">
+                                2001 Furbearer Trapping Report - Apdx
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 35.84 KB
+                                </span>
+                            </a>
+
+                        
+                    
+
+                </div>
+            </div>
+
+        </div>
+
+    
+
+        <div class="card panel-success">
+
+            <div class="card-header" id="heading2">
+                <h3 class="card-title" aria-level="2">
+                    <a role="button"
+                       class="accordion-toggle"
+                       data-toggle="collapse"
+                       href="#collapse2"
+                       aria-expanded="false"
+                       aria-controls="collapse2">
+                        HB 175
+                    </a>
+                </h3>
+            </div>
+
+            <div id="collapse2"
+                 class="collapse mx-3"
+                 role="tabpanel"
+                 aria-labelledby="heading2"
+                 data-parent="#accordion">
+
+                <div class="list-group mb-3">
+
+                    
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=114083"
+                               aria-label="Open 2025 HB 175 Report, file type pdf">
+                                2025 HB 175 Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 865.06 KB
+                                </span>
+                            </a>
+
+                        
+                    
+
+                </div>
+            </div>
+
+        </div>
+
+    
+
+        <div class="card panel-success">
+
+            <div class="card-header" id="heading3">
+                <h3 class="card-title" aria-level="2">
+                    <a role="button"
+                       class="accordion-toggle"
+                       data-toggle="collapse"
+                       href="#collapse3"
+                       aria-expanded="false"
+                       aria-controls="collapse3">
+                        Mountain Lion
+                    </a>
+                </h3>
+            </div>
+
+            <div id="collapse3"
+                 class="collapse mx-3"
+                 role="tabpanel"
+                 aria-labelledby="heading3"
+                 data-parent="#accordion">
+
+                <div class="list-group mb-3">
+
+                    
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=117273"
+                               aria-label="Open 2025 Mountain Lion Harvest Report, file type pdf">
+                                2025 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 143.28 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=113504"
+                               aria-label="Open 2024 Mountain Lion Harvest Report, file type pdf">
+                                2024 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 301.96 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=112158"
+                               aria-label="Open 2023 Mountain Lion Harvest Report, file type pdf">
+                                2023 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 129.28 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=110286"
+                               aria-label="Open 2022 Mountain Lion Harvest, file type pdf">
+                                2022 Mountain Lion Harvest
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 128.58 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106593"
+                               aria-label="Open 2021 Mountain Lion Harvest Reports, file type pdf">
+                                2021 Mountain Lion Harvest Reports
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 38.25 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=103068"
+                               aria-label="Open 2020 Mountain Lion Harvest Report, file type pdf">
+                                2020 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 48.57 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=98777"
+                               aria-label="Open 2019 Mountain Lion Harvest Report, file type pdf">
+                                2019 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 39.49 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111477"
+                               aria-label="Open 2018 Mountain Lion Harvest Report, file type pdf">
+                                2018 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 39.17 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111478"
+                               aria-label="Open 2017 Mountain Lion Harvest Report, file type pdf">
+                                2017 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 90.19 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111479"
+                               aria-label="Open 2016 Mountain Lion Harvest Report, file type pdf">
+                                2016 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 49.77 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111480"
+                               aria-label="Open 2015 Mountain Lion Harvest Report, file type pdf">
+                                2015 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 170.93 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111481"
+                               aria-label="Open 2014 Mountain Lion Harvest Report, file type pdf">
+                                2014 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 139.27 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111482"
+                               aria-label="Open 2013 Mountain Lion Harvest Report, file type pdf">
+                                2013 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 151.68 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111483"
+                               aria-label="Open 2012 Mountain Lion Harvest Report, file type pdf">
+                                2012 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 104.26 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111484"
+                               aria-label="Open 2011 Mountain Lion Harvest Report, file type pdf">
+                                2011 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 107.94 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111485"
+                               aria-label="Open 2010 Mountain Lion Harvest Report, file type pdf">
+                                2010 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 98.18 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111486"
+                               aria-label="Open 2009 Mountain Lion Harvest Report, file type pdf">
+                                2009 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 89.92 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111487"
+                               aria-label="Open 2008 Mountain Lion Harvest Report, file type pdf">
+                                2008 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 90.17 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111488"
+                               aria-label="Open 2007 Mountain Lion Harvest Report, file type pdf">
+                                2007 Mountain Lion Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 86.80 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=7506"
+                               aria-label="Open 2003 Mountain Lion Sightings Report, file type word">
+                                2003 Mountain Lion Sightings Report
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 331.78 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=9348"
+                               aria-label="Open 2003 Mountain Lion Report, file type word">
+                                2003 Mountain Lion Report
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 1.72 MB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=5119"
+                               aria-label="Open 2002 Mountain Lion Sightings Report, file type word">
+                                2002 Mountain Lion Sightings Report
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 336.90 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=9347"
+                               aria-label="Open 2002 Mountain Lion Report, file type word">
+                                2002 Mountain Lion Report
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 1.71 MB
+                                </span>
+                            </a>
+
+                        
+                    
+
+                </div>
+            </div>
+
+        </div>
+
+    
+
+        <div class="card panel-success">
+
+            <div class="card-header" id="heading4">
+                <h3 class="card-title" aria-level="2">
+                    <a role="button"
+                       class="accordion-toggle"
+                       data-toggle="collapse"
+                       href="#collapse4"
+                       aria-expanded="false"
+                       aria-controls="collapse4">
+                        Turkey
+                    </a>
+                </h3>
+            </div>
+
+            <div id="collapse4"
+                 class="collapse mx-3"
+                 role="tabpanel"
+                 aria-labelledby="heading4"
+                 data-parent="#accordion">
+
+                <div class="list-group mb-3">
+
+                    
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=117175"
+                               aria-label="Open 2025 Turkey Harvest Report, file type Excel 2007 Workbook">
+                                2025 Turkey Harvest Report
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 121.56 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=113444"
+                               aria-label="Open 2024 Turkey Harvest, file type Excel 2007 Workbook">
+                                2024 Turkey Harvest
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 121.88 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=112159"
+                               aria-label="Open 2023 Turkey Harvest Report, file type Excel 2007 Workbook">
+                                2023 Turkey Harvest Report
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 116.73 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=110288"
+                               aria-label="Open 2022 Turkey Harvest Estimates, file type Excel 2007 Workbook">
+                                2022 Turkey Harvest Estimates
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 114.05 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106575"
+                               aria-label="Open 2021 turkey harvest report, file type Excel 2007 Workbook">
+                                2021 turkey harvest report
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 109.65 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=103167"
+                               aria-label="Open 2020 Turkey Harvest Report, file type Excel 2007 Workbook">
+                                2020 Turkey Harvest Report
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 113.39 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=103166"
+                               aria-label="Open 2019 Turkey Harvest Report , file type Excel 2007 Workbook">
+                                2019 Turkey Harvest Report 
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 111.59 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=103165"
+                               aria-label="Open 2018 Turkey Harvest Report, file type Excel 2007 Workbook">
+                                2018 Turkey Harvest Report
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 106.89 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=103164"
+                               aria-label="Open 2017 Turkey Harvest Report, file type Excel 2007 Workbook">
+                                2017 Turkey Harvest Report
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 117.86 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=103163"
+                               aria-label="Open 2016 Turkey Harvest Report, file type Excel 2007 Workbook">
+                                2016 Turkey Harvest Report
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 71.11 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=103162"
+                               aria-label="Open 2015 Turkey Harvest Reports, file type Excel 2007 Workbook">
+                                2015 Turkey Harvest Reports
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 93.37 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106388"
+                               aria-label="Open 2010 turkey harvest report, file type Excel 2007 Workbook">
+                                2010 turkey harvest report
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 103.03 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106387"
+                               aria-label="Open 2009 turkey harvest report, file type Excel 2007 Workbook">
+                                2009 turkey harvest report
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 97.75 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106386"
+                               aria-label="Open 2008 turkey harvest report, file type excel">
+                                2008 turkey harvest report
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 390.14 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106385"
+                               aria-label="Open 2007 turkey harvest reports, file type excel">
+                                2007 turkey harvest reports
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 316.93 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106384"
+                               aria-label="Open 2006 turkey harvest reports, file type excel">
+                                2006 turkey harvest reports
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 236.03 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106383"
+                               aria-label="Open 2005 turkey harvest report, file type excel">
+                                2005 turkey harvest report
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 228.35 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=31404"
+                               aria-label="Open 2004 upland game bird hunting and harvest estimates, file type excel">
+                                2004 upland game bird hunting and harvest estimates
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 786.94 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106382"
+                               aria-label="Open 2004 Turkey Harvest Report, file type excel">
+                                2004 Turkey Harvest Report
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 222.21 KB
+                                </span>
+                            </a>
+
+                        
+                    
+
+                </div>
+            </div>
+
+        </div>
+
+    
+
+        <div class="card panel-success">
+
+            <div class="card-header" id="heading5">
+                <h3 class="card-title" aria-level="2">
+                    <a role="button"
+                       class="accordion-toggle"
+                       data-toggle="collapse"
+                       href="#collapse5"
+                       aria-expanded="false"
+                       aria-controls="collapse5">
+                        Upland Game Bird
+                    </a>
+                </h3>
+            </div>
+
+            <div id="collapse5"
+                 class="collapse mx-3"
+                 role="tabpanel"
+                 aria-labelledby="heading5"
+                 data-parent="#accordion">
+
+                <div class="list-group mb-3">
+
+                    
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=117176"
+                               aria-label="Open 2025 UGB All Birds Harvest Report, file type Excel 2007 Workbook">
+                                2025 UGB All Birds Harvest Report
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 109.48 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=113443"
+                               aria-label="Open 2024 All Bird Estimates, file type Excel 2007 Workbook">
+                                2024 All Bird Estimates
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 113.10 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=112161"
+                               aria-label="Open 2023 UGB Harvest Report, file type Excel 2007 Workbook">
+                                2023 UGB Harvest Report
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 112.88 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=110284"
+                               aria-label="Open 2022 All Bird Estimates, file type Excel 2007 Workbook">
+                                2022 All Bird Estimates
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 111.02 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106576"
+                               aria-label="Open 2021 UGB Harvest Report, file type Excel 2007 Workbook">
+                                2021 UGB Harvest Report
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 111.01 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=102326"
+                               aria-label="Open 2020 UGB Harvest, file type Excel 2007 Workbook">
+                                2020 UGB Harvest
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 110.50 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=102325"
+                               aria-label="Open 2019 UGB Harvests, file type Excel 2007 Workbook">
+                                2019 UGB Harvests
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 109.34 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=102324"
+                               aria-label="Open 2018 UGB Harvests, file type Excel 2007 Workbook">
+                                2018 UGB Harvests
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 108.86 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=102323"
+                               aria-label="Open 2017 UGB Harvests, file type Excel 2007 Workbook">
+                                2017 UGB Harvests
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 108.63 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=102322"
+                               aria-label="Open 2016 UGB Harvest, file type Excel 2007 Workbook">
+                                2016 UGB Harvest
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 109.91 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=102321"
+                               aria-label="Open 2015 UGB Harvest, file type Excel 2007 Workbook">
+                                2015 UGB Harvest
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 104.32 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=102320"
+                               aria-label="Open 2014 UGB Harvest, file type Excel 2007 Workbook">
+                                2014 UGB Harvest
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 103.73 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=102319"
+                               aria-label="Open 2013 UGB Harvest, file type Excel 2007 Workbook">
+                                2013 UGB Harvest
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 104.07 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=102318"
+                               aria-label="Open 2012 UGB Harvest , file type Excel 2007 Workbook">
+                                2012 UGB Harvest 
+
+                                <span class="fas fa-file-Excel 2007 Workbook-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 102.93 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=34984"
+                               aria-label="Open 2007 Upland Game Bird Harvest Estimates, file type excel">
+                                2007 Upland Game Bird Harvest Estimates
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 1.03 MB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=31406"
+                               aria-label="Open 2006 upland bird hunting and harvest estimates, file type excel">
+                                2006 upland bird hunting and harvest estimates
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 723.97 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=31405"
+                               aria-label="Open 2005 upland game bird harvest estimates, file type excel">
+                                2005 upland game bird harvest estimates
+
+                                <span class="fas fa-file-excel-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 753.66 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=6714"
+                               aria-label="Open 2003 Upland Game Bird Report - Tables, file type word">
+                                2003 Upland Game Bird Report - Tables
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 864.26 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=6715"
+                               aria-label="Open 2003 Upland Game Bird Report - Intro, file type word">
+                                2003 Upland Game Bird Report - Intro
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 92.67 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=6713"
+                               aria-label="Open 2003 Upland Game Bird Report - Apdx, file type word">
+                                2003 Upland Game Bird Report - Apdx
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 34.30 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=4861"
+                               aria-label="Open 2002 Upland Bird Hunting and Harvest Report - Tabl, file type word">
+                                2002 Upland Bird Hunting and Harvest Report - Tabl
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 827.90 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=4860"
+                               aria-label="Open 2002 Upland Bird Hunting and Harvest Report - Intr, file type word">
+                                2002 Upland Bird Hunting and Harvest Report - Intr
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 93.70 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=4862"
+                               aria-label="Open 2002 Upland Bird Hunting and Harvest Report - Apdx, file type word">
+                                2002 Upland Bird Hunting and Harvest Report - Apdx
+
+                                <span class="fas fa-file-word-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 34.82 KB
+                                </span>
+                            </a>
+
+                        
+                    
+
+                </div>
+            </div>
+
+        </div>
+
+    
+
+        <div class="card panel-success">
+
+            <div class="card-header" id="heading6">
+                <h3 class="card-title" aria-level="2">
+                    <a role="button"
+                       class="accordion-toggle"
+                       data-toggle="collapse"
+                       href="#collapse6"
+                       aria-expanded="false"
+                       aria-controls="collapse6">
+                        Wolf
+                    </a>
+                </h3>
+            </div>
+
+            <div id="collapse6"
+                 class="collapse mx-3"
+                 role="tabpanel"
+                 aria-labelledby="heading6"
+                 data-parent="#accordion">
+
+                <div class="list-group mb-3">
+
+                    
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=117274"
+                               aria-label="Open 2025 Wolf harvest Report, file type pdf">
+                                2025 Wolf harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 89.99 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=113484"
+                               aria-label="Open 2024 Wolf Harvest Report, file type pdf">
+                                2024 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 90.05 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=112157"
+                               aria-label="Open 2023 Wolf Harvest Report, file type pdf">
+                                2023 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 90.76 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=110289"
+                               aria-label="Open 2022 Wolf Harvest Report, file type pdf">
+                                2022 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 113.58 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=106381"
+                               aria-label="Open 2021 Wolf Harvest Report, file type pdf">
+                                2021 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 574.68 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=103067"
+                               aria-label="Open 2020 Wolf Harvest Report, file type pdf">
+                                2020 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 560.94 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=98775"
+                               aria-label="Open 2019 Wolf Harvest Report, file type pdf">
+                                2019 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 84.99 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=97181"
+                               aria-label="Open 2018 Wolf Harvest Report, file type pdf">
+                                2018 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 89.81 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111489"
+                               aria-label="Open 2017 Wolf Harvest Report, file type pdf">
+                                2017 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 276.15 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111490"
+                               aria-label="Open 2016 Wolf Harvest Report, file type pdf">
+                                2016 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 193.98 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111491"
+                               aria-label="Open 2015 Wolf Harvest Report, file type pdf">
+                                2015 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 405.99 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111492"
+                               aria-label="Open 2014 Wolf Harvest Report, file type pdf">
+                                2014 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 392.32 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111493"
+                               aria-label="Open 2013 Wolf Harvest Report, file type pdf">
+                                2013 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 241.21 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=59055"
+                               aria-label="Open 2012 Wolf Harvest Report, file type pdf">
+                                2012 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 215.60 KB
+                                </span>
+                            </a>
+
+                        
+
+                            <a class="list-group-item"
+                            	role="link"
+                               href="https://myfwp.mt.gov/getRepositoryFile?objectID=111494"
+                               aria-label="Open 2009 Wolf Harvest Report, file type pdf">
+                                2009 Wolf Harvest Report
+
+                                <span class="fas fa-file-pdf-o"
+                                      aria-hidden="true"></span>
+
+                                <span class="sr-only">
+                                    Owned by 543.03 KB
+                                </span>
+                            </a>
+
+                        
+                    
+
+                </div>
+            </div>
+
+        </div>
+
+    
+
+</div>
+
+</main>
+
+</div></div><div class='row'><div class='col-md-12'>&nbsp;</div></div><div id='fwpSupportModal' class='modal fade' role='dialog' aria-hidden='true'><div class='modal-dialog'><div class='modal-content'><div class='modal-header-fwp'><button type='button' class='close' data-dismiss='modal' aria-label='Close'>&times;</button><h1 class='modal-title'><span class='fa fa-question-circle-o fa-lg'></span>&nbsp;</h1></div><div class='modal-body'><div class='card-body panel-fwp-grey'><p></p><div class='text-center'><p><a href="#" aria-label="Email"><span class="fa fa-envelope"></span>&nbsp;Email</a></div></div><div class='modal-footer'><button type='button' class='btn btn-primary' data-dismiss='modal' aria-label='OK'>OK&nbsp;<span class='fas fa fa-check'></span></button></div></div></div></div></div><div class='container-full'>			<footer>				<div class='footer-content fixed-bottom'>					<ul class='list-inline'>						<li class='list-inline-item'><a href='http://mt.gov/govt/agencylisting.aspx' target='_blank'><small>Related Websites</small></a>&nbsp;&bull;</li>						<li class='list-inline-item'><a href='https://fwp.mt.gov/search' ><small>Site Index</small></a>&nbsp;&bull;</li>						<li class='list-inline-item'><a href='https://fwp.mt.gov/aboutfwp/employment/' ><small>Employment</small></a>&nbsp;&bull;</li>						<li class='list-inline-item'><a href='https://fwp.mt.gov/aboutfwp/contact-us/' ><small>Contact FWP</small></a>&nbsp;&bull;</li>						<li class='list-inline-item'><a href='http://mt.gov/1240-X06.pdf' target='_blank'  ><small>Privacy Policy</small></a></li> 				</ul>				</div>			</footer></div><script src='/fwpPubCommon/js/jquery/jquery.smartmenus.js' type='text/javascript'></script><script src='/fwpPubCommon/scripts/blockUI.js' type='text/javascript'></script><script src='/fwpPubCommon/css/fwppub/scripts/pubMenuNav.js' type='text/javascript'></script><script src='/fwpPubCommon/css/fwppub/bootstrap//js/bootstrap.bundle.min.js' type='text/javascript'></script><script>$.struts2_jquery.require('/fwpPubCommon/struts/js/base/jquery-ui.min.js');	$.struts2_jquery.require('/fwpPubCommon/struts/js/plugins/jquery.form.min.js');</script><script src='/fwpPubCommon/css/fwppub/bootstrap/js/bootstrap-notify.min.js' type='text/javascript'></script><script src='/fwpPubCommon/css/fwppub/bootstrap/js/bootbox.min.js' type='text/javascript'></script><script src='/fwpPubCommon/js/jquery/jquery.mask.min.js' type='text/javascript'></script><script src='/fwpPubCommon/css/fwppub/scripts/fwp-captcha.js' type='text/javascript'></script><script type='text/javascript'>$(document).ready(function(){$('#fwpSupportModal .modal-dialog').draggable();$('[data-toggle="popover"]').popover();$('a[href="#"]').click(function(e){e.preventDefault();});});</script></body></html>

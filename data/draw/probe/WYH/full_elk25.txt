@@ -1,0 +1,2941 @@
+URL https://wgfd.wyo.gov/media/33482/download
+FINAL https://wgfd.wyo.gov/media/33482/download
+TYPE application/pdf
+BYTES 6519666
+PAGES 49
+
+===== PAGE 1 =====
+ELK
+20 25 HARVEST REP ORT
+WYOMING GA M E AN D FISH DE PART MENT
+
+===== PAGE 2 =====
+Wyoming Game & Fish Department Wyoming Survey & Analysis Center
+Department Headquarters University of Wyoming
+5400 Bishop Blvd 1000 E University Ave, Dept 3925
+Cheyenne, Wyoming 82006 Laramie, Wyoming 82071
+307-777-4600 307-766-2189
+www.wgfd.wyo.gov www.uwyo.edu/wysac
+Date
+February 25, 2026
+Suggested Citation
+Wyoming Game and Fish Department and Wyoming Survey and Analysis Center. 2026. Elk
+2025 harvest report. Wyoming Game and Fish Department, Cheyenne, WY. Available
+online: https://wgfd.wyo.gov/hunting-trapping/harvest-reports-surveys
+Correspondence
+For questions about hunting in Wyoming, call one of Wyoming Game and Fish Department’s
+Regional Offices (contact info available online at https://wgfd.wyo.gov/regional-information), or
+contact our statewide Customer Service staff at wgf-contact@wyo.gov or (307) 777-4600.
+Acknowledgements
+This report was completed through a partnership with the Wyoming Game and Fish Department
+and the Wyoming Survey and Analysis Center at the University of Wyoming. As always, we are
+indebted to the many sportspersons who shared valuable information about their hunting
+experience by completing a survey questionnaire.
+Executive Summary
+Each year the Wyoming Game and Fish Department surveys elk hunters to quantify harvest,
+hunter success, and hunter effort. This information helps the Game and Fish manage elk
+populations and plan next year’s hunting seasons. The harvest statistics presented in this report
+were estimated based on 25,355 responses to a voluntary harvest survey sent to 60,925 license
+holders and extrapolated to represent the 84,088 licenses issued. We estimate 30,568 elk were
+harvested in Wyoming during the 2025 hunting season.
+i
+
+===== PAGE 3 =====
+saerA
+tnuH
+klE
+93
+45
+83
+611
+921
+15
+73
+04
+56
+55
+1
+2
+63
+14
+85
+65
+53
+54
+66
+16
+711
+95
+06
+17
+26
+27
+321
+36
+07
+43
+97
+37
+94
+46
+18
+76
+57
+311
+33
+84
+86
+38
+77
+87
+74
+28
+08
+621
+58
+59
+48
+96
+721
+221
+021
+39
+78
+88
+68
+98
+69
+noigeR
+tnedisernoN
+nretsaE
+noigeR
+tnedisernoN
+nretseW
+29
+19
+821
+09
+32
+82
+79
+91
+52
+72
+49
+42
+301
+22
+99
+89
+7
+3
+61
+111
+401
+201
+001
+811
+11
+521
+031
+501
+801
+6
+21
+01
+51
+421
+03
+011
+12
+701
+9
+13
+601
+8
+31
+noigeR
+tnedisernoN
+nrehtuoS
+23
+lareneG
+noigeR
+tnedisernoN
+-
+S A E R
+A A T O
+UQ
+DETIMIL
+snoigeR
+tnedisernoN
+dilav
+ton
+era
+sesneciL
+lareneG
+tnediseR
+dna
+.saera
+atouq
+detimil
+rof
+ii
+
+===== PAGE 4 =====
+nrohgiB
+htroN
+kroF
+s'kralC
+slliH
+kcalB
+noitacifitroF
+enicideM
+egdoL
+ydoC
+noskcaJ
+yrrebesooG
+ellehcoR
+slliH
+nrohgiB
+htuoS
+keerC
+llaF
+egdiR
+eniP
+notfA
+ekanselttaR
+neerG
+yeniP
+niatnuoM
+dniW
+htuoS
+reviR
+eladeniP
+eimaraL
+ydduM/kaeP
+niatnuoM
+yelrihS
+sirreF
+niatnuoM
+taobmaetS
+kcormahS
+edihwaR
+niatnuoM
+norI
+egnaR
+ywonS
+erdaM
+arreiS
+noititeP
+htuoS kcoR
+sgnirpS
+eehgraT
+stinU
+dreH
+klE
+etatS
+fo
+tseR
+999
+kroF
+sniggiW
+reppU neerG reviR
+neerG
+tseW
+reviR
+atniU
+iii
+
+===== PAGE 5 =====
+List of Tables
+1 StatewideHarvestStatistics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+2 Ten-yearComparisonofStatewideHarvestStatistics . . . . . . . . . . . . . . . . . . . . . . . . . 3
+3 HarvestStatisticsbyHuntArea . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+4 HarvestStatisticsbyHerdUnit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+5 HarvestStatisticsbyNonresidentGeneralRegion . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+6 HarvestbyWeaponTypeandHuntArea . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+7 HarvestbyWeaponTypeandHerdUnit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+8 ConfidenceIntervalsforHarvestbyHerdUnit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+9 SurveyEffortandResponseRatebyHuntAreaandLicenseType . . . . . . . . . . . . . . . . . . 41
+1
+
+===== PAGE 6 =====
+Table1: StatewideHarvestStatistics
+Statewidesummaryofestimatedelkharveststatisticsforthe2025huntingseasoninWyoming. “Ac-
+tive Hunters” excludes license holders who did not hunt. “Bull” is any branch-antlered adult male,
+whichexcludesspikes. “HunterSuccess(%)”isactivehuntersuccess(%).
+Hunter
+Active Harvest Hunter Success Days/
+Licenses Hunters Bull Spike Cow Calf Total Days (%) Harvest
+Resident 66,164 47,701 9,229 1,129 10,224 1,562 22,144 494,043 46.4 22.3
+Nonresident 17,924 16,313 3,959 171 3,840 454 8,424 98,969 51.6 11.7
+Total 84,088 64,014 13,188 1,300 14,064 2,016 30,568 593,012 47.8 19.4
+2
+
+===== PAGE 7 =====
+Table2: Ten-yearComparisonofStatewideHarvestStatistics
+Statewidesummaryofestimatedelkharveststatisticsforthe2016-2025huntingseasonsinWyoming. “ActiveHunters”
+excludeslicenseholderswhodidnothunt. “Bull”isanybranch-antleredadultmale,whichexcludesspikes.
+Year 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
+Licenses 71,294 70,593 70,608 69,969 73,961 74,523 77,052 77,647 81,445 84,088
+Resident 58,607 58,022 57,697 56,841 60,448 60,324 62,487 62,605 64,666 66,164
+Nonresident 12,687 12,571 12,911 13,128 13,513 14,199 14,565 15,042 16,779 17,924
+ActiveHunters 58,159 56,505 55,978 53,843 57,631 56,691 58,122 52,951 58,524 64,014
+Resident 46,478 45,139 44,298 42,036 45,743 44,253 45,306 40,399 43,663 47,701
+Nonresident 11,681 11,366 11,680 11,807 11,888 12,438 12,816 12,552 14,861 16,313
+TotalHarvest 25,852 24,535 25,091 22,644 26,491 24,333 27,011 28,353 30,744 30,568
+Resident 19,776 18,740 19,020 16,998 20,310 18,148 20,213 21,377 23,039 22,144
+Nonresident 6,076 5,795 6,071 5,646 6,181 6,185 6,798 6,976 7,705 8,424
+BullHarvest 11,007 10,618 10,590 10,453 11,320 10,385 11,288 12,150 12,474 13,188
+Resident 7,883 7,790 7,595 7,636 8,297 7,412 8,192 9,096 8,979 9,229
+Nonresident 3,124 2,828 2,995 2,817 3,023 2,973 3,096 3,054 3,495 3,959
+SpikeHarvest 1,332 995 1,183 1,173 1,100 1,340 1,254 936 1,419 1,300
+Resident 1,134 841 1,025 1,011 965 1,178 1,125 780 1,250 1,129
+Nonresident 198 154 158 162 135 162 129 156 169 171
+CowHarvest 11,559 11,006 11,142 9,647 12,045 10,735 12,351 13,012 14,591 14,064
+Resident 9,190 8,561 8,631 7,216 9,446 8,033 9,215 9,809 11,053 10,224
+Nonresident 2,369 2,445 2,511 2,431 2,599 2,702 3,136 3,203 3,538 3,840
+CalfHarvest 1,954 1,916 2,176 1,371 2,026 1,873 2,118 2,255 2,260 2,016
+Resident 1,569 1,548 1,769 1,135 1,602 1,525 1,681 1,692 1,757 1,562
+Nonresident 385 368 407 236 424 348 437 563 503 454
+HunterDays 473,068 441,933 446,017 413,827 476,924 465,236 475,995 481,168 585,346 593,012
+Resident 404,267 375,527 376,190 345,992 405,515 391,655 401,061 404,374 493,994 494,043
+Nonresident 68,801 66,406 69,827 67,835 71,409 73,581 74,934 76,794 91,352 98,969
+Days/Harvest 18.3 18.0 17.8 18.3 18.0 19.1 17.6 17.0 19.0 19.4
+Resident 20.4 20.0 19.8 20.4 20.0 21.6 19.8 18.9 21.4 22.3
+Nonresident 11.3 11.5 11.5 12.0 11.6 11.9 11.0 11.0 11.9 11.7
+HunterSuccess 44.5% 43.4% 44.8% 42.1% 46.0% 42.9% 46.5% 53.5% 52.5% 47.8%
+LimitedQuotaHarvest 15,610 15,862 15,802 14,034 16,639 14,942 17,024 18,189 19,948 19,444
+ActiveLimitedQuotaSuccess 46.1% 46.6% 45.5% 41.6% 46.7% 41.2% 45.8% 46.5% 46.2% 44.2%
+Type1-3 57.2% 56.4% 54.5% 51.6% 56.8% 49.1% 53.6% 55.6% 56.2% 53.2%
+Type4-8 42.4% 43.2% 42.8% 37.9% 43.9% 38.8% 43.2% 43.5% 43.3% 41.4%
+Type9 25.0% 31.4% 26.8% 28.5% 21.9% 20.8% 31.6% 28.0% 28.1% 27.2%
+LimitedQuotaDays/Harvest 15.6 14.5 15 16 15.4 17.6 15.3 15.2 17.2 17.6
+GeneralHarvest 10,242 8,673 9,289 8,610 9,852 9,391 9,987 10,164 10,796 11,124
+ActiveGeneralSuccess 27.5% 24.5% 27.4% 27.3% 27.6% 28.6% 29.2% 38.9% 38.2% 38.3%
+GeneralDays/Harvest 22.4 24.5 22.5 22 22.4 21.6 21.7 20.2 22.5 22.6
+HarvestWeapon-Archery
+Resident 8.4% 10.4% 9.8% 11.2% 9.6% 10.4% 10.3% 9.9% 10.1% 10.1%
+Nonresident 13.2% 13.3% 13.0% 14.9% 13.3% 13.0% 12.8% 12.0% 11.6% 14.6%
+Total 9.6% 11.1% 10.6% 12.1% 10.5% 11.0% 10.9% 10.5% 10.6% 11.2%
+HarvestWeapon-Firearm
+Resident 91.6% 89.6% 90.2% 88.8% 90.4% 89.6% 89.7% 90.1% 89.9% 89.9%
+Nonresident 86.8% 86.7% 87.0% 85.1% 86.7% 87.0% 87.2% 88.0% 88.4% 85.4%
+Total 90.4% 88.9% 89.4% 87.9% 89.5% 89.0% 89.1% 89.5% 89.4% 88.8%
+3
+
+===== PAGE 8 =====
+Table3: HarvestStatisticsbyHuntArea
+SummaryofestimatedelkharveststatisticsforeachHuntAreaandlicenseTypeforthe2025huntingseasoninWyoming. “Cross
+area”indicateslicensesvalidinorfromotherHuntAreas;forHuntArea77,“Other”indicateslicensesissuedforotherareas. “GEN”
+isGenerallicenses. “ActiveLics”(rowsabovedividingline)excludeslicensesthatwereunused. “ActiveHtrs”(rowsunderdividing
+line) excludes hunters who did not hunt. “Bull” is any branch-antlered adult male, which excludes spikes. The “Active Lics/Htrs”
+columndoesnotalwayssumbecausethetoprowslabeledwithalicenseTypecountlicenses,thebottomrowslabeledwith“Total”,
+“Resident”,or“Nonresident”counthunters,andsomehuntersholdmultiplelicenses.
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+1BlackHills
+1 97 47 12 4 2 65 1,300 67.0 20.0 99
+4 72 0 0 21 12 33 467 45.8 14.2 77
+Total 169 47 12 25 14 98 1,767 58.0 18.0
+Resident 138 35 12 22 11 80 1,425 58.0 17.8
+Nonresident 31 12 0 3 3 18 342 58.1 19.0
+2Fortification
+(129) 6 158 0 0 60 8 68 732 43.0 10.8 825
+GEN 302 139 4 13 0 156 1,285 51.7 8.2
+Total 442 139 4 73 8 224 2,017 50.7 9.0
+Resident 237 69 0 44 8 121 1,156 51.1 9.6
+Nonresident 205 70 4 29 0 103 861 50.2 8.4
+3Rawhide
+8 159 0 0 60 0 60 979 37.7 16.3 220
+GEN 472 145 18 23 7 193 3,742 40.9 19.4
+Total 613 145 18 83 7 253 4,721 41.3 18.7
+Resident 488 110 9 38 7 164 4,226 33.6 25.8
+Nonresident 125 35 9 45 0 89 495 71.2 5.6
+6IronMountain
+1 44 21 0 3 0 24 785 54.5 32.7 50
+4 26 0 0 4 0 4 249 15.4 62.2 28
+8 505 0 0 218 30 248 2,817 49.1 11.4 635
+GEN 738 300 5 30 3 338 4,536 45.8 13.4
+Total 1,236 321 5 255 33 614 8,387 49.7 13.7
+Resident 856 148 5 149 3 305 6,717 35.6 22.0
+Nonresident 380 173 0 106 30 309 1,670 81.3 5.4
+7LaramiePeak
+1 1,439 685 16 55 0 756 12,916 52.5 17.1 1,518
+2 292 98 15 8 0 121 1,677 41.4 13.9 352
+6 1,587 0 0 369 61 430 11,869 27.1 27.6 1,998
+8 2,148 0 0 916 163 1,079 21,622 50.2 20.0 2,384
+Total 5,140 783 31 1,348 224 2,386 48,084 46.4 20.2
+Resident 3,639 597 31 941 145 1,714 39,090 47.1 22.8
+Nonresident 1,501 186 0 407 79 672 8,994 44.8 13.4
+8BoulderRidge
+1 134 53 3 7 3 66 1,390 49.3 21.1 152
+8 265 0 0 123 0 123 1,859 46.4 15.1 412
+Total 377 53 3 130 3 189 3,249 50.1 17.2
+Resident 297 44 3 99 3 149 2,751 50.2 18.5
+Nonresident 80 9 0 31 0 40 498 50.0 12.4
+9SouthSnowyRange
+6 228 0 0 28 6 34 2,571 14.9 75.6 250
+(10) 7 241 0 0 94 13 107 1,707 44.4 16.0 348
+GEN 1,205 90 12 14 9 125 8,715 10.4 69.7
+Total 1,540 90 12 136 28 266 12,993 17.3 48.8
+Resident 1,296 61 8 78 22 169 11,501 13.0 68.1
+Nonresident 244 29 4 58 6 97 1,492 39.8 15.4
+10RockCreek
+6 235 0 0 37 13 50 2,185 21.3 43.7 300
+(9) 7 87 0 0 30 7 37 688 42.5 18.6 348
+GEN 1,066 175 13 23 8 219 7,114 20.5 32.5
+Total 1,274 175 13 90 28 306 9,987 24.0 32.6
+Resident 1,117 139 9 63 24 235 8,985 21.0 38.2
+Nonresident 157 36 4 27 4 71 1,002 45.2 14.1
+4
+
+===== PAGE 9 =====
+Table3(Continued)
+HarvestStatisticsbyHuntArea
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+11MedicineBowRiver
+1 190 106 4 10 2 122 1,714 64.2 14.0 202
+2 46 35 1 0 0 36 352 78.3 9.8 48
+4 82 0 0 22 5 27 495 32.9 18.3 100
+6 398 0 0 155 29 184 2,591 46.2 14.1 451
+9 78 16 5 3 0 24 848 30.8 35.3 78
+Total 729 157 10 190 36 393 6,000 53.9 15.3
+Resident 584 120 9 138 36 303 5,299 51.9 17.5
+Nonresident 145 37 1 52 0 90 701 62.1 7.8
+12KennadayPeak
+6 246 0 0 99 19 118 2,294 48.0 19.4 300
+(13,15,110) 7 252 0 0 143 11 154 1,305 61.1 8.5 396
+GEN 1,051 160 34 75 20 289 8,083 27.5 28.0
+Total 1,433 160 34 317 50 561 11,682 39.1 20.8
+Resident 1,111 109 20 211 40 380 9,839 34.2 25.9
+Nonresident 322 51 14 106 10 181 1,843 56.2 10.2
+13EncampmentRiver
+6 123 0 0 38 7 45 825 36.6 18.3 150
+(12,15,110) 7 29 0 0 4 0 4 217 13.8 54.2 396
+GEN 1,038 182 14 67 3 266 7,438 25.6 28.0
+Total 1,116 182 14 109 10 315 8,480 28.2 26.9
+Resident 882 142 6 99 7 254 6,848 28.8 27.0
+Nonresident 234 40 8 10 3 61 1,632 26.1 26.8
+15SpringCreek
+6 171 0 0 59 26 85 1,213 49.7 14.3 200
+(12,13,110) 7 14 0 0 0 0 0 70 0.0 - 396
+GEN 905 134 60 35 3 232 5,553 25.6 23.9
+Total 1,002 134 60 94 29 317 6,836 31.6 21.6
+Resident 848 93 56 77 29 255 5,841 30.1 22.9
+Nonresident 154 41 4 17 0 62 995 40.3 16.0
+16ShirleyMountain
+1 248 159 3 5 3 170 2,414 68.5 14.2 258
+2 102 70 0 0 0 70 876 68.6 12.5 102
+4 277 0 0 138 10 148 2,464 53.4 16.6 304
+6 263 0 0 79 13 92 2,219 35.0 24.1 300
+7 143 0 0 75 7 82 502 57.3 6.1 201
+Total 990 229 3 297 33 562 8,475 56.8 15.1
+Resident 807 187 3 243 28 461 7,517 57.1 16.3
+Nonresident 183 42 0 54 5 101 958 55.2 9.5
+19MuddyMountain
+1 147 78 0 8 0 86 969 58.5 11.3 152
+2 164 81 2 7 0 90 1,773 54.9 19.7 174
+4 84 0 0 20 3 23 556 27.4 24.2 126
+5 109 0 0 22 0 22 786 20.2 35.7 126
+6 190 0 0 63 3 66 1,492 34.7 22.6 225
+Total 637 159 2 120 6 287 5,576 45.1 19.4
+Resident 519 125 2 103 6 236 4,646 45.5 19.7
+Nonresident 118 34 0 17 0 51 930 43.2 18.2
+21Baggs
+6 166 0 0 73 13 86 992 51.8 11.5 201
+7 62 0 0 51 3 54 317 87.1 5.9 75
+GEN 3,045 606 234 346 74 1,260 19,341 41.4 15.3
+Total 3,121 606 234 470 90 1,400 20,650 44.9 14.8
+Resident 2,729 504 215 419 86 1,224 18,118 44.9 14.8
+Nonresident 392 102 19 51 4 176 2,532 44.9 14.4
+5
+
+===== PAGE 10 =====
+Table3(Continued)
+HarvestStatisticsbyHuntArea
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+22Ferris
+(111) 1 86 44 0 6 0 50 984 58.1 19.7 151
+2 25 9 2 2 0 13 122 52.0 9.4 25
+(111) 4 31 0 0 5 0 5 108 16.1 21.6 150
+(111) 6 170 0 0 51 4 55 891 32.4 16.2 350
+Total 283 53 2 64 4 123 2,105 43.5 17.1
+Resident 234 40 2 51 4 97 1,866 41.5 19.2
+Nonresident 49 13 0 13 0 26 239 53.1 9.2
+23Rattlesnake
+(128) 1 140 88 2 0 0 90 1,032 64.3 11.5 151
+(128) 4 180 0 0 41 10 51 1,725 28.3 33.8 200
+(128) 6 172 0 0 45 4 49 1,337 28.5 27.3 200
+9 52 14 0 0 0 14 572 26.9 40.9 52
+Total 479 102 2 86 14 204 4,666 42.6 22.9
+Resident 397 77 2 71 10 160 4,244 40.3 26.5
+Nonresident 82 25 0 15 4 44 422 53.7 9.6
+24GreenMountain
+1 199 116 2 15 0 133 1,788 66.8 13.4 203
+4 64 0 0 28 2 30 314 46.9 10.5 74
+(128) 5 157 0 0 49 4 53 1,114 33.8 21.0 176
+Total 420 116 2 92 6 216 3,216 51.4 14.9
+Resident 347 99 2 72 4 177 2,696 51.0 15.2
+Nonresident 73 17 0 20 2 39 520 53.4 13.3
+25SouthPass
+(27) 1 181 101 4 6 2 113 1,272 62.4 11.3 203
+4 93 0 0 39 0 39 514 41.9 13.2 104
+5 59 0 0 26 5 31 349 52.5 11.3 79
+6 85 0 0 38 6 44 429 51.8 9.8 102
+7 23 0 0 23 0 23 58 100.0 2.5 25
+Total 429 101 4 132 13 250 2,622 58.3 10.5
+Resident 367 86 4 105 10 205 2,251 55.9 11.0
+Nonresident 62 15 0 27 3 45 371 72.6 8.2
+27UpperSweetwater
+(25) 1 62 15 0 2 0 17 336 27.4 19.8 203
+4 73 0 0 23 7 30 533 41.1 17.8 77
+Total 134 15 0 25 7 47 869 35.1 18.5
+Resident 113 8 0 20 7 35 686 31.0 19.6
+Nonresident 21 7 0 5 0 12 183 57.1 15.2
+28ConyMountain
+4 148 0 0 27 5 32 1,040 21.6 32.5 175
+GEN 1,139 192 37 127 10 366 7,912 32.1 21.6
+Total 1,243 192 37 154 15 398 8,952 32.0 22.5
+Resident 1,176 176 37 138 15 366 8,485 31.1 23.2
+Nonresident 67 16 0 16 0 32 467 47.8 14.6
+30AspenMountain
+1 43 38 0 0 0 38 308 88.4 8.1 45
+4 104 0 0 56 8 64 685 61.5 10.7 106
+Total 147 38 0 56 8 102 993 69.4 9.7
+Resident 115 29 0 41 8 78 827 67.8 10.6
+Nonresident 32 9 0 15 0 24 166 75.0 6.9
+31LittleMountain
+1 40 34 0 0 0 34 619 85.0 18.2 40
+4 99 0 0 47 4 51 685 51.5 13.4 103
+Total 139 34 0 47 4 85 1,304 61.2 15.3
+Resident 115 28 0 43 4 75 1,146 65.2 15.3
+Nonresident 24 6 0 4 0 10 158 41.7 15.8
+6
+
+===== PAGE 11 =====
+Table3(Continued)
+HarvestStatisticsbyHuntArea
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+32PineMountain
+1 42 34 0 0 0 34 453 81.0 13.3 42
+4 142 0 0 73 6 79 1,026 55.6 13.0 151
+9 18 0 0 3 0 3 186 16.7 62.0 26
+Total 202 34 0 76 6 116 1,665 57.4 14.4
+Resident 162 29 0 65 6 100 1,380 61.7 13.8
+Nonresident 40 5 0 11 0 16 285 40.0 17.8
+33MiddleFork
+1 184 55 3 5 0 63 2,170 34.2 34.4 203
+4 93 0 0 19 3 22 657 23.7 29.9 106
+6 142 0 0 27 8 35 850 24.6 24.3 189
+Total 402 55 3 51 11 120 3,677 29.9 30.6
+Resident 296 41 0 32 8 81 3,078 27.4 38.0
+Nonresident 106 14 3 19 3 39 599 36.8 15.4
+34UpperPowderRiver
+1 730 191 8 24 24 247 10,283 33.8 41.6 803
+6 555 0 0 213 10 223 3,953 40.2 17.7 665
+Total 1,267 191 8 237 34 470 14,236 37.1 30.3
+Resident 874 106 8 176 34 324 11,719 37.1 36.2
+Nonresident 393 85 0 61 0 146 2,517 37.2 17.2
+35HunterMesa
+1 136 36 4 4 0 44 1,622 32.4 36.9 150
+4 160 0 0 16 0 16 1,639 10.0 102.4 175
+6 187 0 0 56 10 66 1,316 35.3 19.9 253
+9 69 13 4 0 0 17 799 24.6 47.0 78
+Total 540 49 8 76 10 143 5,376 26.5 37.6
+Resident 409 34 8 52 10 104 4,439 25.4 42.7
+Nonresident 131 15 0 24 0 39 937 29.8 24.0
+36RockCreek
+4 196 0 0 25 3 28 1,474 14.3 52.6 264
+6 202 0 0 23 4 27 1,147 13.4 42.5 248
+9 65 4 0 0 0 4 575 6.2 143.8 78
+GEN 456 74 3 2 7 86 2,722 18.9 31.7
+Total 820 78 3 50 14 145 5,918 17.7 40.8
+Resident 584 53 3 28 10 94 4,420 16.1 47.0
+Nonresident 236 25 0 22 4 51 1,498 21.6 29.4
+37Goose
+6 384 0 0 72 15 87 3,074 22.7 35.3 498
+9 139 20 0 4 2 26 1,354 18.7 52.1 148
+GEN 1,162 133 5 25 6 169 8,674 14.5 51.3
+Total 1,577 153 5 101 23 282 13,102 17.9 46.5
+Resident 1,426 141 5 89 20 255 12,175 17.9 47.7
+Nonresident 151 12 0 12 3 27 927 17.9 34.3
+38Tongue
+1 354 95 2 16 2 115 2,647 32.5 23.0 370
+4 490 0 0 163 16 179 3,560 36.5 19.9 553
+6 37 0 0 11 7 18 224 48.6 12.4 75
+9 244 79 14 2 0 95 2,725 38.9 28.7 251
+Total 1,125 174 16 192 25 407 9,156 36.2 22.5
+Resident 937 115 14 140 16 285 7,970 30.4 28.0
+Nonresident 188 59 2 52 9 122 1,186 64.9 9.7
+39DeerCreek
+1 212 73 6 26 2 107 1,586 50.5 14.8 214
+4 150 0 0 72 2 74 729 49.3 9.9 164
+6 69 0 0 25 0 25 427 36.2 17.1 74
+9 97 15 4 6 0 25 1,231 25.8 49.2 101
+Total 503 88 10 129 4 231 3,973 45.9 17.2
+Resident 417 62 8 118 2 190 3,453 45.6 18.2
+Nonresident 86 26 2 11 2 41 520 47.7 12.7
+7
+
+===== PAGE 12 =====
+Table3(Continued)
+HarvestStatisticsbyHuntArea
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+40HorseCreek
+1 173 59 0 0 0 59 1,241 34.1 21.0 187
+4 114 0 0 27 4 31 1,258 27.2 40.6 127
+6 108 0 0 20 2 22 778 20.4 35.4 125
+9 74 19 0 0 0 19 738 25.7 38.8 76
+Total 441 78 0 47 6 131 4,015 29.7 30.6
+Resident 362 62 0 38 6 106 3,475 29.3 32.8
+Nonresident 79 16 0 9 0 25 540 31.6 21.6
+41MedicineLodge
+1 236 67 6 13 0 86 1,564 36.4 18.2 255
+2 72 36 2 0 0 38 463 52.8 12.2 76
+3 23 20 0 0 0 20 145 87.0 7.2 27
+4 305 0 0 60 15 75 2,115 24.6 28.2 350
+6 70 0 0 30 10 40 365 57.1 9.1 101
+7 156 0 0 65 10 75 744 48.1 9.9 201
+9 104 19 3 0 0 22 971 21.2 44.1 104
+Total 869 142 11 168 35 356 6,367 41.0 17.9
+Resident 642 88 11 120 31 250 5,033 38.9 20.1
+Nonresident 227 54 0 48 4 106 1,334 46.7 12.6
+45PaintRockCreek
+1 296 121 6 8 2 137 2,206 46.3 16.1 306
+4 207 0 0 44 5 49 1,345 23.7 27.4 249
+5 180 0 0 66 9 75 1,037 41.7 13.8 201
+6 23 0 0 0 0 0 190 0.0 - 50
+7 38 0 0 16 2 18 151 47.4 8.4 50
+9 170 33 0 2 0 35 1,824 20.6 52.1 183
+Total 903 154 6 136 18 314 6,753 34.8 21.5
+Resident 742 118 6 102 13 239 5,798 32.2 24.3
+Nonresident 161 36 0 34 5 75 955 46.6 12.7
+47CopperMountain
+1 116 39 0 3 0 42 783 36.2 18.6 136
+6 39 0 0 4 0 4 238 10.3 59.5 46
+Total 143 39 0 7 0 46 1,021 32.2 22.2
+Resident 108 35 0 3 0 38 799 35.2 21.0
+Nonresident 35 4 0 4 0 8 222 22.9 27.8
+48UpperNowood
+1 353 128 12 16 4 160 2,603 45.3 16.3 390
+4 64 0 0 12 0 12 403 18.8 33.6 75
+6 467 0 0 186 0 186 3,074 39.8 16.5 553
+7 219 0 0 52 10 62 899 28.3 14.5 255
+Total 1,040 128 12 266 14 420 6,979 40.4 16.6
+Resident 625 89 12 133 10 244 4,482 39.0 18.4
+Nonresident 415 39 0 133 4 176 2,497 42.4 14.2
+49OtterCreek
+1 317 120 6 16 0 142 3,105 44.8 21.9 354
+4 102 0 0 42 5 47 1,103 46.1 23.5 140
+6 248 0 0 73 0 73 1,761 29.4 24.1 272
+7 235 0 0 118 20 138 1,165 58.7 8.4 318
+Total 824 120 6 249 25 400 7,134 48.5 17.8
+Resident 467 97 6 127 17 247 5,068 52.9 20.5
+Nonresident 357 23 0 122 8 153 2,066 42.9 13.5
+51Sunlight-Crandall
+1 123 56 0 2 0 58 762 47.2 13.1 123
+2 40 11 0 0 0 11 324 27.5 29.5 40
+4 46 0 0 19 5 24 209 52.2 8.7 48
+9 71 25 0 2 0 27 710 38.0 26.3 81
+Total 281 92 0 23 5 120 2,005 42.7 16.7
+Resident 232 67 0 17 4 88 1,726 37.9 19.6
+Nonresident 49 25 0 6 1 32 279 65.3 8.7
+8
+
+===== PAGE 13 =====
+Table3(Continued)
+HarvestStatisticsbyHuntArea
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+54BaldRidge
+1 49 30 0 1 0 31 376 63.3 12.1 51
+2 26 16 2 2 0 20 179 76.9 8.9 26
+3 23 17 0 0 0 17 152 73.9 8.9 25
+6 76 0 0 41 0 41 356 53.9 8.7 99
+7 93 0 0 65 9 74 566 79.6 7.6 102
+(65) 9 34 12 0 0 0 12 313 35.3 26.1 40
+Total 284 75 2 109 9 195 1,942 68.7 10.0
+Resident 233 60 2 92 6 160 1,613 68.7 10.1
+Nonresident 51 15 0 17 3 35 329 68.6 9.4
+55Grinnell
+(56) 1 66 34 0 2 0 36 511 54.5 14.2 81
+9 24 4 0 0 0 4 233 16.7 58.2 26
+Total 91 38 0 2 0 40 744 44.0 18.6
+Resident 71 24 0 2 0 26 643 36.6 24.7
+Nonresident 20 14 0 0 0 14 101 70.0 7.2
+56WapitiRidge
+1 19 11 0 0 0 11 113 57.9 10.3 20
+6 170 0 0 33 2 35 1,168 20.6 33.4 201
+7 167 0 0 51 8 59 1,011 35.3 17.1 199
+9 25 8 0 0 0 8 150 32.0 18.8 30
+GEN 334 83 6 10 0 99 1,904 29.6 19.2
+Total 661 102 6 94 10 212 4,346 32.1 20.5
+Resident 511 78 6 75 5 164 3,521 32.1 21.5
+Nonresident 150 24 0 19 5 48 825 32.0 17.2
+58SageCreek
+1 39 30 0 0 0 30 303 76.9 10.1 39
+6 257 0 0 128 10 138 1,640 53.7 11.9 301
+Total 294 30 0 128 10 168 1,943 57.1 11.6
+Resident 231 22 0 93 6 121 1,674 52.4 13.8
+Nonresident 63 8 0 35 4 47 269 74.6 5.7
+59BoulderBasin
+1 13 12 0 0 0 12 101 92.3 8.4 15
+6 151 0 0 88 0 88 1,162 58.3 13.2 199
+7 36 0 0 6 0 6 212 16.7 35.3 50
+9 21 9 0 0 0 9 145 42.9 16.1 24
+GEN 433 136 10 46 0 192 2,628 44.3 13.7
+Total 605 157 10 140 0 307 4,248 50.7 13.8
+Resident 454 89 10 124 0 223 3,417 49.1 15.3
+Nonresident 151 68 0 16 0 84 831 55.6 9.9
+60Thorofare
+9 17 4 0 0 0 4 79 23.5 19.8 20
+GEN 227 143 3 4 0 150 1,123 66.1 7.5
+Total 243 147 3 4 0 154 1,202 63.4 7.8
+Resident 75 43 3 0 0 46 401 61.3 8.7
+Nonresident 168 104 0 4 0 108 801 64.3 7.4
+61NorthGreybullRiver
+1 148 96 0 2 0 98 967 66.2 9.9 153
+2 50 30 0 0 0 30 308 60.0 10.3 51
+4 95 0 0 34 5 39 413 41.1 10.6 100
+6 248 0 0 127 21 148 974 59.7 6.6 298
+7 446 0 0 191 20 211 2,189 47.3 10.4 502
+(62) 9 23 11 0 0 0 11 196 47.8 17.8 25
+Total 955 137 0 354 46 537 5,047 56.2 9.4
+Resident 500 111 0 175 26 312 3,117 62.4 10.0
+Nonresident 455 26 0 179 20 225 1,930 49.5 8.6
+9
+
+===== PAGE 14 =====
+Table3(Continued)
+HarvestStatisticsbyHuntArea
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+62SouthGreybullRiver
+(61) 1 125 74 2 2 0 78 1,117 62.4 14.3 282
+4 67 0 0 17 0 17 540 25.4 31.8 79
+(63) 5 145 0 0 86 6 92 1,038 63.4 11.3 174
+(61) 9 0 0 0 0 0 0 0 0.0 - 25
+Total 337 74 2 105 6 187 2,695 55.5 14.4
+Resident 278 58 2 74 6 140 2,257 50.4 16.1
+Nonresident 59 16 0 31 0 47 438 79.7 9.3
+63WoodRiver-GooseberryCreek
+(64) 1 189 95 0 7 0 102 1,305 54.0 12.8 204
+(64) 2 36 26 0 0 0 26 192 72.2 7.4 36
+(64) 3 67 38 0 0 0 38 450 56.7 11.8 77
+4 92 0 0 39 6 45 676 48.9 15.0 100
+(62) 5 33 0 0 2 0 2 97 6.1 48.5 174
+6 157 0 0 59 6 65 1,276 41.4 19.6 202
+Total 538 159 0 107 12 278 3,996 51.7 14.4
+Resident 439 122 0 73 12 207 3,482 47.2 16.8
+Nonresident 99 37 0 34 0 71 514 71.7 7.2
+64OwlCreek
+(63) 1 45 9 0 2 0 11 269 24.4 24.5 204
+(63) 2 0 0 0 0 0 0 0 0.0 - 36
+(63) 3 20 2 0 0 0 2 122 10.0 61.0 77
+6 183 0 0 60 6 66 1,116 36.1 16.9 253
+7 257 0 0 115 3 118 1,430 45.9 12.1 300
+Total 473 11 0 177 9 197 2,937 41.6 14.9
+Resident 329 11 0 116 5 132 2,300 40.1 17.4
+Nonresident 144 0 0 61 4 65 637 45.1 9.8
+65HeartMountain
+(54) 1 29 8 0 0 0 8 291 27.6 36.4 80
+4 102 0 0 7 3 10 987 9.8 98.7 150
+6 117 0 0 32 3 35 619 29.9 17.7 123
+7 169 0 0 34 3 37 1,057 21.9 28.6 247
+(54) 9 2 0 0 0 0 0 8 0.0 - 40
+Total 386 8 0 73 9 90 2,962 23.3 32.9
+Resident 243 8 0 26 9 43 2,286 17.7 53.2
+Nonresident 143 0 0 47 0 47 676 32.9 14.4
+66Basin
+6 130 0 0 31 5 36 1,140 27.7 31.7 151
+GEN 153 27 3 10 0 40 794 26.1 19.9
+Total 259 27 3 41 5 76 1,934 29.3 25.4
+Resident 224 19 3 41 2 65 1,785 29.0 27.5
+Nonresident 35 8 0 0 3 11 149 31.4 13.5
+67WigginsFork
+4 347 0 0 148 33 181 2,701 52.2 14.9 398
+6 357 0 0 123 17 140 2,263 39.2 16.2 450
+7 357 0 0 113 17 130 2,877 36.4 22.1 451
+(68,69) 9 133 31 3 0 1 35 906 26.3 25.9 153
+GEN 1,313 447 12 8 0 467 9,067 35.6 19.4
+Total 2,224 478 15 392 68 953 17,814 42.9 18.7
+Resident 1,732 334 14 307 47 702 14,577 40.5 20.8
+Nonresident 492 144 1 85 21 251 3,237 51.0 12.9
+68WarmSprings
+6 87 0 0 50 2 52 607 59.8 11.7 98
+(67,69) 9 37 4 0 1 0 5 265 13.5 53.0 153
+GEN 572 129 10 10 0 149 4,935 26.0 33.1
+Total 670 133 10 61 2 206 5,807 30.7 28.2
+Resident 515 98 6 46 2 152 4,573 29.5 30.1
+Nonresident 155 35 4 15 0 54 1,234 34.8 22.9
+10
+
+===== PAGE 15 =====
+Table3(Continued)
+HarvestStatisticsbyHuntArea
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+69WhiskeyMountain
+6 39 0 0 19 9 28 219 71.8 7.8 49
+(67,68) 9 1 0 0 0 0 0 3 0.0 - 153
+GEN 202 70 6 11 0 87 1,039 43.1 11.9
+Total 236 70 6 30 9 115 1,261 48.7 11.0
+Resident 191 51 6 27 9 93 1,058 48.7 11.4
+Nonresident 45 19 0 3 0 22 203 48.9 9.2
+70BuffaloFork
+(82,81) 4 0 0 0 0 0 0 0 0.0 - 40
+GEN 528 215 0 3 0 218 2,674 41.3 12.3
+Total 528 215 0 3 0 218 2,674 41.3 12.3
+Resident 355 111 0 3 0 114 1,982 32.1 17.4
+Nonresident 173 104 0 0 0 104 692 60.1 6.7
+71PacificCreek
+GEN 271 103 0 5 0 108 1,535 39.9 14.2
+Total 271 103 0 5 0 108 1,535 39.9 14.2
+Resident 175 45 0 5 0 50 1,085 28.6 21.7
+Nonresident 96 58 0 0 0 58 450 60.4 7.8
+73Targhee-Alta
+6 22 0 0 2 0 2 212 9.1 106.0 33
+GEN 132 37 12 6 0 55 986 41.7 17.9
+Total 143 37 12 8 0 57 1,198 39.9 21.0
+Resident 109 25 12 6 0 43 927 39.4 21.6
+Nonresident 34 12 0 2 0 14 271 41.2 19.4
+75SnakeRiver
+4 8 0 0 5 0 5 30 62.5 6.0 10
+6 9 0 0 8 0 8 67 88.9 8.4 10
+Total 17 0 0 13 0 13 97 76.5 7.5
+Resident 14 0 0 11 0 11 87 78.6 7.9
+Nonresident 3 0 0 2 0 2 10 66.7 5.0
+77NationalElkRefuge
+(Other) 1 0 0 0 0 0 0 0 0.0 -
+(Other) 2 3 0 0 0 0 0 11 0.0 -
+(Other) 3 0 0 0 0 0 0 0 0.0 -
+(Other) 4 11 0 0 0 0 0 27 0.0 -
+(Other) 5 0 0 0 0 0 0 0 0.0 -
+6 89 0 0 25 6 31 405 34.8 13.1 101
+(Other) 6 11 0 0 3 0 3 43 27.3 14.3
+(Other) 7 6 0 0 0 0 0 15 0.0 -
+(Other) 9 0 0 0 0 0 0 0 0.0 -
+GEN 70 2 0 0 0 2 232 2.9 116.0
+Total 186 2 0 28 6 36 733 19.4 20.4
+Resident 139 2 0 16 0 18 549 12.9 30.5
+Nonresident 47 0 0 12 6 18 184 38.3 10.2
+78Wilson
+1 55 36 0 0 0 36 337 65.5 9.4 77
+2 43 20 0 2 0 22 286 51.2 13.0 51
+6 116 0 0 35 3 38 1,041 32.8 27.4 174
+GEN 24 7 0 3 0 10 272 41.7 27.2
+Total 233 63 0 40 3 106 1,936 45.5 18.3
+Resident 166 45 0 30 3 78 1,576 47.0 20.2
+Nonresident 67 18 0 10 0 28 360 41.8 12.9
+80SheepCreek
+6 20 0 0 0 0 0 107 0.0 - 25
+GEN 67 7 0 0 0 7 389 10.4 55.6
+Total 87 7 0 0 0 7 496 8.0 70.9
+Resident 80 7 0 0 0 7 473 8.8 67.6
+Nonresident 7 0 0 0 0 0 23 0.0 -
+11
+
+===== PAGE 16 =====
+Table3(Continued)
+HarvestStatisticsbyHuntArea
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+81SpreadCreek
+(82,70) 4 2 0 0 0 0 0 5 0.0 - 40
+GEN 529 142 3 2 0 147 3,030 27.8 20.6
+Total 531 142 3 2 0 147 3,035 27.7 20.6
+Resident 373 84 3 2 0 89 2,162 23.9 24.3
+Nonresident 158 58 0 0 0 58 873 36.7 15.1
+82CrystalPeak
+(70,81) 4 29 0 0 13 0 13 134 44.8 10.3 40
+GEN 292 121 7 6 0 134 1,527 45.9 11.4
+Total 318 121 7 19 0 147 1,661 46.2 11.3
+Resident 257 86 7 18 0 111 1,429 43.2 12.9
+Nonresident 61 35 0 1 0 36 232 59.0 6.4
+83FishCreek
+GEN 327 114 2 0 0 116 2,219 35.5 19.1
+Total 327 114 2 0 0 116 2,219 35.5 19.1
+Resident 269 83 2 0 0 85 1,908 31.6 22.4
+Nonresident 58 31 0 0 0 31 311 53.4 10.0
+84LowerHoback
+1 31 22 0 0 0 22 110 71.0 5.0 100
+6 332 0 0 83 30 113 2,098 34.0 18.6 402
+(85,87) 7 120 0 0 64 0 64 519 53.3 8.1 399
+GEN 988 199 4 85 12 300 5,905 30.4 19.7
+Total 1,343 221 4 232 42 499 8,632 37.2 17.3
+Resident 962 89 0 196 22 307 6,574 31.9 21.4
+Nonresident 381 132 4 36 20 192 2,058 50.4 10.7
+85FallCreek
+6 84 0 0 28 4 32 612 38.1 19.1 100
+(84,87) 7 9 0 0 4 0 4 47 44.4 11.8 250
+GEN 692 134 0 73 15 222 4,708 32.1 21.2
+Total 733 134 0 105 19 258 5,367 35.2 20.8
+Resident 620 107 0 99 19 225 4,671 36.3 20.8
+Nonresident 113 27 0 6 0 33 696 29.2 21.1
+86MonumentRidge
+6 129 0 0 45 7 52 715 40.3 13.8 150
+GEN 623 95 18 56 6 175 3,577 28.1 20.4
+Total 723 95 18 101 13 227 4,292 31.4 18.9
+Resident 425 33 6 44 10 93 2,574 21.9 27.7
+Nonresident 298 62 12 57 3 134 1,718 45.0 12.8
+87RaspberryRidge
+1 7 4 0 0 0 4 45 57.1 11.2 11
+6 26 0 0 14 0 14 59 53.8 4.2 51
+7 106 0 0 30 4 34 893 32.1 26.3 149
+GEN 381 49 0 25 6 80 2,470 21.0 30.9
+Total 492 53 0 69 10 132 3,467 26.8 26.3
+Resident 364 41 0 53 10 104 2,651 28.6 25.5
+Nonresident 128 12 0 16 0 28 816 21.9 29.1
+88GreysFeedground
+1 57 11 4 15 2 32 422 56.1 13.2 80
+Total 57 11 4 15 2 32 422 56.1 13.2
+Resident 47 8 4 13 2 27 365 57.4 13.5
+Nonresident 10 3 0 2 0 5 57 50.0 11.4
+89LowerGreysRiver
+GEN 918 148 24 78 3 253 5,163 27.6 20.4
+Total 918 148 24 78 3 253 5,163 27.6 20.4
+Resident 664 79 20 70 3 172 3,622 25.9 21.1
+Nonresident 254 69 4 8 0 81 1,541 31.9 19.0
+12
+
+===== PAGE 17 =====
+Table3(Continued)
+HarvestStatisticsbyHuntArea
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+90UpperGreysRiver
+6 41 0 0 2 2 4 362 9.8 90.5 50
+GEN 615 87 3 19 3 112 3,983 18.2 35.6
+Total 632 87 3 21 5 116 4,345 18.4 37.5
+Resident 474 56 3 21 5 85 3,202 17.9 37.7
+Nonresident 158 31 0 0 0 31 1,143 19.6 36.9
+91SaltRiver
+1 97 38 2 15 4 59 917 60.8 15.5 101
+6 283 0 0 126 45 171 2,379 60.4 13.9 351
+7 86 0 0 50 0 50 446 58.1 8.9 101
+GEN 912 154 12 67 3 236 5,372 25.9 22.8
+Total 1,283 192 14 258 52 516 9,114 40.2 17.7
+Resident 1,080 143 14 225 49 431 8,074 39.9 18.7
+Nonresident 203 49 0 33 3 85 1,040 41.9 12.2
+92Piney-HorseCreek
+6 435 0 0 179 28 207 3,452 47.6 16.7 500
+GEN 976 181 5 93 11 290 7,142 29.7 24.6
+Total 1,271 181 5 272 39 497 10,594 39.1 21.3
+Resident 986 131 5 216 30 382 9,076 38.7 23.8
+Nonresident 285 50 0 56 9 115 1,518 40.4 13.2
+93WaterdogLakes
+1 183 58 2 22 2 84 1,720 45.9 20.5 200
+6 234 0 0 70 8 78 1,656 33.3 21.2 274
+8 18 0 0 0 0 0 54 0.0 - 38
+Total 394 58 2 92 10 162 3,430 41.1 21.2
+Resident 240 45 2 47 5 99 2,546 41.2 25.7
+Nonresident 154 13 0 45 5 63 884 40.9 14.0
+94SouthPiney
+6 429 0 0 98 15 113 4,407 26.3 39.0 500
+7 116 0 0 45 3 48 788 41.4 16.4 151
+GEN 1,286 209 46 110 22 387 10,962 30.1 28.3
+Total 1,611 209 46 253 40 548 16,157 34.0 29.5
+Resident 1,301 128 38 187 40 393 14,145 30.2 36.0
+Nonresident 310 81 8 66 0 155 2,012 50.0 13.0
+95GreenRiver
+1 241 50 3 29 3 85 2,294 35.3 27.0 272
+2 16 12 0 0 0 12 68 75.0 5.7 19
+4 120 0 0 50 0 50 951 41.7 19.0 155
+5 20 0 0 16 1 17 123 85.0 7.2 24
+6 24 0 0 5 0 5 144 20.8 28.8 25
+Total 386 62 3 100 4 169 3,580 43.8 21.2
+Resident 294 41 3 75 3 122 2,772 41.5 22.7
+Nonresident 92 21 0 25 1 47 808 51.1 17.2
+96NewFork
+1 248 48 6 18 0 72 2,166 29.0 30.1 277
+4 127 0 0 17 2 19 1,198 15.0 63.1 149
+6 124 0 0 22 7 29 1,129 23.4 38.9 150
+8 0 0 0 0 0 0 0 0.0 - 21
+GEN 225 23 0 6 6 35 1,955 15.6 55.9
+Total 647 71 6 63 15 155 6,448 24.0 41.6
+Resident 447 36 0 47 13 96 5,351 21.5 55.7
+Nonresident 200 35 6 16 2 59 1,097 29.5 18.6
+97Pinedale
+1 213 75 3 8 3 89 1,831 41.8 20.6 251
+6 154 0 0 30 4 34 1,215 22.1 35.7 200
+GEN 186 11 0 6 0 17 1,193 9.1 70.2
+Total 497 86 3 44 7 140 4,239 28.2 30.3
+Resident 373 39 3 41 7 90 3,586 24.1 39.8
+Nonresident 124 47 0 3 0 50 653 40.3 13.1
+13
+
+===== PAGE 18 =====
+Table3(Continued)
+HarvestStatisticsbyHuntArea
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+98Boulder
+1 347 129 16 19 4 168 2,792 48.4 16.6 359
+4 101 0 0 30 3 33 773 32.7 23.4 123
+6 260 0 0 100 10 110 1,835 42.3 16.7 301
+8 10 0 0 0 0 0 34 0.0 - 18
+GEN 464 49 3 26 3 81 2,785 17.5 34.4
+Total 1,089 178 19 175 20 392 8,219 36.0 21.0
+Resident 947 146 19 149 17 331 7,364 35.0 22.2
+Nonresident 142 32 0 26 3 61 855 43.0 14.0
+99BigSandy
+1 148 87 4 8 0 99 1,241 66.9 12.5 150
+4 160 0 0 47 7 54 1,158 33.8 21.4 176
+Total 307 87 4 55 7 153 2,399 49.8 15.7
+Resident 255 70 4 41 5 120 2,141 47.1 17.8
+Nonresident 52 17 0 14 2 33 258 63.5 7.8
+100Steamboat
+1 201 167 2 4 2 175 1,267 87.1 7.2 203
+2 102 59 15 0 2 76 596 74.5 7.8 102
+4 98 0 0 63 0 63 378 64.3 6.0 102
+5 147 0 0 91 12 103 675 70.1 6.6 151
+(25) 7 25 0 0 8 0 8 105 32.0 13.1 53
+Total 569 226 17 166 16 425 3,021 74.7 7.1
+Resident 474 186 9 139 16 350 2,584 73.8 7.4
+Nonresident 95 40 8 27 0 75 437 78.9 5.8
+102WestGreenRiver
+6 249 0 0 80 29 109 1,911 43.8 17.5 300
+7 97 0 0 54 10 64 354 66.0 5.5 155
+GEN 1,413 170 43 127 46 386 9,246 27.3 24.0
+Total 1,612 170 43 261 85 559 11,511 34.7 20.6
+Resident 1,381 120 31 205 76 432 10,010 31.3 23.2
+Nonresident 231 50 12 56 9 127 1,501 55.0 11.8
+103RaymondMountain
+6 199 0 0 63 29 92 941 46.2 10.2 251
+GEN 714 87 30 75 24 216 3,662 30.3 17.0
+Total 862 87 30 138 53 308 4,603 35.7 14.9
+Resident 736 67 30 105 41 243 3,925 33.0 16.2
+Nonresident 126 20 0 33 12 65 678 51.6 10.4
+104Lincoln
+6 412 0 0 95 34 129 2,997 31.3 23.2 500
+(105) 7 160 0 0 73 42 115 525 71.9 4.6 200
+GEN 1,226 182 36 110 16 344 8,121 28.1 23.6
+Total 1,642 182 36 278 92 588 11,643 35.8 19.8
+Resident 1,343 132 32 236 70 470 10,145 35.0 21.6
+Nonresident 299 50 4 42 22 118 1,498 39.5 12.7
+105CarterLease
+(106) 1 0 0 0 0 0 0 0 0.0 - 53
+(104) 6 104 0 0 18 3 21 638 20.2 30.4 553
+(104) 7 6 0 0 0 0 0 19 0.0 - 200
+GEN 803 66 50 61 16 193 5,789 24.0 30.0
+Total 855 66 50 79 19 214 6,446 25.0 30.1
+Resident 829 51 50 78 18 197 6,340 23.8 32.2
+Nonresident 26 15 0 1 1 17 106 65.4 6.2
+106Uinta
+(105) 1 48 18 2 6 0 26 516 54.2 19.8 53
+4 129 0 0 44 0 44 1,228 34.1 27.9 153
+7 575 0 0 218 44 262 4,150 45.6 15.8 701
+GEN 889 173 13 104 3 293 5,553 33.0 19.0
+Total 1,532 191 15 372 47 625 11,447 40.8 18.3
+Resident 1,286 148 13 286 35 482 10,082 37.5 20.9
+Nonresident 246 43 2 86 12 143 1,365 58.1 9.5
+14
+
+===== PAGE 19 =====
+Table3(Continued)
+HarvestStatisticsbyHuntArea
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+107HickeyMountain
+4 153 0 0 38 18 56 1,039 36.6 18.6 201
+7 35 0 0 24 0 24 122 68.6 5.1 50
+GEN 582 43 9 28 6 86 4,149 14.8 48.2
+Total 739 43 9 90 24 166 5,310 22.5 32.0
+Resident 689 32 9 82 20 143 5,143 20.8 36.0
+Nonresident 50 11 0 8 4 23 167 46.0 7.3
+108SouthRawlins
+1 121 103 0 5 0 108 1,032 89.3 9.6 126
+4 83 0 0 43 8 51 411 61.4 8.1 101
+6 231 0 0 158 8 166 1,633 71.9 9.8 300
+Total 398 103 0 206 16 325 3,076 81.7 9.5
+Resident 304 83 0 152 14 249 2,746 81.9 11.0
+Nonresident 94 20 0 54 2 76 330 80.9 4.3
+110UpperPlatteRiver
+6 269 0 0 78 3 81 2,382 30.1 29.4 303
+(12,13,15) 7 46 0 0 21 0 21 264 45.7 12.6 396
+GEN 1,986 279 73 123 19 494 14,606 24.9 29.6
+Total 2,164 279 73 222 22 596 17,252 27.5 28.9
+Resident 1,985 254 69 195 22 540 15,860 27.2 29.4
+Nonresident 179 25 4 27 0 56 1,392 31.3 24.9
+111Seminoe
+(22) 1 80 54 0 0 0 54 615 67.5 11.4 151
+2 26 8 0 0 0 8 127 30.8 15.9 26
+(22) 4 121 0 0 42 0 42 738 34.7 17.6 150
+(22) 6 201 0 0 55 6 61 1,120 30.3 18.4 350
+Total 379 62 0 97 6 165 2,600 43.5 15.8
+Resident 307 45 0 85 4 134 2,313 43.6 17.3
+Nonresident 72 17 0 12 2 31 287 43.1 9.3
+113RochelleHills
+1 53 42 0 0 0 42 390 79.2 9.3 55
+3 148 0 45 71 13 129 596 87.2 4.6 150
+8 218 0 0 138 40 178 1,112 81.7 6.2 279
+Total 401 42 45 209 53 349 2,098 87.0 6.0
+Resident 309 31 34 142 51 258 1,635 83.5 6.3
+Nonresident 92 11 11 67 2 91 463 98.9 5.1
+116NorthBlackHills
+1 86 25 8 6 0 39 540 45.3 13.8 100
+8 518 0 0 129 42 171 4,480 33.0 26.2 672
+GEN 814 208 15 18 0 241 6,631 29.6 27.5
+Total 1,353 233 23 153 42 451 11,651 33.3 25.8
+Resident 846 132 21 87 11 251 8,177 29.7 32.6
+Nonresident 507 101 2 66 31 200 3,474 39.4 17.4
+117SouthBlackHills
+1 454 200 22 48 7 277 5,682 61.0 20.5 502
+3 299 4 16 62 6 88 4,619 29.4 52.5 350
+6 128 0 0 33 4 37 1,631 28.9 44.1 150
+8 614 0 0 229 33 262 5,537 42.7 21.1 712
+Total 1,417 204 38 372 50 664 17,469 46.9 26.3
+Resident 995 159 34 245 40 478 14,046 48.0 29.4
+Nonresident 422 45 4 127 10 186 3,423 44.1 18.4
+118ShamrockHills
+1 78 52 0 0 0 52 569 66.7 10.9 78
+4 45 0 0 23 2 25 197 55.6 7.9 50
+6 69 0 0 33 2 35 287 50.7 8.2 74
+Total 176 52 0 56 4 112 1,053 63.6 9.4
+Resident 146 46 0 43 4 93 913 63.7 9.8
+Nonresident 30 6 0 13 0 19 140 63.3 7.4
+15
+
+===== PAGE 20 =====
+Table3(Continued)
+HarvestStatisticsbyHuntArea
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+120BuffaloCreek
+1 169 104 6 2 0 112 1,664 66.3 14.9 177
+4 112 0 0 33 4 37 1,020 33.0 27.6 125
+6 112 0 0 39 4 43 884 38.4 20.6 125
+Total 344 104 6 74 8 192 3,568 55.8 18.6
+Resident 282 84 4 67 8 163 3,223 57.8 19.8
+Nonresident 62 20 2 7 0 29 345 46.8 11.9
+122PineRidge
+1 125 73 0 9 0 82 765 65.6 9.3 154
+2 108 68 3 0 0 71 357 65.7 5.0 134
+6 96 0 0 55 0 55 331 57.3 6.0 128
+8 120 0 0 80 0 80 286 66.7 3.6 162
+Total 392 141 3 144 0 288 1,739 73.5 6.0
+Resident 174 54 3 73 0 130 1,058 74.7 8.1
+Nonresident 218 87 0 71 0 158 681 72.5 4.3
+123BlackThunder
+1 146 98 0 0 0 98 1,170 67.1 11.9 154
+4 83 0 0 31 7 38 372 45.8 9.8 101
+6 95 0 0 18 2 20 839 21.1 42.0 101
+8 165 0 0 110 0 110 469 66.7 4.3 179
+Total 436 98 0 159 9 266 2,850 61.0 10.7
+Resident 297 72 0 98 6 176 2,368 59.3 13.5
+Nonresident 139 26 0 61 3 90 482 64.7 5.4
+124PowderRim
+1 104 87 0 0 0 87 1,045 83.7 12.0 108
+4 133 0 0 86 16 102 643 76.7 6.3 151
+6 39 0 0 27 4 31 176 79.5 5.7 52
+Total 270 87 0 113 20 220 1,864 81.5 8.5
+Resident 220 67 0 96 15 178 1,656 80.9 9.3
+Nonresident 50 20 0 17 5 42 208 84.0 5.0
+125ElkMountain
+1 172 118 5 0 3 126 792 73.3 6.3 203
+6 162 0 0 92 0 92 747 56.8 8.1 199
+Total 297 118 5 92 3 218 1,539 73.4 7.1
+Resident 157 70 5 35 0 110 986 70.1 9.0
+Nonresident 140 48 0 57 3 108 553 77.1 5.1
+126LostSprings
+8 393 0 0 151 10 161 2,348 41.0 14.6 464
+GEN 598 159 23 22 2 206 4,522 34.4 22.0
+Total 955 159 23 173 12 367 6,870 38.4 18.7
+Resident 648 72 23 104 2 201 5,260 31.0 26.2
+Nonresident 307 87 0 69 10 166 1,610 54.1 9.7
+127CrowheartButte
+GEN 122 27 3 21 3 54 719 44.3 13.3
+Total 122 27 3 21 3 54 719 44.3 13.3
+Resident 103 15 3 21 3 42 615 40.8 14.6
+Nonresident 19 12 0 0 0 12 104 63.2 8.7
+128Muskrat
+(23) 1 10 0 0 0 0 0 17 0.0 - 151
+(23) 4 10 0 0 0 0 0 33 0.0 - 200
+(24) 5 8 0 0 1 0 1 72 12.5 72.0 176
+(23) 6 22 0 0 5 0 5 112 22.7 22.4 200
+GEN 338 55 3 42 3 103 1,634 30.5 15.9
+Total 383 55 3 48 3 109 1,868 28.5 17.1
+Resident 365 43 3 47 3 96 1,823 26.3 19.0
+Nonresident 18 12 0 1 0 13 45 72.2 3.5
+16
+
+===== PAGE 21 =====
+Table3(Continued)
+HarvestStatisticsbyHuntArea
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HuntArea (crossarea) Type Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+129Non-HerdUnit
+6 549 0 0 247 24 271 3,283 49.4 12.1 658
+8 335 0 0 180 0 180 2,188 53.7 12.2 446
+GEN 1,577 526 52 45 13 636 11,535 40.3 18.1
+Total 2,346 526 52 472 37 1,087 17,006 46.3 15.6
+Resident 1,630 291 43 212 21 567 13,893 34.8 24.5
+Nonresident 716 235 9 260 16 520 3,113 72.6 6.0
+130BoltenRim
+GEN 28 4 0 0 0 4 471 14.3 117.8
+Total 28 4 0 0 0 4 471 14.3 117.8
+Resident 28 4 0 0 0 4 471 14.3 117.8
+Nonresident 0 0 0 0 0 0 0 0.0 -
+17
+
+===== PAGE 22 =====
+Table4: HarvestStatisticsbyHerdUnit
+Summary of estimated elk harvest statistics for each Herd Unit and license price group for the 2025 hunting season in Wyoming.
+“Price” is separated into either Full (i.e., Full-price limited quota licenses; Types 1-5, 9), Reduced (i.e., Reduced-price limited quota
+licenses; Types 6-8), or General. “Active Lics” (rows above dividing line) excludes licenses that were unused. “Active Htrs” (rows
+underdividingline)excludeshunterswhodidnothunt. “Bull”isanybranch-antleredadultmale,whichexcludesspikes. The“Active
+Lics/Htrs”columndoesnotalwayssumbecausethetoprowslabeledwithapricegroupcountlicenses,thebottomrowslabeledwith
+“Total”,“Resident”,or“Nonresident”counthunters,andsomehuntersholdmultiplelicenses.
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HerdUnit Price Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+101Targhee
+Reduced 22 0 0 2 0 2 212 9.1 106.0 33
+General 132 37 12 6 0 55 986 41.7 17.9
+Total 143 37 12 8 0 57 1,198 39.9 21.0
+Resident 109 25 12 6 0 43 927 39.4 21.6
+Nonresident 34 12 0 2 0 14 271 41.2 19.4
+102Jackson
+Full 146 56 0 20 0 76 830 52.1 10.9 178
+Reduced 252 0 0 71 9 80 1,678 31.7 21.0 310
+General 1,938 711 12 19 0 742 11,878 38.3 16.0
+Total 2,283 767 12 110 9 898 14,386 39.3 16.0
+Resident 1,642 463 12 85 3 563 11,251 34.3 20.0
+Nonresident 641 304 0 25 6 335 3,135 52.3 9.4
+103FallCreek
+Full 31 22 0 0 0 22 110 71.0 5.0 100
+Reduced 545 0 0 179 34 213 3,276 39.1 15.4 752
+General 1,525 333 4 158 27 522 10,613 34.2 20.3
+Total 1,874 355 4 337 61 757 13,999 40.4 18.5
+Resident 1,392 196 0 295 41 532 11,245 38.2 21.1
+Nonresident 482 159 4 42 20 225 2,754 46.7 12.2
+105Afton
+Full 155 49 6 30 6 91 1,339 58.7 14.7 181
+Reduced 410 0 0 178 47 225 3,187 54.9 14.2 502
+General 2,138 389 39 164 9 601 14,518 28.1 24.2
+Total 2,568 438 45 372 62 917 19,044 35.7 20.8
+Resident 1,987 286 41 329 59 715 15,263 36.0 21.3
+Nonresident 581 152 4 43 3 202 3,781 34.8 18.7
+106Piney
+Reduced 1,110 0 0 367 53 420 9,362 37.8 22.3 1,301
+General 2,649 485 69 259 39 852 21,681 32.2 25.4
+Total 3,346 485 69 626 92 1,272 31,043 38.0 24.4
+Resident 2,496 292 49 447 80 868 25,795 34.8 29.7
+Nonresident 850 193 20 179 12 404 5,248 47.5 13.0
+107UpperGreenRiver
+Full 963 172 11 152 8 343 8,565 35.6 25.0 1,107
+Reduced 532 0 0 141 19 160 3,935 30.1 24.6 708
+General 595 72 0 31 12 115 4,425 19.3 38.5
+Total 1,830 244 11 324 39 618 16,925 33.8 27.4
+Resident 1,262 163 5 222 31 421 13,320 33.4 31.6
+Nonresident 568 81 6 102 8 197 3,605 34.7 18.3
+108Pinedale
+Full 661 204 19 57 10 290 5,396 43.9 18.6 733
+Reduced 424 0 0 130 14 144 3,084 34.0 21.4 519
+General 615 60 3 32 3 98 3,978 15.9 40.6
+Total 1,534 264 22 219 27 532 12,458 34.7 23.4
+Resident 1,268 185 22 190 24 421 10,950 33.2 26.0
+Nonresident 266 79 0 29 3 111 1,508 41.7 13.6
+211MedicineLodge
+Full 1,594 296 17 193 31 537 11,670 33.7 21.7 1,751
+Reduced 288 0 0 111 22 133 1,450 46.2 10.9 402
+Total 1,760 296 17 304 53 670 13,120 38.1 19.6
+Resident 1,373 206 17 222 44 489 10,831 35.6 22.1
+Nonresident 387 90 0 82 9 181 2,289 46.8 12.6
+18
+
+===== PAGE 23 =====
+Table4(Continued)
+HarvestStatisticsbyHerdUnit
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HerdUnit Price Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+214Gooseberry
+Full 737 244 2 155 12 413 5,806 56.0 14.1 977
+Reduced 596 0 0 234 15 249 3,822 41.8 15.3 755
+Total 1,233 244 2 389 27 662 9,628 53.7 14.5
+Resident 933 191 2 263 23 479 8,039 51.3 16.8
+Nonresident 300 53 0 126 4 183 1,589 61.0 8.7
+216Cody
+Full 532 249 0 38 5 292 3,519 54.9 12.1 564
+Reduced 1,605 0 0 655 66 721 9,496 44.9 13.2 1,901
+General 1,062 389 22 70 0 481 6,449 45.3 13.4
+Total 2,904 638 22 763 71 1,494 19,464 51.4 13.0
+Resident 1,874 386 22 510 39 957 14,558 51.1 15.2
+Nonresident 1,030 252 0 253 32 537 4,906 52.1 9.1
+217Clark’sFork
+Full 538 175 2 33 8 218 4,311 40.5 19.8 613
+Reduced 456 0 0 172 15 187 2,598 41.0 13.9 571
+Total 924 175 2 205 23 405 6,909 43.8 17.1
+Resident 682 135 2 135 19 291 5,625 42.7 19.3
+Nonresident 242 40 0 70 4 114 1,284 47.1 11.3
+320Fortification
+Reduced 158 0 0 60 8 68 732 43.0 10.8 825
+General 302 139 4 13 0 156 1,285 51.7 8.2
+Total 442 139 4 73 8 224 2,017 50.7 9.0
+Resident 237 69 0 44 8 121 1,156 51.1 9.6
+Nonresident 205 70 4 29 0 103 861 50.2 8.4
+321NorthBighorn
+Full 2,673 413 34 361 31 839 23,178 31.4 27.6 2,936
+Reduced 987 0 0 207 38 245 6,966 24.8 28.4 1,273
+General 1,517 207 8 27 13 255 11,396 16.8 44.7
+Total 4,796 620 42 595 82 1,339 41,540 27.9 31.0
+Resident 3,934 467 38 465 64 1,034 35,932 26.3 34.8
+Nonresident 862 153 4 130 18 305 5,608 35.4 18.4
+322SouthBighorn
+Full 2,242 637 35 172 40 884 23,791 39.4 26.9 2,509
+Reduced 2,016 0 0 712 52 764 12,824 37.9 16.8 2,423
+Total 3,988 637 35 884 92 1,648 36,615 41.3 22.2
+Resident 2,620 452 30 538 77 1,097 28,369 41.9 25.9
+Nonresident 1,368 185 5 346 15 551 8,246 40.3 15.0
+344RochelleHills
+Full 430 140 45 102 20 307 2,528 71.4 8.2 460
+Reduced 476 0 0 266 42 308 2,420 64.7 7.9 559
+Total 829 140 45 368 62 615 4,948 74.2 8.0
+Resident 598 103 34 240 57 434 4,003 72.6 9.2
+Nonresident 231 37 11 128 5 181 945 78.4 5.2
+423Uinta
+Full 329 18 2 88 18 126 2,783 38.3 22.1 407
+Reduced 610 0 0 242 44 286 4,272 46.9 14.9 751
+General 1,288 216 22 132 9 379 9,702 29.4 25.6
+Total 2,055 234 24 462 71 791 16,757 38.5 21.2
+Resident 1,759 180 22 368 55 625 15,225 35.5 24.4
+Nonresident 296 54 2 94 16 166 1,532 56.1 9.2
+424SouthRockSprings
+Full 489 106 0 179 18 303 3,962 62.0 13.1 513
+Total 488 106 0 179 18 303 3,962 62.1 13.1
+Resident 392 86 0 149 18 253 3,353 64.5 13.3
+Nonresident 96 20 0 30 0 50 609 52.1 12.2
+19
+
+===== PAGE 24 =====
+Table4(Continued)
+HarvestStatisticsbyHerdUnit
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HerdUnit Price Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+425SierraMadre
+Full 204 103 0 48 8 159 1,443 77.9 9.1 227
+Reduced 794 0 0 383 57 440 5,267 55.4 12.0 1,322
+General 4,552 926 308 448 80 1,762 32,803 38.7 18.6
+Total 5,138 1,029 308 879 145 2,361 39,513 46.0 16.7
+Resident 4,357 826 277 747 136 1,986 34,024 45.6 17.1
+Nonresident 781 203 31 132 9 375 5,489 48.0 14.6
+426Steamboat
+Full 548 226 17 158 16 417 2,916 76.1 7.0 558
+Reduced 25 0 0 8 0 8 105 32.0 13.1 53
+Total 569 226 17 166 16 425 3,021 74.7 7.1
+Resident 474 186 9 139 16 350 2,584 73.8 7.4
+Nonresident 95 40 8 27 0 75 437 78.9 5.8
+428WestGreenRiver
+Full 0 0 0 0 0 0 0 0.0 - 53
+Reduced 1,163 0 0 383 147 530 7,385 45.6 13.9 1,459
+General 3,572 505 159 373 102 1,139 26,818 31.9 23.5
+Total 4,258 505 159 756 249 1,669 34,203 39.2 20.5
+Resident 3,614 370 143 624 205 1,342 30,420 37.1 22.7
+Nonresident 644 135 16 132 44 327 3,783 50.8 11.6
+430Petition
+Full 236 87 0 86 16 189 1,688 80.1 8.9 259
+Reduced 39 0 0 27 4 31 176 79.5 5.7 52
+Total 270 87 0 113 20 220 1,864 81.5 8.5
+Resident 220 67 0 96 15 178 1,656 80.9 9.3
+Nonresident 50 20 0 17 5 42 208 84.0 5.0
+530Rawhide
+Reduced 159 0 0 60 0 60 979 37.7 16.3 220
+General 472 145 18 23 7 193 3,742 40.9 19.4
+Total 613 145 18 83 7 253 4,721 41.3 18.7
+Resident 488 110 9 38 7 164 4,226 33.6 25.8
+Nonresident 125 35 9 45 0 89 495 71.2 5.6
+531IronMountain
+Full 71 21 0 7 0 28 1,034 39.4 36.9 78
+Reduced 505 0 0 218 30 248 2,817 49.1 11.4 635
+General 738 300 5 30 3 338 4,536 45.8 13.4
+Total 1,236 321 5 255 33 614 8,387 49.7 13.7
+Resident 856 148 5 149 3 305 6,717 35.6 22.0
+Nonresident 380 173 0 106 30 309 1,670 81.3 5.4
+533SnowyRange
+Full 702 328 18 42 13 401 5,591 57.1 13.9 783
+Reduced 2,363 0 0 900 101 1,001 18,593 42.4 18.6 2,959
+General 4,335 704 132 235 56 1,127 38,518 26.0 34.2
+Total 6,587 1,032 150 1,177 170 2,529 62,702 38.4 24.8
+Resident 5,384 797 123 819 147 1,886 55,221 35.0 29.3
+Nonresident 1,203 235 27 358 23 643 7,481 53.4 11.6
+534ShirleyMountain
+Full 627 229 3 143 13 388 5,754 61.9 14.8 664
+Reduced 406 0 0 154 20 174 2,721 42.9 15.6 501
+Total 990 229 3 297 33 562 8,475 56.8 15.1
+Resident 807 187 3 243 28 461 7,517 57.1 16.3
+Nonresident 183 42 0 54 5 101 958 55.2 9.5
+635WigginsFork
+Full 487 35 3 149 34 221 3,875 45.4 17.5 551
+Reduced 840 0 0 305 45 350 5,966 41.7 17.0 1,048
+General 1,941 673 31 50 3 757 15,760 39.0 20.8
+Total 2,909 708 34 504 82 1,328 25,601 45.7 19.3
+Resident 2,249 498 29 401 61 989 20,823 44.0 21.1
+Nonresident 660 210 5 103 21 339 4,778 51.4 14.1
+20
+
+===== PAGE 25 =====
+Table4(Continued)
+HarvestStatisticsbyHerdUnit
+Hunter Licenses
+Active Harvest Hunter Success Days/ Sold
+HerdUnit Price Lics/Htrs Bull Spike Cow Calf Total Days (%) Harvest (crossincl.)
+637SouthWindRiver
+Full 877 203 8 178 26 415 6,443 47.3 15.5 964
+Reduced 108 0 0 61 6 67 487 62.0 7.3 127
+General 1,139 192 37 127 10 366 7,912 32.1 21.6
+Total 2,005 395 45 366 42 848 14,842 42.3 17.5
+Resident 1,807 340 45 304 37 726 13,563 40.2 18.7
+Nonresident 198 55 0 62 5 122 1,279 61.6 10.5
+638GreenMountain
+Full 443 116 2 93 6 217 3,338 49.0 15.4 804
+Reduced 22 0 0 5 0 5 112 22.7 22.4 200
+General 338 55 3 42 3 103 1,634 30.5 15.9
+Total 789 171 5 140 9 325 5,084 41.2 15.6
+Resident 698 142 5 119 7 273 4,519 39.1 16.6
+Nonresident 91 29 0 21 2 52 565 57.1 10.9
+639Ferris
+Full 323 115 2 55 0 172 2,694 53.3 15.7 352
+Reduced 276 0 0 106 10 116 2,011 42.0 17.3 350
+Total 536 115 2 161 10 288 4,705 53.7 16.3
+Resident 427 85 2 136 8 231 4,179 54.1 18.1
+Nonresident 109 30 0 25 2 57 526 52.3 9.2
+643Shamrock
+Full 123 52 0 23 2 77 766 62.6 9.9 128
+Reduced 69 0 0 33 2 35 287 50.7 8.2 74
+Total 176 52 0 56 4 112 1,053 63.6 9.4
+Resident 146 46 0 43 4 93 913 63.7 9.8
+Nonresident 30 6 0 13 0 19 140 63.3 7.4
+740BlackHills
+Full 1,007 276 58 141 27 502 12,608 49.9 25.1 1,128
+Reduced 1,260 0 0 391 79 470 11,648 37.3 24.8 1,534
+General 814 208 15 18 0 241 6,631 29.6 27.5
+Total 2,901 484 73 550 106 1,213 30,887 41.8 25.5
+Resident 1,952 326 67 354 62 809 23,648 41.4 29.2
+Nonresident 949 158 6 196 44 404 7,239 42.6 17.9
+741LaramiePeak/MuddyMountain
+Full 2,233 942 33 120 3 1,098 18,677 49.2 17.0 2,448
+Reduced 3,925 0 0 1,348 227 1,575 34,983 40.1 22.2 4,607
+Total 5,778 942 33 1,468 230 2,673 53,660 46.3 20.1
+Resident 4,158 722 33 1,044 151 1,950 43,736 46.9 22.4
+Nonresident 1,620 220 0 424 79 723 9,924 44.6 13.7
+742Rattlesnake
+Full 372 102 2 41 10 155 3,329 41.7 21.5 403
+Reduced 172 0 0 45 4 49 1,337 28.5 27.3 200
+Total 479 102 2 86 14 204 4,666 42.6 22.9
+Resident 397 77 2 71 10 160 4,244 40.3 26.5
+Nonresident 82 25 0 15 4 44 422 53.7 9.6
+743PineRidge
+Full 233 141 3 9 0 153 1,122 65.7 7.3 288
+Reduced 216 0 0 135 0 135 617 62.5 4.6 290
+Total 392 141 3 144 0 288 1,739 73.5 6.0
+Resident 174 54 3 73 0 130 1,058 74.7 8.1
+Nonresident 218 87 0 71 0 158 681 72.5 4.3
+999RestofState
+Reduced 1,277 0 0 578 34 612 7,819 47.9 12.8 1,568
+General 2,135 685 75 67 15 842 16,057 39.4 19.1
+Total 3,255 685 75 645 49 1,454 23,876 44.7 16.4
+Resident 2,246 363 66 316 23 768 19,153 34.2 24.9
+Nonresident 1,009 322 9 329 26 686 4,723 68.0 6.9
+21
+
+===== PAGE 26 =====
+Table5: HarvestStatisticsbyNonresidentGeneralRegion
+SummaryofestimatedelkharveststatisticsforeachNonresidentGeneralLicenseRegionforthe2025hunting
+seasoninWyoming. IncludesonlyhuntingactivityassociatedwithNonresidentGenerallicenses,eventhough
+Resident General and/or limited quota licenses are also valid in each Region. “Active Lics” excludes licenses
+thatwereunused. “Bull”isanybranch-antleredadultmale,whichexcludesspikes.
+Hunter
+Active Harvest Hunter Success Days/ Licenses
+GeneralRegion Licenses Bull Spike Cow Calf Total Days (%) Harvest Sold
+NREastern 962 689 22 4 4 719 5,263 74.7 7.3 1,006
+NRSouthern 1,083 391 57 59 4 511 8,370 47.2 16.4 1,120
+NRWestern 2,772 1,348 48 106 4 1,506 19,362 54.3 12.9 2,856
+22
+
+===== PAGE 27 =====
+Table6: HarvestbyWeaponTypeandHuntArea
+EstimatedelkharvestbyHuntAreaandweapontypeforthe2025huntingseasoninWyoming.
+“Bull”isanybranch-antleredadultmale,whichexcludesspikes.
+Harvest
+HuntArea Bull Spike Cow Calf Total
+1BlackHills
+Archery Resident 10 2 5 2 19
+Nonresident 6 0 0 3 9
+Total 16 2 5 5 28
+Firearm Resident 25 10 17 9 61
+Nonresident 6 0 3 0 9
+Total 31 10 20 9 70
+2Fortification
+Archery Resident 20 0 0 0 20
+Nonresident 22 0 0 0 22
+Total 42 0 0 0 42
+Firearm Resident 49 0 44 8 101
+Nonresident 48 4 29 0 81
+Total 97 4 73 8 182
+3Rawhide
+Archery Resident 6 0 3 0 9
+Nonresident 0 0 0 0 0
+Total 6 0 3 0 9
+Firearm Resident 104 9 35 7 155
+Nonresident 35 9 45 0 89
+Total 139 18 80 7 244
+6IronMountain
+Archery Resident 30 3 0 0 33
+Nonresident 47 0 0 0 47
+Total 77 3 0 0 80
+Firearm Resident 118 2 149 3 272
+Nonresident 126 0 106 30 262
+Total 244 2 255 33 534
+7LaramiePeak
+Archery Resident 152 0 52 0 204
+Nonresident 67 0 0 0 67
+Total 219 0 52 0 271
+Firearm Resident 445 31 889 145 1,510
+Nonresident 119 0 407 79 605
+Total 564 31 1,296 224 2,115
+8BoulderRidge
+Archery Resident 6 0 0 0 6
+Nonresident 0 0 0 0 0
+Total 6 0 0 0 6
+Firearm Resident 38 3 99 3 143
+Nonresident 9 0 31 0 40
+Total 47 3 130 3 183
+9SouthSnowyRange
+Archery Resident 16 3 6 3 28
+Nonresident 7 0 0 0 7
+Total 23 3 6 3 35
+Firearm Resident 45 5 72 19 141
+Nonresident 22 4 58 6 90
+Total 67 9 130 25 231
+10RockCreek
+Archery Resident 42 6 0 0 48
+Nonresident 7 0 0 0 7
+Total 49 6 0 0 55
+Firearm Resident 97 3 63 24 187
+Nonresident 29 4 27 4 64
+Total 126 7 90 28 251
+23
+
+===== PAGE 28 =====
+Table6(Continued)
+HarvestbyWeaponTypeandHuntArea
+Harvest
+HuntArea Bull Spike Cow Calf Total
+11MedicineBowRiver
+Archery Resident 20 7 3 0 30
+Nonresident 6 0 0 0 6
+Total 26 7 3 0 36
+Firearm Resident 100 2 135 36 273
+Nonresident 31 1 52 0 84
+Total 131 3 187 36 357
+12KennadayPeak
+Archery Resident 32 3 12 0 47
+Nonresident 18 7 10 0 35
+Total 50 10 22 0 82
+Firearm Resident 77 17 199 40 333
+Nonresident 33 7 96 10 146
+Total 110 24 295 50 479
+13EncampmentRiver
+Archery Resident 18 4 16 0 38
+Nonresident 11 4 4 0 19
+Total 29 8 20 0 57
+Firearm Resident 124 2 83 7 216
+Nonresident 29 4 6 3 42
+Total 153 6 89 10 258
+15SpringCreek
+Archery Resident 32 6 9 6 53
+Nonresident 15 0 0 0 15
+Total 47 6 9 6 68
+Firearm Resident 61 50 68 23 202
+Nonresident 26 4 17 0 47
+Total 87 54 85 23 249
+16ShirleyMountain
+Archery Resident 15 0 7 0 22
+Nonresident 8 0 0 0 8
+Total 23 0 7 0 30
+Firearm Resident 172 3 236 28 439
+Nonresident 34 0 54 5 93
+Total 206 3 290 33 532
+19MuddyMountain
+Archery Resident 26 0 7 3 36
+Nonresident 9 0 0 0 9
+Total 35 0 7 3 45
+Firearm Resident 99 2 96 3 200
+Nonresident 25 0 17 0 42
+Total 124 2 113 3 242
+21Baggs
+Archery Resident 125 40 44 10 219
+Nonresident 51 4 7 4 66
+Total 176 44 51 14 285
+Firearm Resident 379 175 375 76 1,005
+Nonresident 51 15 44 0 110
+Total 430 190 419 76 1,115
+22Ferris
+Archery Resident 6 0 0 0 6
+Nonresident 1 0 0 0 1
+Total 7 0 0 0 7
+Firearm Resident 34 2 51 4 91
+Nonresident 12 0 13 0 25
+Total 46 2 64 4 116
+23Rattlesnake
+Archery Resident 10 0 0 0 10
+Nonresident 4 0 0 0 4
+Total 14 0 0 0 14
+Firearm Resident 67 2 71 10 150
+Nonresident 21 0 15 4 40
+Total 88 2 86 14 190
+24
+
+===== PAGE 29 =====
+Table6(Continued)
+HarvestbyWeaponTypeandHuntArea
+Harvest
+HuntArea Bull Spike Cow Calf Total
+24GreenMountain
+Archery Resident 22 0 0 0 22
+Nonresident 4 0 3 0 7
+Total 26 0 3 0 29
+Firearm Resident 77 2 72 4 155
+Nonresident 13 0 17 2 32
+Total 90 2 89 6 187
+25SouthPass
+Archery Resident 2 0 2 0 4
+Nonresident 0 0 0 0 0
+Total 2 0 2 0 4
+Firearm Resident 84 4 103 10 201
+Nonresident 15 0 27 3 45
+Total 99 4 130 13 246
+27UpperSweetwater
+Archery Resident 4 0 0 0 4
+Nonresident 5 0 1 0 6
+Total 9 0 1 0 10
+Firearm Resident 4 0 20 7 31
+Nonresident 2 0 4 0 6
+Total 6 0 24 7 37
+28ConyMountain
+Archery Resident 37 6 6 0 49
+Nonresident 4 0 4 0 8
+Total 41 6 10 0 57
+Firearm Resident 139 31 132 15 317
+Nonresident 12 0 12 0 24
+Total 151 31 144 15 341
+30AspenMountain
+Archery Resident 0 0 0 0 0
+Nonresident 0 0 0 0 0
+Total 0 0 0 0 0
+Firearm Resident 29 0 41 8 78
+Nonresident 9 0 15 0 24
+Total 38 0 56 8 102
+31LittleMountain
+Archery Resident 2 0 0 0 2
+Nonresident 0 0 0 0 0
+Total 2 0 0 0 2
+Firearm Resident 26 0 43 4 73
+Nonresident 6 0 4 0 10
+Total 32 0 47 4 83
+32PineMountain
+Archery Resident 2 0 2 0 4
+Nonresident 0 0 1 0 1
+Total 2 0 3 0 5
+Firearm Resident 27 0 63 6 96
+Nonresident 5 0 10 0 15
+Total 32 0 73 6 111
+33MiddleFork
+Archery Resident 5 0 0 0 5
+Nonresident 3 0 0 0 3
+Total 8 0 0 0 8
+Firearm Resident 36 0 32 8 76
+Nonresident 11 3 19 3 36
+Total 47 3 51 11 112
+34UpperPowderRiver
+Archery Resident 49 8 28 0 85
+Nonresident 31 0 0 0 31
+Total 80 8 28 0 116
+Firearm Resident 57 0 148 34 239
+Nonresident 54 0 61 0 115
+Total 111 0 209 34 354
+25
+
+===== PAGE 30 =====
+Table6(Continued)
+HarvestbyWeaponTypeandHuntArea
+Harvest
+HuntArea Bull Spike Cow Calf Total
+35HunterMesa
+Archery Resident 15 4 0 0 19
+Nonresident 4 0 3 0 7
+Total 19 4 3 0 26
+Firearm Resident 19 4 52 10 85
+Nonresident 11 0 21 0 32
+Total 30 4 73 10 117
+36RockCreek
+Archery Resident 11 0 7 0 18
+Nonresident 6 0 0 0 6
+Total 17 0 7 0 24
+Firearm Resident 42 3 21 10 76
+Nonresident 19 0 22 4 45
+Total 61 3 43 14 121
+37Goose
+Archery Resident 36 0 11 2 49
+Nonresident 0 0 0 0 0
+Total 36 0 11 2 49
+Firearm Resident 105 5 78 18 206
+Nonresident 12 0 12 3 27
+Total 117 5 90 21 233
+38Tongue
+Archery Resident 47 14 2 0 63
+Nonresident 32 0 0 0 32
+Total 79 14 2 0 95
+Firearm Resident 68 0 138 16 222
+Nonresident 27 2 52 9 90
+Total 95 2 190 25 312
+39DeerCreek
+Archery Resident 12 4 11 0 27
+Nonresident 3 0 0 0 3
+Total 15 4 11 0 30
+Firearm Resident 50 4 107 2 163
+Nonresident 23 2 11 2 38
+Total 73 6 118 4 201
+40HorseCreek
+Archery Resident 15 0 0 0 15
+Nonresident 4 0 0 0 4
+Total 19 0 0 0 19
+Firearm Resident 47 0 38 6 91
+Nonresident 12 0 9 0 21
+Total 59 0 47 6 112
+41MedicineLodge
+Archery Resident 10 3 0 0 13
+Nonresident 9 0 0 0 9
+Total 19 3 0 0 22
+Firearm Resident 78 8 120 31 237
+Nonresident 45 0 48 4 97
+Total 123 8 168 35 334
+45PaintRockCreek
+Archery Resident 24 0 4 0 28
+Nonresident 9 0 0 0 9
+Total 33 0 4 0 37
+Firearm Resident 94 6 98 13 211
+Nonresident 27 0 34 5 66
+Total 121 6 132 18 277
+47CopperMountain
+Archery Resident 13 0 0 0 13
+Nonresident 0 0 0 0 0
+Total 13 0 0 0 13
+Firearm Resident 22 0 3 0 25
+Nonresident 4 0 4 0 8
+Total 26 0 7 0 33
+26
+
+===== PAGE 31 =====
+Table6(Continued)
+HarvestbyWeaponTypeandHuntArea
+Harvest
+HuntArea Bull Spike Cow Calf Total
+48UpperNowood
+Archery Resident 12 4 0 0 16
+Nonresident 11 0 0 0 11
+Total 23 4 0 0 27
+Firearm Resident 77 8 133 10 228
+Nonresident 28 0 133 4 165
+Total 105 8 266 14 393
+49OtterCreek
+Archery Resident 16 0 0 0 16
+Nonresident 5 0 6 0 11
+Total 21 0 6 0 27
+Firearm Resident 81 6 127 17 231
+Nonresident 18 0 116 8 142
+Total 99 6 243 25 373
+51Sunlight-Crandall
+Archery Resident 21 0 2 0 23
+Nonresident 4 0 0 0 4
+Total 25 0 2 0 27
+Firearm Resident 46 0 15 4 65
+Nonresident 21 0 6 1 28
+Total 67 0 21 5 93
+54BaldRidge
+Archery Resident 10 0 2 0 12
+Nonresident 2 0 0 0 2
+Total 12 0 2 0 14
+Firearm Resident 50 2 90 6 148
+Nonresident 13 0 17 3 33
+Total 63 2 107 9 181
+55Grinnell
+Archery Resident 2 0 0 0 2
+Nonresident 2 0 0 0 2
+Total 4 0 0 0 4
+Firearm Resident 22 0 2 0 24
+Nonresident 12 0 0 0 12
+Total 34 0 2 0 36
+56WapitiRidge
+Archery Resident 3 0 0 0 3
+Nonresident 8 0 3 3 14
+Total 11 0 3 3 17
+Firearm Resident 75 6 75 5 161
+Nonresident 16 0 16 2 34
+Total 91 6 91 7 195
+58SageCreek
+Archery Resident 0 0 0 0 0
+Nonresident 0 0 0 0 0
+Total 0 0 0 0 0
+Firearm Resident 22 0 93 6 121
+Nonresident 8 0 35 4 47
+Total 30 0 128 10 168
+59BoulderBasin
+Archery Resident 14 0 0 0 14
+Nonresident 21 0 0 0 21
+Total 35 0 0 0 35
+Firearm Resident 75 10 124 0 209
+Nonresident 47 0 16 0 63
+Total 122 10 140 0 272
+60Thorofare
+Archery Resident 2 0 0 0 2
+Nonresident 8 0 0 0 8
+Total 10 0 0 0 10
+Firearm Resident 41 3 0 0 44
+Nonresident 96 0 4 0 100
+Total 137 3 4 0 144
+27
+
+===== PAGE 32 =====
+Table6(Continued)
+HarvestbyWeaponTypeandHuntArea
+Harvest
+HuntArea Bull Spike Cow Calf Total
+61NorthGreybullRiver
+Archery Resident 17 0 0 0 17
+Nonresident 11 0 0 0 11
+Total 28 0 0 0 28
+Firearm Resident 94 0 175 26 295
+Nonresident 15 0 179 20 214
+Total 109 0 354 46 509
+62SouthGreybullRiver
+Archery Resident 4 0 2 0 6
+Nonresident 2 0 0 0 2
+Total 6 0 2 0 8
+Firearm Resident 54 2 72 6 134
+Nonresident 14 0 31 0 45
+Total 68 2 103 6 179
+63WoodRiver-GooseberryCreek
+Archery Resident 8 0 2 0 10
+Nonresident 5 0 0 0 5
+Total 13 0 2 0 15
+Firearm Resident 114 0 71 12 197
+Nonresident 32 0 34 0 66
+Total 146 0 105 12 263
+64OwlCreek
+Archery Resident 0 0 3 0 3
+Nonresident 0 0 0 0 0
+Total 0 0 3 0 3
+Firearm Resident 11 0 113 5 129
+Nonresident 0 0 61 4 65
+Total 11 0 174 9 194
+65HeartMountain
+Archery Resident 0 0 0 0 0
+Nonresident 0 0 0 0 0
+Total 0 0 0 0 0
+Firearm Resident 8 0 26 9 43
+Nonresident 0 0 47 0 47
+Total 8 0 73 9 90
+66Basin
+Archery Resident 3 0 0 0 3
+Nonresident 0 0 0 0 0
+Total 3 0 0 0 3
+Firearm Resident 16 3 41 2 62
+Nonresident 8 0 0 3 11
+Total 24 3 41 5 73
+67WigginsFork
+Archery Resident 42 2 0 0 44
+Nonresident 40 1 4 1 46
+Total 82 3 4 1 90
+Firearm Resident 292 12 307 47 658
+Nonresident 104 0 81 20 205
+Total 396 12 388 67 863
+68WarmSprings
+Archery Resident 16 0 0 0 16
+Nonresident 4 0 5 0 9
+Total 20 0 5 0 25
+Firearm Resident 82 6 46 2 136
+Nonresident 31 4 10 0 45
+Total 113 10 56 2 181
+69WhiskeyMountain
+Archery Resident 0 0 0 0 0
+Nonresident 4 0 0 0 4
+Total 4 0 0 0 4
+Firearm Resident 51 6 27 9 93
+Nonresident 15 0 3 0 18
+Total 66 6 30 9 111
+28
+
+===== PAGE 33 =====
+Table6(Continued)
+HarvestbyWeaponTypeandHuntArea
+Harvest
+HuntArea Bull Spike Cow Calf Total
+70BuffaloFork
+Archery Resident 9 0 0 0 9
+Nonresident 4 0 0 0 4
+Total 13 0 0 0 13
+Firearm Resident 102 0 3 0 105
+Nonresident 100 0 0 0 100
+Total 202 0 3 0 205
+71PacificCreek
+Archery Resident 0 0 0 0 0
+Nonresident 4 0 0 0 4
+Total 4 0 0 0 4
+Firearm Resident 45 0 5 0 50
+Nonresident 54 0 0 0 54
+Total 99 0 5 0 104
+73Targhee-Alta
+Archery Resident 12 0 0 0 12
+Nonresident 4 0 2 0 6
+Total 16 0 2 0 18
+Firearm Resident 13 12 6 0 31
+Nonresident 8 0 0 0 8
+Total 21 12 6 0 39
+75SnakeRiver
+Archery Resident 0 0 0 0 0
+Nonresident 0 0 0 0 0
+Total 0 0 0 0 0
+Firearm Resident 0 0 11 0 11
+Nonresident 0 0 2 0 2
+Total 0 0 13 0 13
+77NationalElkRefuge
+Archery Resident 0 0 0 0 0
+Nonresident 0 0 0 0 0
+Total 0 0 0 0 0
+Firearm Resident 2 0 16 0 18
+Nonresident 0 0 12 6 18
+Total 2 0 28 6 36
+78Wilson
+Archery Resident 2 0 3 0 5
+Nonresident 0 0 0 0 0
+Total 2 0 3 0 5
+Firearm Resident 43 0 27 3 73
+Nonresident 18 0 10 0 28
+Total 61 0 37 3 101
+80SheepCreek
+Archery Resident 0 0 0 0 0
+Nonresident 0 0 0 0 0
+Total 0 0 0 0 0
+Firearm Resident 7 0 0 0 7
+Nonresident 0 0 0 0 0
+Total 7 0 0 0 7
+81SpreadCreek
+Archery Resident 8 0 0 0 8
+Nonresident 12 0 0 0 12
+Total 20 0 0 0 20
+Firearm Resident 76 3 2 0 81
+Nonresident 46 0 0 0 46
+Total 122 3 2 0 127
+82CrystalPeak
+Archery Resident 3 7 0 0 10
+Nonresident 8 0 0 0 8
+Total 11 7 0 0 18
+Firearm Resident 83 0 18 0 101
+Nonresident 27 0 1 0 28
+Total 110 0 19 0 129
+29
+
+===== PAGE 34 =====
+Table6(Continued)
+HarvestbyWeaponTypeandHuntArea
+Harvest
+HuntArea Bull Spike Cow Calf Total
+83FishCreek
+Archery Resident 12 2 0 0 14
+Nonresident 0 0 0 0 0
+Total 12 2 0 0 14
+Firearm Resident 71 0 0 0 71
+Nonresident 31 0 0 0 31
+Total 102 0 0 0 102
+84LowerHoback
+Archery Resident 2 0 0 0 2
+Nonresident 15 0 0 0 15
+Total 17 0 0 0 17
+Firearm Resident 87 0 196 22 305
+Nonresident 117 4 36 20 177
+Total 204 4 232 42 482
+85FallCreek
+Archery Resident 13 0 0 0 13
+Nonresident 15 0 0 0 15
+Total 28 0 0 0 28
+Firearm Resident 94 0 99 19 212
+Nonresident 12 0 6 0 18
+Total 106 0 105 19 230
+86MonumentRidge
+Archery Resident 9 0 5 0 14
+Nonresident 12 4 3 0 19
+Total 21 4 8 0 33
+Firearm Resident 24 6 39 10 79
+Nonresident 50 8 54 3 115
+Total 74 14 93 13 194
+87RaspberryRidge
+Archery Resident 9 0 0 0 9
+Nonresident 0 0 0 0 0
+Total 9 0 0 0 9
+Firearm Resident 32 0 53 10 95
+Nonresident 12 0 16 0 28
+Total 44 0 69 10 123
+88GreysFeedground
+Archery Resident 0 0 0 0 0
+Nonresident 0 0 0 0 0
+Total 0 0 0 0 0
+Firearm Resident 8 4 13 2 27
+Nonresident 3 0 2 0 5
+Total 11 4 15 2 32
+89LowerGreysRiver
+Archery Resident 12 2 0 0 14
+Nonresident 31 0 0 0 31
+Total 43 2 0 0 45
+Firearm Resident 67 18 70 3 158
+Nonresident 38 4 8 0 50
+Total 105 22 78 3 208
+90UpperGreysRiver
+Archery Resident 14 0 0 0 14
+Nonresident 8 0 0 0 8
+Total 22 0 0 0 22
+Firearm Resident 42 3 21 5 71
+Nonresident 23 0 0 0 23
+Total 65 3 21 5 94
+91SaltRiver
+Archery Resident 27 2 0 0 29
+Nonresident 4 0 0 0 4
+Total 31 2 0 0 33
+Firearm Resident 116 12 225 49 402
+Nonresident 45 0 33 3 81
+Total 161 12 258 52 483
+30
+
+===== PAGE 35 =====
+Table6(Continued)
+HarvestbyWeaponTypeandHuntArea
+Harvest
+HuntArea Bull Spike Cow Calf Total
+92Piney-HorseCreek
+Archery Resident 10 2 12 0 24
+Nonresident 15 0 4 0 19
+Total 25 2 16 0 43
+Firearm Resident 121 3 204 30 358
+Nonresident 35 0 52 9 96
+Total 156 3 256 39 454
+93WaterdogLakes
+Archery Resident 14 0 5 0 19
+Nonresident 0 0 0 0 0
+Total 14 0 5 0 19
+Firearm Resident 31 2 42 5 80
+Nonresident 13 0 45 5 63
+Total 44 2 87 10 143
+94SouthPiney
+Archery Resident 22 6 8 5 41
+Nonresident 27 0 0 0 27
+Total 49 6 8 5 68
+Firearm Resident 106 32 179 35 352
+Nonresident 54 8 66 0 128
+Total 160 40 245 35 480
+95GreenRiver
+Archery Resident 3 0 5 0 8
+Nonresident 8 0 0 1 9
+Total 11 0 5 1 17
+Firearm Resident 38 3 70 3 114
+Nonresident 13 0 25 0 38
+Total 51 3 95 3 152
+96NewFork
+Archery Resident 13 0 6 0 19
+Nonresident 0 0 0 0 0
+Total 13 0 6 0 19
+Firearm Resident 23 0 41 13 77
+Nonresident 35 6 16 2 59
+Total 58 6 57 15 136
+97Pinedale
+Archery Resident 0 0 2 0 2
+Nonresident 0 0 0 0 0
+Total 0 0 2 0 2
+Firearm Resident 39 3 39 7 88
+Nonresident 47 0 3 0 50
+Total 86 3 42 7 138
+98Boulder
+Archery Resident 14 3 0 0 17
+Nonresident 4 0 0 0 4
+Total 18 3 0 0 21
+Firearm Resident 132 16 149 17 314
+Nonresident 28 0 26 3 57
+Total 160 16 175 20 371
+99BigSandy
+Archery Resident 14 0 0 0 14
+Nonresident 5 0 0 0 5
+Total 19 0 0 0 19
+Firearm Resident 56 4 41 5 106
+Nonresident 12 0 14 2 28
+Total 68 4 55 7 134
+100Steamboat
+Archery Resident 4 0 2 0 6
+Nonresident 4 0 0 0 4
+Total 8 0 2 0 10
+Firearm Resident 182 9 137 16 344
+Nonresident 36 8 27 0 71
+Total 218 17 164 16 415
+31
+
+===== PAGE 36 =====
+Table6(Continued)
+HarvestbyWeaponTypeandHuntArea
+Harvest
+HuntArea Bull Spike Cow Calf Total
+102WestGreenRiver
+Archery Resident 24 7 0 0 31
+Nonresident 31 4 0 0 35
+Total 55 11 0 0 66
+Firearm Resident 96 24 205 76 401
+Nonresident 19 8 56 9 92
+Total 115 32 261 85 493
+103RaymondMountain
+Archery Resident 0 0 0 0 0
+Nonresident 8 0 0 0 8
+Total 8 0 0 0 8
+Firearm Resident 67 30 105 41 243
+Nonresident 12 0 33 12 57
+Total 79 30 138 53 300
+104Lincoln
+Archery Resident 34 10 0 0 44
+Nonresident 8 4 3 0 15
+Total 42 14 3 0 59
+Firearm Resident 98 22 236 70 426
+Nonresident 42 0 39 22 103
+Total 140 22 275 92 529
+105CarterLease
+Archery Resident 3 3 2 0 8
+Nonresident 4 0 1 0 5
+Total 7 3 3 0 13
+Firearm Resident 48 47 76 18 189
+Nonresident 11 0 0 1 12
+Total 59 47 76 19 201
+106Uinta
+Archery Resident 16 0 13 0 29
+Nonresident 15 0 0 0 15
+Total 31 0 13 0 44
+Firearm Resident 132 13 273 35 453
+Nonresident 28 2 86 12 128
+Total 160 15 359 47 581
+107HickeyMountain
+Archery Resident 3 0 0 0 3
+Nonresident 0 0 0 0 0
+Total 3 0 0 0 3
+Firearm Resident 29 9 82 20 140
+Nonresident 11 0 8 4 23
+Total 40 9 90 24 163
+108SouthRawlins
+Archery Resident 15 0 4 0 19
+Nonresident 5 0 0 0 5
+Total 20 0 4 0 24
+Firearm Resident 68 0 148 14 230
+Nonresident 15 0 54 2 71
+Total 83 0 202 16 301
+110UpperPlatteRiver
+Archery Resident 33 9 9 0 51
+Nonresident 7 0 0 0 7
+Total 40 9 9 0 58
+Firearm Resident 221 60 186 22 489
+Nonresident 18 4 27 0 49
+Total 239 64 213 22 538
+111Seminoe
+Archery Resident 0 0 0 0 0
+Nonresident 0 0 0 0 0
+Total 0 0 0 0 0
+Firearm Resident 45 0 85 4 134
+Nonresident 17 0 12 2 31
+Total 62 0 97 6 165
+32
+
+===== PAGE 37 =====
+Table6(Continued)
+HarvestbyWeaponTypeandHuntArea
+Harvest
+HuntArea Bull Spike Cow Calf Total
+113RochelleHills
+Archery Resident 7 2 0 0 9
+Nonresident 3 2 0 0 5
+Total 10 4 0 0 14
+Firearm Resident 24 32 142 51 249
+Nonresident 8 9 67 2 86
+Total 32 41 209 53 335
+116NorthBlackHills
+Archery Resident 48 11 0 0 59
+Nonresident 61 2 10 21 94
+Total 109 13 10 21 153
+Firearm Resident 84 10 87 11 192
+Nonresident 40 0 56 10 106
+Total 124 10 143 21 298
+117SouthBlackHills
+Archery Resident 36 6 7 7 56
+Nonresident 10 4 4 0 18
+Total 46 10 11 7 74
+Firearm Resident 123 28 238 33 422
+Nonresident 35 0 123 10 168
+Total 158 28 361 43 590
+118ShamrockHills
+Archery Resident 9 0 0 0 9
+Nonresident 0 0 0 0 0
+Total 9 0 0 0 9
+Firearm Resident 37 0 43 4 84
+Nonresident 6 0 13 0 19
+Total 43 0 56 4 103
+120BuffaloCreek
+Archery Resident 12 2 4 0 18
+Nonresident 4 2 0 0 6
+Total 16 4 4 0 24
+Firearm Resident 72 2 63 8 145
+Nonresident 16 0 7 0 23
+Total 88 2 70 8 168
+122PineRidge
+Archery Resident 10 0 2 0 12
+Nonresident 10 0 7 0 17
+Total 20 0 9 0 29
+Firearm Resident 44 3 71 0 118
+Nonresident 77 0 64 0 141
+Total 121 3 135 0 259
+123BlackThunder
+Archery Resident 10 0 2 0 12
+Nonresident 7 0 0 0 7
+Total 17 0 2 0 19
+Firearm Resident 62 0 96 6 164
+Nonresident 19 0 61 3 83
+Total 81 0 157 9 247
+124PowderRim
+Archery Resident 9 0 2 0 11
+Nonresident 4 0 0 0 4
+Total 13 0 2 0 15
+Firearm Resident 58 0 94 15 167
+Nonresident 16 0 17 5 38
+Total 74 0 111 20 205
+125ElkMountain
+Archery Resident 5 0 0 0 5
+Nonresident 6 0 4 0 10
+Total 11 0 4 0 15
+Firearm Resident 65 5 35 0 105
+Nonresident 42 0 53 3 98
+Total 107 5 88 3 203
+33
+
+===== PAGE 38 =====
+Table6(Continued)
+HarvestbyWeaponTypeandHuntArea
+Harvest
+HuntArea Bull Spike Cow Calf Total
+126LostSprings
+Archery Resident 3 2 0 0 5
+Nonresident 9 0 0 0 9
+Total 12 2 0 0 14
+Firearm Resident 69 21 104 2 196
+Nonresident 78 0 69 10 157
+Total 147 21 173 12 353
+127CrowheartButte
+Archery Resident 0 0 0 0 0
+Nonresident 4 0 0 0 4
+Total 4 0 0 0 4
+Firearm Resident 15 3 21 3 42
+Nonresident 8 0 0 0 8
+Total 23 3 21 3 50
+128Muskrat
+Archery Resident 3 0 0 3 6
+Nonresident 0 0 1 0 1
+Total 3 0 1 3 7
+Firearm Resident 40 3 47 0 90
+Nonresident 12 0 0 0 12
+Total 52 3 47 0 102
+129Non-HerdUnit
+Archery Resident 13 0 6 9 28
+Nonresident 22 0 6 0 28
+Total 35 0 12 9 56
+Firearm Resident 278 43 206 12 539
+Nonresident 213 9 254 16 492
+Total 491 52 460 28 1,031
+130BoltenRim
+Archery Resident 0 0 0 0 0
+Nonresident 0 0 0 0 0
+Total 0 0 0 0 0
+Firearm Resident 4 0 0 0 4
+Nonresident 0 0 0 0 0
+Total 4 0 0 0 4
+34
+
+===== PAGE 39 =====
+Table7: HarvestbyWeaponTypeandHerdUnit
+Estimated elk harvest by Herd Unit and weapon type for the 2025 hunting season in Wyoming.
+“Bull”isanybranch-antleredadultmale,whichexcludesspikes.
+Harvest
+HerdUnit Bull Spike Cow Calf Total
+101Targhee
+Archery Resident 12 0 0 0 12
+Nonresident 4 0 2 0 6
+Total 16 0 2 0 18
+Firearm Resident 13 12 6 0 31
+Nonresident 8 0 0 0 8
+Total 21 12 6 0 39
+102Jackson
+Archery Resident 34 9 3 0 46
+Nonresident 28 0 0 0 28
+Total 62 9 3 0 74
+Firearm Resident 429 3 82 3 517
+Nonresident 276 0 25 6 307
+Total 705 3 107 9 824
+103FallCreek
+Archery Resident 15 0 0 0 15
+Nonresident 30 0 0 0 30
+Total 45 0 0 0 45
+Firearm Resident 181 0 295 41 517
+Nonresident 129 4 42 20 195
+Total 310 4 337 61 712
+105Afton
+Archery Resident 53 4 0 0 57
+Nonresident 43 0 0 0 43
+Total 96 4 0 0 100
+Firearm Resident 233 37 329 59 658
+Nonresident 109 4 43 3 159
+Total 342 41 372 62 817
+106Piney
+Archery Resident 41 8 25 5 79
+Nonresident 54 4 7 0 65
+Total 95 12 32 5 144
+Firearm Resident 251 41 422 75 789
+Nonresident 139 16 172 12 339
+Total 390 57 594 87 1,128
+107UpperGreenRiver
+Archery Resident 39 0 16 0 55
+Nonresident 8 0 0 1 9
+Total 47 0 16 1 64
+Firearm Resident 124 5 206 31 366
+Nonresident 73 6 102 7 188
+Total 197 11 308 38 554
+108Pinedale
+Archery Resident 14 3 2 0 19
+Nonresident 4 0 0 0 4
+Total 18 3 2 0 23
+Firearm Resident 171 19 188 24 402
+Nonresident 75 0 29 3 107
+Total 246 19 217 27 509
+211MedicineLodge
+Archery Resident 34 3 4 0 41
+Nonresident 18 0 0 0 18
+Total 52 3 4 0 59
+Firearm Resident 172 14 218 44 448
+Nonresident 72 0 82 9 163
+Total 244 14 300 53 611
+35
+
+===== PAGE 40 =====
+Table7(Continued)
+HarvestbyWeaponTypeandHerdUnit
+Harvest
+HerdUnit Bull Spike Cow Calf Total
+214Gooseberry
+Archery Resident 12 0 7 0 19
+Nonresident 7 0 0 0 7
+Total 19 0 7 0 26
+Firearm Resident 179 2 256 23 460
+Nonresident 46 0 126 4 176
+Total 225 2 382 27 636
+216Cody
+Archery Resident 41 0 0 0 41
+Nonresident 50 0 3 3 56
+Total 91 0 3 3 97
+Firearm Resident 345 22 510 39 916
+Nonresident 202 0 250 29 481
+Total 547 22 760 68 1,397
+217Clark’sFork
+Archery Resident 31 0 4 0 35
+Nonresident 6 0 0 0 6
+Total 37 0 4 0 41
+Firearm Resident 104 2 131 19 256
+Nonresident 34 0 70 4 108
+Total 138 2 201 23 364
+320Fortification
+Archery Resident 20 0 0 0 20
+Nonresident 22 0 0 0 22
+Total 42 0 0 0 42
+Firearm Resident 49 0 44 8 101
+Nonresident 48 4 29 0 81
+Total 97 4 73 8 182
+321NorthBighorn
+Archery Resident 136 22 31 2 191
+Nonresident 49 0 3 0 52
+Total 185 22 34 2 243
+Firearm Resident 331 16 434 62 843
+Nonresident 104 4 127 18 253
+Total 435 20 561 80 1,096
+322SouthBighorn
+Archery Resident 107 14 32 0 153
+Nonresident 54 2 6 0 62
+Total 161 16 38 0 215
+Firearm Resident 345 16 506 77 944
+Nonresident 131 3 340 15 489
+Total 476 19 846 92 1,433
+344RochelleHills
+Archery Resident 17 2 2 0 21
+Nonresident 10 2 0 0 12
+Total 27 4 2 0 33
+Firearm Resident 86 32 238 57 413
+Nonresident 27 9 128 5 169
+Total 113 41 366 62 582
+423Uinta
+Archery Resident 19 0 13 0 32
+Nonresident 15 0 0 0 15
+Total 34 0 13 0 47
+Firearm Resident 161 22 355 55 593
+Nonresident 39 2 94 16 151
+Total 200 24 449 71 744
+36
+
+===== PAGE 41 =====
+Table7(Continued)
+HarvestbyWeaponTypeandHerdUnit
+Harvest
+HerdUnit Bull Spike Cow Calf Total
+424SouthRockSprings
+Archery Resident 4 0 2 0 6
+Nonresident 0 0 1 0 1
+Total 4 0 3 0 7
+Firearm Resident 82 0 147 18 247
+Nonresident 20 0 29 0 49
+Total 102 0 176 18 296
+425SierraMadre
+Archery Resident 190 50 73 16 329
+Nonresident 82 8 11 4 105
+Total 272 58 84 20 434
+Firearm Resident 636 227 674 120 1,657
+Nonresident 121 23 121 5 270
+Total 757 250 795 125 1,927
+426Steamboat
+Archery Resident 4 0 2 0 6
+Nonresident 4 0 0 0 4
+Total 8 0 2 0 10
+Firearm Resident 182 9 137 16 344
+Nonresident 36 8 27 0 71
+Total 218 17 164 16 415
+428WestGreenRiver
+Archery Resident 61 20 2 0 83
+Nonresident 51 8 4 0 63
+Total 112 28 6 0 146
+Firearm Resident 309 123 622 205 1,259
+Nonresident 84 8 128 44 264
+Total 393 131 750 249 1,523
+430Petition
+Archery Resident 9 0 2 0 11
+Nonresident 4 0 0 0 4
+Total 13 0 2 0 15
+Firearm Resident 58 0 94 15 167
+Nonresident 16 0 17 5 38
+Total 74 0 111 20 205
+530Rawhide
+Archery Resident 6 0 3 0 9
+Nonresident 0 0 0 0 0
+Total 6 0 3 0 9
+Firearm Resident 104 9 35 7 155
+Nonresident 35 9 45 0 89
+Total 139 18 80 7 244
+531IronMountain
+Archery Resident 30 3 0 0 33
+Nonresident 47 0 0 0 47
+Total 77 3 0 0 80
+Firearm Resident 118 2 149 3 272
+Nonresident 126 0 106 30 262
+Total 244 2 255 33 534
+533SnowyRange
+Archery Resident 154 28 30 3 215
+Nonresident 51 7 14 0 72
+Total 205 35 44 3 287
+Firearm Resident 643 95 789 144 1,671
+Nonresident 184 20 344 23 571
+Total 827 115 1,133 167 2,242
+534ShirleyMountain
+Archery Resident 15 0 7 0 22
+Nonresident 8 0 0 0 8
+Total 23 0 7 0 30
+Firearm Resident 172 3 236 28 439
+Nonresident 34 0 54 5 93
+Total 206 3 290 33 532
+37
+
+===== PAGE 42 =====
+Table7(Continued)
+HarvestbyWeaponTypeandHerdUnit
+Harvest
+HerdUnit Bull Spike Cow Calf Total
+635WigginsFork
+Archery Resident 58 2 0 0 60
+Nonresident 52 1 9 1 63
+Total 110 3 9 1 123
+Firearm Resident 440 27 401 61 929
+Nonresident 158 4 94 20 276
+Total 598 31 495 81 1,205
+637SouthWindRiver
+Archery Resident 57 6 8 0 71
+Nonresident 14 0 5 0 19
+Total 71 6 13 0 90
+Firearm Resident 283 39 296 37 655
+Nonresident 41 0 57 5 103
+Total 324 39 353 42 758
+638GreenMountain
+Archery Resident 25 0 0 3 28
+Nonresident 4 0 4 0 8
+Total 29 0 4 3 36
+Firearm Resident 117 5 119 4 245
+Nonresident 25 0 17 2 44
+Total 142 5 136 6 289
+639Ferris
+Archery Resident 6 0 0 0 6
+Nonresident 1 0 0 0 1
+Total 7 0 0 0 7
+Firearm Resident 79 2 136 8 225
+Nonresident 29 0 25 2 56
+Total 108 2 161 10 281
+643Shamrock
+Archery Resident 9 0 0 0 9
+Nonresident 0 0 0 0 0
+Total 9 0 0 0 9
+Firearm Resident 37 0 43 4 84
+Nonresident 6 0 13 0 19
+Total 43 0 56 4 103
+740BlackHills
+Archery Resident 94 19 12 9 134
+Nonresident 77 6 14 24 121
+Total 171 25 26 33 255
+Firearm Resident 232 48 342 53 675
+Nonresident 81 0 182 20 283
+Total 313 48 524 73 958
+741LaramiePeak/MuddyMountain
+Archery Resident 178 0 59 3 240
+Nonresident 76 0 0 0 76
+Total 254 0 59 3 316
+Firearm Resident 544 33 985 148 1,710
+Nonresident 144 0 424 79 647
+Total 688 33 1,409 227 2,357
+742Rattlesnake
+Archery Resident 10 0 0 0 10
+Nonresident 4 0 0 0 4
+Total 14 0 0 0 14
+Firearm Resident 67 2 71 10 150
+Nonresident 21 0 15 4 40
+Total 88 2 86 14 190
+743PineRidge
+Archery Resident 10 0 2 0 12
+Nonresident 10 0 7 0 17
+Total 20 0 9 0 29
+Firearm Resident 44 3 71 0 118
+Nonresident 77 0 64 0 141
+Total 121 3 135 0 259
+38
+
+===== PAGE 43 =====
+Table7(Continued)
+HarvestbyWeaponTypeandHerdUnit
+Harvest
+HerdUnit Bull Spike Cow Calf Total
+999RestofState
+Archery Resident 16 2 6 9 33
+Nonresident 31 0 6 0 37
+Total 47 2 12 9 70
+Firearm Resident 347 64 310 14 735
+Nonresident 291 9 323 26 649
+Total 638 73 633 40 1,384
+39
+
+===== PAGE 44 =====
+Table8: ConfidenceIntervalsforHarvestbyHerdUnit
+Estimated elk harvest by Herd Unit including 90% confidence interval (CI) for the 2025 hunting season in Wyoming. “Bull” is any
+branch-antleredadultmale,whichexcludesspikes. NoCIisprovidedif0animalswerereportedharvested.
+Harvest(90%CI)
+HerdUnit Bull Spike Cow Calf Total
+101Targhee 37(22-52) 12(3-21) 8(0-16) 0(NA-NA) 57(40-74)
+102Jackson 767(703-831) 12(2-22) 110(81-139) 9(1-17) 898(831-965)
+103FallCreek 355(304-406) 4(0-10) 337(287-387) 61(38-84) 757(692-822)
+105Afton 438(382-494) 45(26-64) 372(320-424) 62(39-85) 917(845-989)
+106Piney 485(423-547) 69(44-94) 626(557-695) 92(63-121) 1,272(1,184-1,360)
+107UpperGreenRiver 244(204-284) 11(2-20) 324(279-369) 39(22-56) 618(562-674)
+108Pinedale 264(221-307) 22(9-35) 219(179-259) 27(12-42) 532(477-587)
+211MedicineLodge 296(255-337) 17(6-28) 304(262-346) 53(34-72) 670(616-724)
+214Gooseberry 244(209-279) 2(0-5) 389(348-430) 27(14-40) 662(617-707)
+216Cody 638(574-702) 22(9-35) 763(695-831) 71(47-95) 1,494(1,414-1,574)
+217Clark’sFork 175(145-205) 2(0-6) 205(173-237) 23(11-35) 405(366-444)
+320Fortification 139(109-169) 4(0-10) 73(49-97) 8(0-17) 224(191-257)
+321NorthBighorn 620(556-684) 42(24-60) 595(532-658) 82(57-107) 1,339(1,253-1,425)
+322SouthBighorn 637(558-716) 35(15-55) 884(794-974) 92(60-124) 1,648(1,540-1,756)
+344RochelleHills 140(107-173) 45(25-65) 368(323-413) 62(39-85) 615(572-658)
+423Uinta 234(186-282) 24(8-40) 462(398-526) 71(43-99) 791(715-867)
+424SouthRockSprings 106(85-127) 0(NA-NA) 179(154-204) 18(8-28) 303(278-328)
+425SierraMadre 1,029(945-1,113) 308(259-357) 879(800-958) 145(111-179) 2,361(2,255-2,467)
+426Steamboat 226(199-253) 17(7-27) 166(141-191) 16(7-25) 425(400-450)
+428WestGreenRiver 505(442-568) 159(122-196) 756(682-830) 249(204-294) 1,669(1,572-1,766)
+430Petition 87(68-106) 0(NA-NA) 113(93-133) 20(9-31) 220(204-236)
+530Rawhide 145(110-180) 18(4-32) 83(55-111) 7(0-16) 253(212-294)
+531IronMountain 321(268-374) 5(0-13) 255(206-304) 33(14-52) 614(552-676)
+533SnowyRange 1,032(944-1,120) 150(114-186) 1,177(1,084-1,270) 170(132-208) 2,529(2,408-2,650)
+534ShirleyMountain 229(191-267) 3(0-8) 297(255-339) 33(17-49) 562(516-608)
+635WigginsFork 708(639-777) 34(17-51) 504(443-565) 82(56-108) 1,328(1,245-1,411)
+637SouthWindRiver 395(348-442) 45(28-62) 366(320-412) 42(25-59) 848(789-907)
+638GreenMountain 171(142-200) 5(0-11) 140(113-167) 9(2-16) 325(290-360)
+639Ferris 115(92-138) 2(0-5) 161(136-186) 10(3-17) 288(259-317)
+643Shamrock 52(38-66) 0(NA-NA) 56(41-71) 4(0-9) 112(96-128)
+740BlackHills 484(409-559) 73(42-104) 550(471-629) 106(69-143) 1,213(1,113-1,313)
+741LaramiePeak/MuddyMountain 942(821-1,063) 33(8-58) 1,468(1,325-1,611) 230(166-294) 2,673(2,506-2,840)
+742Rattlesnake 102(79-125) 2(0-5) 86(65-107) 14(5-23) 204(176-232)
+743PineRidge 141(111-171) 3(0-8) 144(114-174) 0(NA-NA) 288(257-319)
+999RestofState 685(604-766) 75(45-105) 645(565-725) 49(25-73) 1,454(1,354-1,554)
+40
+
+===== PAGE 45 =====
+Table9: SurveyEffortandResponseRatebyHuntAreaandLicenseType
+SurveyeffortandresponserateforeachHuntAreaandlicenseTypeforwhichlicenseswereissued. Generallicensesareincluded
+under the county of license sale for Residents (R) and Nonresident (NR) General Region for Nonresidents. “Response Target” is
+the number of responses needed to meet sample size targets. “Surveyed” is the number of licenses randomly selected to receive
+a survey and is greater than “Response Target” because response rates are < 100%. “Responses” is the number of licenses for
+whichausablesurveyresponsewasreceived.
+Responses/ Responses/ Responses/
+Response Surveyed Target Licenses
+HuntArea Type Quota Licenses Target Surveyed Responses (%) (%) (%)
+1 1 100 99 38 90 49 54.4 128.9 49.5
+1 4 75 77 31 70 40 57.1 129.0 51.9
+2 6 200 167 55 108 52 48.1 94.5 31.1
+3 8 - 220 23 52 13 25.0 56.5 5.9
+6 1 50 50 21 50 23 46.0 109.5 46.0
+6 4 25 28 12 28 16 57.1 133.3 57.1
+6 8 - 635 65 145 52 35.9 80.0 8.2
+7 1 1,500 1,518 152 426 192 45.1 126.3 12.6
+7 2 350 352 85 231 93 40.3 109.4 26.4
+7 6 2,000 1,998 201 521 251 48.2 124.9 12.6
+7 8 - 2,384 239 596 216 36.2 90.4 9.1
+8 1 150 152 54 140 49 35.0 90.7 32.2
+8 8 - 412 42 106 23 21.7 54.8 5.6
+9 6 250 250 74 186 83 44.6 112.2 33.2
+9 7 350 348 125 284 107 37.7 85.6 30.7
+10 6 300 300 81 210 91 43.3 112.3 30.3
+11 1 200 202 66 170 77 45.3 116.7 38.1
+11 2 50 48 20 48 27 56.2 135.0 56.2
+11 4 100 100 38 95 40 42.1 105.3 40.0
+11 6 450 451 83 229 92 40.2 110.8 20.4
+11 9 75 78 31 71 32 45.1 103.2 41.0
+12 6 300 300 80 215 108 50.2 135.0 36.0
+12 7 400 396 125 296 106 35.8 84.8 26.8
+13 6 150 150 53 137 70 51.1 132.1 46.7
+15 6 200 200 65 175 69 39.4 106.2 34.5
+16 1 250 258 76 207 97 46.9 127.6 37.6
+16 2 100 102 39 95 45 47.4 115.4 44.1
+16 4 300 304 82 222 92 41.4 112.2 30.3
+16 6 300 300 81 207 92 44.4 113.6 30.7
+16 7 200 201 66 169 54 32.0 81.8 26.9
+19 1 150 152 54 140 60 42.9 111.1 39.5
+19 2 175 174 59 158 74 46.8 125.4 42.5
+19 4 125 126 47 118 51 43.2 108.5 40.5
+19 5 125 126 46 120 44 36.7 95.7 34.9
+19 6 225 225 70 193 65 33.7 92.9 28.9
+21 6 200 201 65 169 85 50.3 130.8 42.3
+21 7 75 75 30 71 28 39.4 93.3 37.3
+22 1 75 76 45 75 44 58.7 97.8 57.9
+22 2 25 25 11 25 16 64.0 145.5 64.0
+22 6 100 100 57 100 53 53.0 93.0 53.0
+23 1 150 151 80 147 68 46.3 85.0 45.0
+23 4 200 200 97 193 81 42.0 83.5 40.5
+23 6 200 200 97 188 84 44.7 86.6 42.0
+23 9 50 52 22 52 33 63.5 150.0 63.5
+24 1 200 203 66 176 107 60.8 162.1 52.7
+24 4 75 74 30 72 32 44.4 106.7 43.2
+24 5 175 176 89 172 102 59.3 114.6 58.0
+25 1 200 203 98 196 105 53.6 107.1 51.7
+25 4 100 104 39 98 48 49.0 123.1 46.2
+25 5 75 79 32 77 45 58.4 140.6 57.0
+25 6 100 102 39 96 47 49.0 120.5 46.1
+25 7 25 25 16 25 15 60.0 93.8 60.0
+27 4 75 77 31 75 39 52.0 125.8 50.6
+28 4 175 175 59 154 72 46.8 122.0 41.1
+30 1 40 45 18 45 24 53.3 133.3 53.3
+41
+
+===== PAGE 46 =====
+Table9(Continued)
+SurveyEffortandResponseRatebyHuntAreaandLicenseType
+Responses/ Responses/ Responses/
+Response Surveyed Target Licenses
+HuntArea Type Quota Licenses Target Surveyed Responses (%) (%) (%)
+30 4 100 106 41 99 50 50.5 122.0 47.2
+31 1 40 40 17 40 21 52.5 123.5 52.5
+31 4 100 103 39 91 51 56.0 130.8 49.5
+32 1 40 42 17 42 24 57.1 141.2 57.1
+32 4 150 151 53 139 74 53.2 139.6 49.0
+32 9 25 26 11 26 17 65.4 154.5 65.4
+33 1 200 203 66 174 74 42.5 112.1 36.5
+33 4 150 106 37 85 34 40.0 91.9 32.1
+33 6 300 189 51 130 50 38.5 98.0 26.5
+34 1 800 803 82 230 100 43.5 122.0 12.5
+34 6 700 665 67 150 60 40.0 89.6 9.0
+35 1 150 150 53 139 78 56.1 147.2 52.0
+35 4 175 175 60 156 70 44.9 116.7 40.0
+35 6 425 253 50 127 58 45.7 116.0 22.9
+35 9 75 78 32 74 36 48.6 112.5 46.2
+36 4 300 264 71 179 73 40.8 102.8 27.7
+36 6 250 248 74 156 80 51.3 108.1 32.3
+36 9 75 78 31 71 40 56.3 129.0 51.3
+37 6 500 498 78 222 99 44.6 126.9 19.9
+37 9 150 148 52 137 63 46.0 121.2 42.6
+38 1 100 370 140 349 181 51.9 129.3 48.9
+38 4 375 553 125 318 156 49.1 124.8 28.2
+38 6 75 75 30 73 39 53.4 130.0 52.0
+38 9 250 251 74 201 107 53.2 144.6 42.6
+39 1 175 214 73 189 97 51.3 132.9 45.3
+39 4 150 164 58 152 80 52.6 137.9 48.8
+39 6 75 74 30 70 30 42.9 100.0 40.5
+39 9 100 101 39 95 51 53.7 130.8 50.5
+40 1 175 187 64 174 91 52.3 142.2 48.7
+40 4 125 127 46 117 56 47.9 121.7 44.1
+40 6 125 125 46 114 59 51.8 128.3 47.2
+40 9 75 76 31 72 33 45.8 106.5 43.4
+41 1 250 255 75 197 94 47.7 125.3 36.9
+41 2 75 76 31 70 33 47.1 106.5 43.4
+41 3 25 27 11 27 17 63.0 154.5 63.0
+41 4 350 350 84 229 107 46.7 127.4 30.6
+41 6 100 101 39 94 39 41.5 100.0 38.6
+41 7 200 201 65 169 83 49.1 127.7 41.3
+41 9 100 104 40 96 43 44.8 107.5 41.3
+45 1 300 306 82 222 100 45.0 122.0 32.7
+45 4 250 249 74 201 103 51.2 139.2 41.4
+45 5 200 201 66 180 88 48.9 133.3 43.8
+45 6 50 50 21 50 24 48.0 114.3 48.0
+45 7 50 50 21 50 26 52.0 123.8 52.0
+45 9 175 183 62 169 100 59.2 161.3 54.6
+47 1 150 136 48 125 48 38.4 100.0 35.3
+47 6 50 46 19 46 30 65.2 157.9 65.2
+48 1 400 390 82 215 98 45.6 119.5 25.1
+48 4 125 75 28 71 24 33.8 85.7 32.0
+48 6 600 553 56 127 59 46.5 105.4 10.7
+48 7 300 255 69 152 77 50.7 111.6 30.2
+49 1 350 354 85 239 104 43.5 122.4 29.4
+49 4 150 140 50 132 52 39.4 104.0 37.1
+49 6 300 272 74 157 79 50.3 106.8 29.0
+49 7 500 318 50 120 50 41.7 100.0 15.7
+51 1 120 123 46 116 53 45.7 115.2 43.1
+51 2 40 40 17 40 18 45.0 105.9 45.0
+51 4 50 48 20 48 30 62.5 150.0 62.5
+51 9 80 81 32 74 42 56.8 131.2 51.9
+54 1 50 51 31 51 25 49.0 80.6 49.0
+54 2 25 26 11 26 17 65.4 154.5 65.4
+54 3 25 25 11 25 12 48.0 109.1 48.0
+42
+
+===== PAGE 47 =====
+Table9(Continued)
+SurveyEffortandResponseRatebyHuntAreaandLicenseType
+Responses/ Responses/ Responses/
+Response Surveyed Target Licenses
+HuntArea Type Quota Licenses Target Surveyed Responses (%) (%) (%)
+54 6 100 99 38 95 48 50.5 126.3 48.5
+54 7 100 102 39 94 46 48.9 117.9 45.1
+54 9 40 40 25 40 20 50.0 80.0 50.0
+55 1 60 61 25 59 30 50.8 120.0 49.2
+55 9 25 26 11 26 16 61.5 145.5 61.5
+56 1 10 20 13 20 13 65.0 100.0 65.0
+56 6 200 201 66 174 84 48.3 127.3 41.8
+56 7 200 199 65 161 76 47.2 116.9 38.2
+56 9 30 30 13 30 18 60.0 138.5 60.0
+58 1 35 39 16 39 20 51.3 125.0 51.3
+58 6 300 301 81 213 99 46.5 122.2 32.9
+59 1 10 15 6 15 9 60.0 150.0 60.0
+59 6 200 199 65 178 75 42.1 115.4 37.7
+59 7 50 50 21 50 22 44.0 104.8 44.0
+59 9 25 24 10 24 19 79.2 190.0 79.2
+60 9 20 20 9 20 16 80.0 177.8 80.0
+61 1 150 153 81 149 70 47.0 86.4 45.8
+61 2 50 51 22 51 19 37.3 86.4 37.3
+61 4 100 100 38 91 38 41.8 100.0 38.0
+61 6 300 298 80 200 87 43.5 108.7 29.2
+61 7 500 502 79 160 76 47.5 96.2 15.1
+61 9 25 25 16 25 13 52.0 81.2 52.0
+62 1 125 129 47 119 57 47.9 121.3 44.2
+62 4 75 79 32 73 36 49.3 112.5 45.6
+62 5 175 174 89 168 85 50.6 95.5 48.9
+63 1 200 204 99 194 93 47.9 93.9 45.6
+63 2 35 36 23 36 23 63.9 100.0 63.9
+63 3 75 77 46 75 48 64.0 104.3 62.3
+63 4 100 100 38 94 49 52.1 128.9 49.0
+63 6 200 202 65 179 100 55.9 153.8 49.5
+64 6 250 253 75 203 109 53.7 145.3 43.1
+64 7 300 300 80 192 99 51.6 123.8 33.0
+65 1 25 29 12 29 12 41.4 100.0 41.4
+65 4 150 150 53 145 44 30.3 83.0 29.3
+65 6 150 123 43 104 46 44.2 107.0 37.4
+65 7 250 247 73 190 95 50.0 130.1 38.5
+66 6 150 151 54 138 63 45.7 116.7 41.7
+67 4 400 398 85 233 122 52.4 143.5 30.7
+67 6 450 450 83 236 102 43.2 122.9 22.7
+67 7 450 451 83 218 108 49.5 130.1 23.9
+67 9 150 153 80 139 91 65.5 113.8 59.5
+68 6 100 98 37 93 43 46.2 116.2 43.9
+69 6 50 49 21 49 23 46.9 109.5 46.9
+73 6 35 33 14 33 18 54.5 128.6 54.5
+75 4 10 10 5 10 7 70.0 140.0 70.0
+75 6 10 10 5 10 5 50.0 100.0 50.0
+77 6 100 101 38 89 67 75.3 176.3 66.3
+78 1 75 77 31 74 25 33.8 80.6 32.5
+78 2 50 51 21 51 32 62.7 152.4 62.7
+78 6 175 174 59 151 54 35.8 91.5 31.0
+80 6 25 25 11 25 13 52.0 118.2 52.0
+82 4 40 40 25 40 25 62.5 100.0 62.5
+84 1 100 100 38 88 32 36.4 84.2 32.0
+84 6 400 402 85 232 111 47.8 130.6 27.6
+84 7 250 250 110 238 69 29.0 62.7 27.6
+85 6 100 100 39 96 40 41.7 102.6 40.0
+86 6 150 150 53 114 68 59.6 128.3 45.3
+87 1 10 11 6 11 4 36.4 66.7 36.4
+87 6 50 51 22 51 11 21.6 50.0 21.6
+87 7 150 149 79 138 89 64.5 112.7 59.7
+88 1 80 80 32 76 44 57.9 137.5 55.0
+90 6 50 50 21 50 34 68.0 161.9 68.0
+43
+
+===== PAGE 48 =====
+Table9(Continued)
+SurveyEffortandResponseRatebyHuntAreaandLicenseType
+Responses/ Responses/ Responses/
+Response Surveyed Target Licenses
+HuntArea Type Quota Licenses Target Surveyed Responses (%) (%) (%)
+91 1 100 101 39 94 44 46.8 112.8 43.6
+91 6 350 351 84 227 94 41.4 111.9 26.8
+91 7 100 101 38 87 24 27.6 63.2 23.8
+92 6 500 500 78 221 109 49.3 139.7 21.8
+93 1 200 200 65 174 83 47.7 127.7 41.5
+93 6 275 274 77 192 95 49.5 123.4 34.7
+93 8 - 38 4 7 1 14.3 25.0 2.6
+94 6 500 500 79 208 96 46.2 121.5 19.2
+94 7 150 151 54 134 62 46.3 114.8 41.1
+95 1 225 272 84 221 105 47.5 125.0 38.6
+95 2 30 19 9 19 9 47.4 100.0 47.4
+95 4 150 155 55 137 72 52.6 130.9 46.5
+95 5 25 24 11 24 13 54.2 118.2 54.2
+95 6 25 25 11 25 14 56.0 127.3 56.0
+96 1 275 277 78 185 82 44.3 105.1 29.6
+96 4 150 149 53 138 60 43.5 113.2 40.3
+96 6 150 150 53 139 63 45.3 118.9 42.0
+96 8 - 21 3 5 2 40.0 66.7 9.5
+97 1 250 251 74 195 97 49.7 131.1 38.6
+97 6 200 200 65 176 91 51.7 140.0 45.5
+98 1 350 359 86 231 92 39.8 107.0 25.6
+98 4 125 123 46 109 45 41.3 97.8 36.6
+98 6 300 301 80 213 84 39.4 105.0 27.9
+98 8 - 18 3 8 5 62.5 166.7 27.8
+99 1 150 150 53 140 75 53.6 141.5 50.0
+99 4 175 176 60 165 77 46.7 128.3 43.8
+100 1 200 203 66 176 98 55.7 148.5 48.3
+100 2 100 102 39 99 50 50.5 128.2 49.0
+100 4 100 102 39 95 53 55.8 135.9 52.0
+100 5 150 151 54 141 70 49.6 129.6 46.4
+100 7 25 28 12 28 20 71.4 166.7 71.4
+102 6 300 300 80 217 105 48.4 131.2 35.0
+102 7 150 155 55 145 51 35.2 92.7 32.9
+103 6 250 251 75 192 49 25.5 65.3 19.5
+104 6 500 500 117 305 148 48.5 126.5 29.6
+104 7 200 200 97 188 65 34.6 67.0 32.5
+105 6 50 53 22 53 27 50.9 122.7 50.9
+106 1 50 53 33 53 19 35.8 57.6 35.8
+106 4 150 153 55 138 33 23.9 60.0 21.6
+106 7 700 701 71 200 47 23.5 66.2 6.7
+107 4 200 201 65 184 54 29.3 83.1 26.9
+107 7 50 50 21 50 15 30.0 71.4 30.0
+108 1 125 126 46 114 50 43.9 108.7 39.7
+108 4 100 101 39 89 40 44.9 102.6 39.6
+108 6 300 300 80 218 85 39.0 106.2 28.3
+110 6 300 303 81 210 99 47.1 122.2 32.7
+111 1 75 75 44 74 39 52.7 88.6 52.0
+111 2 25 26 11 26 11 42.3 100.0 42.3
+111 4 150 150 79 147 64 43.5 81.0 42.7
+111 6 250 250 110 233 113 48.5 102.7 45.2
+113 1 50 55 23 55 27 49.1 117.4 49.1
+113 3 150 150 53 139 66 47.5 124.5 44.0
+113 8 - 279 28 66 27 40.9 96.4 9.7
+116 1 100 100 38 96 39 40.6 102.6 39.0
+116 8 - 672 68 165 62 37.6 91.2 9.2
+117 1 500 502 78 211 74 35.1 94.9 14.7
+117 3 350 350 84 206 69 33.5 82.1 19.7
+117 6 150 150 53 139 38 27.3 71.7 25.3
+117 8 - 712 72 184 65 35.3 90.3 9.1
+118 1 75 78 32 72 35 48.6 109.4 44.9
+118 4 50 50 21 50 29 58.0 138.1 58.0
+118 6 75 74 30 73 40 54.8 133.3 54.1
+44
+
+===== PAGE 49 =====
+Table9(Continued)
+SurveyEffortandResponseRatebyHuntAreaandLicenseType
+Responses/ Responses/ Responses/
+Response Surveyed Target Licenses
+HuntArea Type Quota Licenses Target Surveyed Responses (%) (%) (%)
+120 1 175 177 60 163 87 53.4 145.0 49.2
+120 4 125 125 46 118 60 50.8 130.4 48.0
+120 6 125 125 46 117 63 53.8 137.0 50.4
+122 1 150 154 55 141 65 46.1 118.2 42.2
+122 2 150 134 47 86 44 51.2 93.6 32.8
+122 6 150 128 45 100 44 44.0 97.8 34.4
+122 8 - 162 17 35 12 34.3 70.6 7.4
+123 1 150 154 55 142 65 45.8 118.2 42.2
+123 4 100 101 38 93 48 51.6 126.3 47.5
+123 6 100 101 39 92 45 48.9 115.4 44.6
+123 8 - 179 19 40 13 32.5 68.4 7.3
+124 1 100 108 41 95 46 48.4 112.2 42.6
+124 4 150 151 53 137 69 50.4 130.2 45.7
+124 6 50 52 21 52 21 40.4 100.0 40.4
+125 1 200 203 66 171 75 43.9 113.6 36.9
+125 6 200 199 65 129 53 41.1 81.5 26.6
+126 8 - 464 47 110 32 29.1 68.1 6.9
+129 6 850 658 100 243 109 44.9 109.0 16.6
+129 8 - 446 45 106 31 29.2 68.9 7.0
+R1Natrona GEN - 1,531 399 1,433 473 33.0 118.5 30.9
+R2Laramie GEN - 2,444 636 2,275 775 34.1 121.9 31.7
+R3Sheridan GEN - 1,016 265 945 306 32.4 115.5 30.1
+R4Sweetwater GEN - 2,196 571 2,033 686 33.7 120.1 31.2
+R5Albany GEN - 1,607 418 1,490 485 32.6 116.0 30.2
+R6Carbon GEN - 1,157 301 1,066 330 31.0 109.6 28.5
+R7Goshen GEN - 251 66 230 75 32.6 113.6 29.9
+R8Platte GEN - 189 50 175 56 32.0 112.0 29.6
+R9BigHorn GEN - 109 29 96 35 36.5 120.7 32.1
+R10Fremont GEN - 2,075 540 1,921 645 33.6 119.4 31.1
+R11Park GEN - 868 226 813 258 31.7 114.2 29.7
+R12Lincoln GEN - 2,265 589 2,113 696 32.9 118.2 30.7
+R13Converse GEN - 230 60 217 69 31.8 115.0 30.0
+R14Niobrara GEN - 114 30 104 23 22.1 76.7 20.2
+R15HotSprings GEN - 47 13 44 19 43.2 146.2 40.4
+R16Johnson GEN - 302 79 283 91 32.2 115.2 30.1
+R17Campbell GEN - 1,555 405 1,455 461 31.7 113.8 29.6
+R18Crook GEN - 344 90 320 91 28.4 101.1 26.5
+R19Uinta GEN - 1,848 481 1,715 552 32.2 114.8 29.9
+R20Washakie GEN - 52 14 51 19 37.3 135.7 36.5
+R21Weston GEN - 185 49 176 40 22.7 81.6 21.6
+R22Teton GEN - 1,048 273 968 321 33.2 117.6 30.6
+R23Sublette GEN - 1,004 262 932 311 33.4 118.7 31.0
+ROnline/Draw GEN - 5,029 1,308 4,673 2,016 43.1 154.1 40.1
+NREastern GEN 1,000 1,006 262 437 231 52.9 88.2 23.0
+NRSouthern GEN 1,050 1,120 292 483 306 63.4 104.8 27.3
+NRWestern GEN 2,775 2,856 743 1,181 743 62.9 100.0 26.0
+Total Type1-3 12,650 13,140 3,901 9,573 4,512 47.1 115.7 34.3
+Total Type4-8 31,070 36,926 9,065 22,281 9,940 44.6 109.7 26.9
+Total Type9 1,545 1,574 621 1,442 790 54.8 127.2 50.2
+Total RGEN - 27,466 7,154 25,528 8,833 34.6 123.5 32.2
+Total NRGEN 4,825 4,982 1,297 2,101 1,280 60.9 98.7 25.7
+Grand Total - 84,088 22,038 60,925 25,355 41.6 115.1 30.2
+45

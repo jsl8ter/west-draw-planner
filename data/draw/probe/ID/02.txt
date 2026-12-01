@@ -1,2 +1,2 @@
-URL: https://idfg.idaho.gov/ifwis/huntplanner/api/1.1/hunts/?biggame=2&yr=2025
+URL: https://idfg.idaho.gov/ifwis/huntplanner/libraries/huntplanner/huntplanner-stats.min.js
 ERROR: HTTP Error 404: Not Found

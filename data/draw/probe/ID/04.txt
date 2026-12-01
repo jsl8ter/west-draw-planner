@@ -1,0 +1,2 @@
+URL: https://idfg.idaho.gov/ifwis/huntplanner/api/1.1/stats/?season=controlled&game=elk&yr=2025
+ERROR: HTTP Error 404: Not Found
